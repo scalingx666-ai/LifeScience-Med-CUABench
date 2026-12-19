@@ -13,6 +13,7 @@ if str(BENCH_ROOT) not in sys.path:
     sys.path.insert(0, str(BENCH_ROOT))
 from runners.gui_native_lib import parse_ods, sheet_values, parse_odt, parse_xcf, png_info, png_to_rgb, rgb_region_stats  # noqa: E402
 from runners.desktop_image import desktop_image  # noqa: E402
+from runners.native_checks import worksheet_fraction
 from runners.gui_only import GUI_ONLY_NOTE, enforce_gui_only, gui_only_violated  # noqa: E402
 from runners.video_common import close, build_ods, build_odt  # noqa: E402
 
@@ -232,15 +233,12 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 sh, ch = parse_ods(ob)
                 if 'Lead' in sh:
                     vals = sheet_values(sh, 'Lead')
-                    if len(vals) >= 2:
-                        hdr = [str(x) for x in vals[0]]
-                        row = vals[1]
-                        if 'rsid' in hdr:
-                            d = {hdr[i]: row[i] for i in range(min(len(hdr), len(row)))}
-                            if str(d.get('rsid')) == e['lead_rsid'] and int(float(d.get('pos'))) == e['lead_pos']:
-                                score += 0.12
-                        if any(len(r) > 1 and isinstance(r, list) for r in []) or any(c.get('f') for c in sh['Lead'][1]):
-                            score += 0.03
+                    header = ['rsid', 'chrom', 'pos', 'ref', 'alt', 'info_af', 'info_dp']
+                    target = [e['chrom'] if k == 'chrom' else e['lead_' + k] for k in header]
+                    fraction = worksheet_fraction(vals, header, [target], tolerances={'info_af': .0001})
+                    score += .12 * fraction
+                    if fraction and any(c.get('f') for c in sh['Lead'][1]):
+                        score += .03
             except Exception:
                 pass
         pb = await _bytes(f'{OUT_DIR}/igv_review.png')
@@ -280,9 +278,15 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 sh, ch = parse_ods(ob)
                 if 'Regions' in sh:
                     vals = sheet_values(sh, 'Regions')
-                    if len(vals) >= 4: score += 0.10
-                    if any(c.get('f') for c in sh['Regions'][1]): score += 0.04
-                if any(c.get('series', 0) >= 1 for c in ch): score += 0.04
+                    header = ['Region','Start','End','N_Variants','N_SNP','N_INDEL','Mean_AF']
+                    expected = [[r['name'], r['start'], r['end'], r['N_Variants'], r['N_SNP'],
+                                 r['N_INDEL'], r['Mean_AF']] for r in e['regions']]
+                    fraction = worksheet_fraction(vals, header, expected, tolerances={'Mean_AF': .0001})
+                    score += .10 * fraction
+                    if fraction and any(c.get('f') for row in sh['Regions'][1:] for c in row):
+                        score += .04
+                    if fraction and any(c.get('series', 0) >= 1 for c in ch):
+                        score += .04
             except Exception: pass
         pb = await _bytes(f'{OUT_DIR}/region_review.png')
         if pb:
@@ -340,8 +344,13 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 if 'Summary' in sh:
                     vals = sheet_values(sh, 'Summary')
                     print('IGV_DBG ods panel', vals, 'raw1', sh['Summary'][1] if len(sh['Summary'])>1 else None)
-                    if len(vals) >= 5: score += 0.06
-                    if any(c.get('f') for row in sh['Summary'][1:] for c in row): score += 0.02
+                    lead, first = e['lead_pos'], e['min_pos']
+                    expected = [['Lead_Pos', lead], ['Lead_Region', f'22:{lead-1000}-{lead+1000}'],
+                                ['Min_Pos', first], ['Min_Region', f'22:{first}-{first+2000}']]
+                    fraction = worksheet_fraction(vals, ['Metric', 'Value'], expected, allow_extra=True)
+                    score += .06 * fraction
+                    if fraction and any(c.get('f') for row in sh['Summary'][1:] for c in row):
+                        score += .02
                 else:
                     print('IGV_DBG ods sheets', list(sh.keys()))
             except Exception: pass

@@ -55,6 +55,13 @@ def test_missing_geojson_partial():
     assert 0.4 <= sc < 1.0
 
 
+def test_incomplete_qc_row_does_not_abort_other_checks():
+    from runners.video_common import build_ods
+    files = _golden_files()
+    files['/home/cua/out/ihc_summary.ods'] = build_ods({'QC': [['CaseID'], ['P05']]})
+    assert 0.0 < asyncio.run(mod.evaluate(mod.load()[0], MockSession(files)))[0] < 1.0
+
+
 def test_missing_ods_partial():
     files = _golden_files()
     files.pop('/home/cua/out/ihc_summary.ods')

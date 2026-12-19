@@ -16,6 +16,7 @@ from runners.gui_native_lib import parse_ods, sheet_values, parse_odt, parse_ima
 from runners.desktop_image import desktop_image  # noqa: E402
 from runners.gui_only import GUI_ONLY_NOTE, enforce_gui_only, gui_only_violated  # noqa: E402
 from runners.video_common import close  # noqa: E402
+from runners.native_checks import imagej_match, paired_channels
 
 IN_DIR, OUT_DIR = '/home/cua/data', '/home/cua/out'
 IJ_DIR = OUT_DIR + '/imagej'
@@ -343,10 +344,12 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 if not close(mean_a, e['roi_mean_area'][field], rel=0.10, abs_tol=5.0):
                     ok = False
             ij_checks.append(1.0 if ok else 0.0)
+            channels = []
             for ch in ('C1', 'C2'):
                 txt = await _text(f'{IJ_DIR}/{field}_{ch}.csv')
                 rows = parse_imagej_csv(txt)[1] if txt else []
-                ij_checks.append(1.0 if rows and abs(len(rows) - n_exp) <= max(2, int(0.08 * n_exp)) else 0.0)
+                channels.append(rows)
+            ij_checks.extend(paired_channels(channels, r))
         elif cfg['variant'] == 'intensity':
             txt = await _text(f'{IJ_DIR}/{field}_results.csv')
             rows = parse_imagej_csv(txt)[1] if txt else []
@@ -433,7 +436,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 ok = True
                 for c in spec['num']:
                     try:
-                        if not close(float(g[c]), exp[c], rel=(0.10 if cfg['variant'] == 'intensity' and c == 'Area_Fraction' else 0.06), abs_tol=(0.02 if c in ('Area_Fraction',) else 2.0)):
+                        if not imagej_match(c, g[c], exp[c], cfg['variant']):
                             ok = False
                     except Exception:
                         ok = False
@@ -471,7 +474,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                     ok = True
                     for c in spec['num']:
                         try:
-                            if not close(float(g.get(c)), exp[c], rel=(0.10 if cfg['variant'] == 'intensity' and c == 'Area_Fraction' else 0.06), abs_tol=(0.02 if c == 'Area_Fraction' else 2.0)):
+                            if not imagej_match(c, g.get(c), exp[c], cfg['variant']):
                                 ok = False
                         except Exception:
                             ok = False

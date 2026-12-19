@@ -12,6 +12,7 @@ if str(BENCH_ROOT) not in sys.path:
     sys.path.insert(0, str(BENCH_ROOT))
 from runners.gui_native_lib import parse_ods, sheet_values, parse_odt, png_info, png_to_rgb, rgb_region_stats  # noqa: E402
 from runners.desktop_image import desktop_image  # noqa: E402
+from runners.native_checks import clean_structure_credit, worksheet_fraction
 from runners.gui_only import GUI_ONLY_NOTE, enforce_gui_only, gui_only_violated  # noqa: E402
 from runners.video_common import close, build_ods, build_odt  # noqa: E402
 IN_DIR, OUT_DIR = '/home/cua/data', '/home/cua/out'
@@ -169,14 +170,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
     if variant == 'clean':
         pdb_txt = await _text(f'{OUT_DIR}/{Path(cfg["pdb"]).stem}_clean.pdb')
         if pdb_txt:
-            atom_lines = [l for l in pdb_txt.splitlines() if l.startswith('ATOM')]
-            het_lines = [l for l in pdb_txt.splitlines() if l.startswith('HETATM')]
-            chains = {l[21].strip() for l in atom_lines if len(l) > 21}
-            residues = {(l[21].strip(), l[22:27].strip()) for l in atom_lines if len(l) > 27}
-            if not het_lines: score += 0.10
-            if chains <= {'A'}: score += 0.05
-            if abs(len(atom_lines) - e['atoms']) <= max(5, int(0.01*e['atoms'])): score += 0.15
-            if abs(len(residues) - e['residues']) <= max(3, int(0.01*e['residues'])): score += 0.10
+            score += clean_structure_credit(pdb_txt, (SHARED / cfg['pdb']).read_text())
         txt = await _text(f'{OUT_DIR}/summary.csv')
         if txt:
             import csv as _csv
@@ -225,8 +219,15 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 if any(len(row) > 1 and isinstance(row[1], dict) and row[1].get('f') for row in sheets['Summary'][1:]): score += 0.03
             elif variant == 'pocket' and 'Pocket' in sheets:
                 vals = sheet_values(sheets, 'Pocket')
-                if len(vals) >= len(e['residues']) + 1: score += 0.06
-                if any(len(row) > 3 and isinstance(row[3], dict) and row[3].get('f') for row in sheets['Pocket'][1:]): score += 0.03
+                columns = ['Chain', 'ResName', 'ResNum', 'MinDistance_A']
+                expected = [[row[c] for c in columns] for row in e['residues']]
+                fraction = worksheet_fraction(vals, columns, expected, key_cols=3,
+                                              tolerances={'MinDistance_A': .001})
+                score += .06 * fraction
+                if fraction:
+                    distance = vals[0].index('MinDistance_A')
+                    if any(len(row) > distance and row[distance].get('f') for row in sheets['Pocket'][1:]):
+                        score += .03
         except Exception: pass
     # ODT 0.20
     odt = await _bytes(f'{OUT_DIR}/report.odt')
