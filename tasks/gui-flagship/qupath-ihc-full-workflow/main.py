@@ -611,7 +611,7 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
     odt = await _bytes(f'{OUT_DIR}/ihc_report.odt')
     if odt:
         try:
-            info = parse_odt(odt)
+            info = parse_odt(odt, expected_png=png_bytes)
             txt = info['text'] or ''
             low = txt.lower()
             head_ok = sum(1 for h in ['objective', 'methods', 'results', 'conclusions'] if h in low) / 4.0

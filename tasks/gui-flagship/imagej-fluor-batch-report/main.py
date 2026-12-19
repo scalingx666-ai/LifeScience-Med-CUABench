@@ -551,7 +551,7 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
     odt = await _bytes(f'{OUT_DIR}/fluorescence_report.odt')
     if odt:
         try:
-            info = parse_odt(odt)
+            info = parse_odt(odt, expected_png=png_bytes)
             txt = info['text'] or ''
             low = txt.lower()
             # headings
@@ -623,8 +623,6 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
             imgs = [im for im in info.get('images', []) if im.get('size', 0) > 10000]
             if imgs and info.get('has_draw_image'):
                 odt_score += 0.14
-            elif imgs:
-                odt_score += 0.08
         except Exception:
             odt_score = 0.0
     score += 0.15 * min(odt_score, 1.0)

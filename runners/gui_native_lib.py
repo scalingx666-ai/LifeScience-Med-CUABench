@@ -10,6 +10,7 @@ import re
 import struct
 import zipfile
 import zlib
+from urllib.parse import unquote
 from xml.etree import ElementTree as ET
 
 
@@ -184,7 +185,22 @@ def sheet_formula_stats(sheets, name):
     return with_formula, total
 
 
-def parse_odt(data: bytes):
+_ANY_IMAGE = object()
+
+
+def _same_figure(data, expected):
+    dims = png_info(data)
+    if not expected or not dims or dims != png_info(expected):
+        return False
+    if data == expected:
+        return data.endswith(b"\x00\x00\x00\x00IEND\xaeB\x60\x82")
+    # Writer may recompress a PNG or strip its ancillary metadata.
+    pixels = png_to_rgb(data, keep_alpha=True)
+    return pixels is not None and pixels == png_to_rgb(expected, keep_alpha=True)
+
+
+def parse_odt(data: bytes, *, expected_png=_ANY_IMAGE):
+    """List only linked package images; passing None means a missing required export."""
     zf = _zip_files(data)
     if zf is None:
         return {"text": "", "paragraphs": [], "headings": [], "tables": [], "images": [], "names": []}
@@ -220,13 +236,24 @@ def parse_odt(data: bytes):
                 tables.append(rows)
     all_text = "\n".join(paragraphs + headings)
     images = []
-    for n in names:
-        if n.startswith("Pictures/") and not n.endswith("/"):
-            try:
-                images.append({"name": n, "size": len(zf.read(n)), "png": png_info(zf.read(n))})
-            except Exception:
-                images.append({"name": n, "size": 0, "png": None})
-    has_draw_image = any(_local(el.tag) == "image" for el in root.iter())
+    ns = {"office": "urn:oasis:names:tc:opendocument:xmlns:office:1.0",
+          "draw": "urn:oasis:names:tc:opendocument:xmlns:drawing:1.0"}
+    links = root.findall("office:body/office:text//draw:image", ns)
+    seen = set()
+    for el in links:
+        n = unquote(el.get("{http://www.w3.org/1999/xlink}href", "")).removeprefix("./")
+        if (not n.startswith("Pictures/") or ".." in n.split("/") or n.endswith("/")
+                or n in seen or names.count(n) != 1):
+            continue
+        seen.add(n)
+        try:
+            blob = zf.read(n)
+        except (RuntimeError, OSError, zipfile.BadZipFile, zlib.error):
+            continue
+        if expected_png is not _ANY_IMAGE and not _same_figure(blob, expected_png):
+            continue
+        images.append({"name": n, "size": len(blob), "png": png_info(blob)})
+    has_draw_image = bool(links)
     return {"text": all_text, "paragraphs": paragraphs, "headings": headings,
             "tables": tables, "images": images, "has_draw_image": has_draw_image, "names": names}
 
@@ -466,27 +493,38 @@ def _paeth(a, b, c):
     return b if pb <= pc else c
 
 
-def png_to_rgb(data: bytes):
-    """Decode an 8-bit non-interlaced PNG to (width, height, bytearray RGB)."""
+def png_to_rgb(data: bytes, *, keep_alpha=False):
+    """Decode 8-bit non-interlaced PNG to (w, h, RGB), optionally with an alpha plane."""
     if not data or not data.startswith(b"\x89PNG\r\n\x1a\n"):
         return None
     pos = 8
     w = h = bit_depth = color_type = interlace = None
     idat = bytearray()
     palette = None
+    transparency = None
     while pos + 8 <= len(data):
         ln, ctype = struct.unpack(">I4s", data[pos:pos + 8])
         chunk = data[pos + 8:pos + 8 + ln]
         pos += 12 + ln
+        if pos > len(data):
+            return None
         if ctype == b"IHDR":
+            if ln != 13:
+                return None
             w, h, bit_depth, color_type, _c, _f, interlace = struct.unpack(">IIBBBBB", chunk[:13])
         elif ctype == b"PLTE":
             palette = chunk
+        elif ctype == b"tRNS":
+            transparency = chunk
         elif ctype == b"IDAT":
             idat.extend(chunk)
         elif ctype == b"IEND":
             break
-    if w is None or bit_depth != 8 or interlace not in (0, None):
+    else:
+        return None
+    if not w or not h or bit_depth != 8 or interlace not in (0, None):
+        return None
+    if color_type == 3 and not palette:
         return None
     if color_type not in (0, 2, 3, 4, 6):
         return None
@@ -500,6 +538,7 @@ def png_to_rgb(data: bytes):
         return None
     prev = bytearray(stride)
     out = bytearray(w * h * 3)
+    alpha = bytearray() if keep_alpha else None
     oi = 0
     ri = 0
     for y in range(h):
@@ -525,6 +564,16 @@ def png_to_rgb(data: bytes):
         elif ft != 0:
             return None
         prev = row
+        if keep_alpha:
+            if color_type in (4, 6):
+                alpha.extend(row[bpp - 1::bpp])
+            elif transparency is not None and color_type == 3:
+                alpha.extend(transparency[i] if i < len(transparency) else 255 for i in row)
+            elif transparency is not None:
+                key = transparency[1::2]
+                alpha.extend(0 if row[i:i+bpp] == key else 255 for i in range(0, stride, bpp))
+            else:
+                alpha.extend(b"\xff" * w)
         if color_type == 6:
             for x in range(w):
                 r, g, b = row[4 * x], row[4 * x + 1], row[4 * x + 2]
@@ -546,9 +595,12 @@ def png_to_rgb(data: bytes):
         elif color_type == 3 and palette is not None:
             for x in range(w):
                 idx = row[x] * 3
-                if idx + 2 < len(palette):
-                    out[oi] = palette[idx]; out[oi + 1] = palette[idx + 1]; out[oi + 2] = palette[idx + 2]
+                if idx + 2 >= len(palette):
+                    return None
+                out[oi] = palette[idx]; out[oi + 1] = palette[idx + 1]; out[oi + 2] = palette[idx + 2]
                 oi += 3
+    if keep_alpha:
+        return w, h, out, alpha
     return w, h, out
 
 

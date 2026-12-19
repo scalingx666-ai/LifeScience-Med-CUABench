@@ -112,13 +112,13 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
                 score += 0.20
     except Exception:
         pass
+    review_png = await _bytes('igv_review.png')
     try:
-        b = await _bytes('igv_review.png')
-        if b:
-            info = png_info(b)
+        if review_png:
+            info = png_info(review_png)
             if info and info[0] >= 1000 and info[1] >= 600:
                 score += 0.15
-            if len(b) >= 8000:
+            if len(review_png) >= 8000:
                 score += 0.10
     except Exception:
         pass
@@ -143,7 +143,7 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
     ob = await _bytes('report.odt')
     if ob:
         try:
-            info = parse_odt(ob)
+            info = parse_odt(ob, expected_png=review_png)
             low = (info.get('text') or '').lower()
             score += 0.05 * sum(1 for h in ('objective', 'methods', 'results', 'conclusions') if h in low) / 4.0
             if info.get('tables'):

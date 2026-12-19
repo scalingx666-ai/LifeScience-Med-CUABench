@@ -252,7 +252,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
         odt = await _bytes(f'{OUT_DIR}/report.odt')
         if odt:
             try:
-                info = parse_odt(odt)
+                info = parse_odt(odt, expected_png=pb)
                 low = (info['text'] or '').lower()
                 score += 0.08 * sum(1 for h in ('objective','methods','results','conclusions') if h in low) / 4.0
                 if info.get('tables'): score += 0.05
@@ -294,7 +294,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
         odt = await _bytes(f'{OUT_DIR}/report.odt')
         if odt:
             try:
-                info = parse_odt(odt)
+                info = parse_odt(odt, expected_png=pb)
                 low = (info['text'] or '').lower()
                 score += 0.07 * sum(1 for h in ('objective','methods','results','conclusions') if h in low) / 4.0
                 if info.get('tables'): score += 0.04
@@ -348,7 +348,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
         odt = await _bytes(f'{OUT_DIR}/report.odt')
         if odt:
             try:
-                info = parse_odt(odt)
+                info = parse_odt(odt, expected_png=pb)
                 low = (info['text'] or '').lower()
                 print('IGV_DBG odt panel heads', [h for h in ('objective','methods','results','conclusions') if h in low], 'tables', len(info.get('tables') or []), 'imgs', info.get('images'), 'drawimg', info.get('has_draw_image'), 'txt', (info.get('text') or '')[:120])
                 score += 0.05 * sum(1 for h in ('objective','methods','results','conclusions') if h in low) / 4.0

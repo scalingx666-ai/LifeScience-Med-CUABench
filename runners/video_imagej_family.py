@@ -1,6 +1,7 @@
 """Video-derived ImageJ task family: config-driven GUI/native checker + oracle."""
 from __future__ import annotations
 import json, sys
+import math
 from pathlib import Path
 try:
     import cua_bench as cb
@@ -293,6 +294,53 @@ async def solve_task(task_cfg, session, here: Path, cfg: dict):
     await session.write_file('/tmp/post_imagej.py', _post_source(cfg))
     await session.run_command('python3 /tmp/post_imagej.py > /tmp/vj_post.log 2>&1', check=False)
 
+def _summary_agreement(table, spec, expected, csv_rows, sheet_rows):
+    """Compare like fields by ID, independent of row order or display precision."""
+    if not table or not expected:
+        return 0.0
+    header = [str(c).strip() for c in table[0]]
+    if any(header.count(c) != 1 for c in spec['cols']):
+        return 0.0
+    key = spec['cols'][0]
+    report = [dict(zip(header, row)) for row in table[1:]]
+    indexed = []
+    for rows in (report, csv_rows, sheet_rows):
+        if not rows and rows is not report:
+            continue
+        by_key = {}
+        for row in rows:
+            name = str(row.get(key, '')).strip()
+            by_key[name] = None if name in by_key else row
+        indexed.append(by_key)
+
+    def agrees(name, ref):
+        rows = [group.get(name) for group in indexed]
+        if not all(rows):
+            return False
+        if key == 'ROI_ID' and any(str(r.get('Field', '')).strip() != str(ref['Field']) for r in rows):
+            return False
+        for col in spec['num']:
+            try:
+                values = [float(r[col]) for r in rows]
+            except (KeyError, TypeError, ValueError, OverflowError):
+                return False
+            if not all(math.isfinite(x) and x >= 0 for x in values):
+                return False
+            small = col in ('Area_Fraction', 'Mean_Circ', 'Mean_Ratio', 'SD_Ratio')
+            if not close(values[0], ref[col], rel=0.10 if col == 'Area_Fraction' else 0.06,
+                         abs_tol=0.02 if small else 2.0):
+                return False
+            # Counts must be identical; measurements can be rounded in Writer.
+            if col in ('N_Objects', 'N_Cells'):
+                if not values[0].is_integer() or min(values) != max(values):
+                    return False
+            elif not math.isclose(min(values), max(values), rel_tol=0.005, abs_tol=0.005):
+                return False
+        return True
+
+    return sum(agrees(k, r) for k, r in expected.items()) / max(len(report), len(expected))
+
+
 async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
     if await gui_only_violated(session):
         print('GUI-ONLY VIOLATION detected; score=0')
@@ -443,6 +491,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
 
     # 3. summary.ods (0.20)
     ods_score = 0.0
+    sheet_rows = []
     ob = await _bytes(f'{OUT_DIR}/summary.ods')
     if ob:
         try:
@@ -463,6 +512,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                     if any(isinstance(c, dict) and c.get('f') for c in r):
                         formula_cells += 1
                     got[str(d.get(keyname, '')).strip()] = d
+                    sheet_rows.append(d)
                 checks = []
                 for key, exp in exp_by_key.items():
                     g = got.get(key)
@@ -511,23 +561,16 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
     ob = await _bytes(f'{OUT_DIR}/report.odt')
     if ob:
         try:
-            info = parse_odt(ob)
+            info = parse_odt(ob, expected_png=pb)
             txt = info.get('text', '') or ''
             low = txt.lower()
             heads = sum(1 for h in ('objective', 'methods', 'results', 'conclusions') if h in low) / 4.0
             odt_score += 0.25 * heads
             tables = info.get('tables', [])
-            tbl_ok = 0.0
-            for t in tables:
-                if len(t) >= len(exp_rows) + 1 and any('Field' in str(c) or 'ROI_ID' in str(c) for c in (t[0] if t else [])):
-                    tbl_ok = 1.0
-                    # check at least one expected field appears
-                    hdr = [str(c).strip() for c in t[0]]
-                    for r in t[1:]:
-                        if any(str(r[0]).strip() == str(e['rows'][0].get('Field', '')) for r in t[1:] if r):
-                            pass
-                    break
-            odt_score += 0.3 * min(tbl_ok + (0.2 if len(tables) > 0 else 0), 1.0)
+            tbl_ok = max((_summary_agreement(t, spec, exp_by_key, got_rows, sheet_rows)
+                          for t in tables), default=0.0)
+            if tables:
+                odt_score += 0.3 * (0.2 + 0.8 * tbl_ok)
             # numbers present
             ntot = nok = 0
             for er in exp_rows[:4]:
