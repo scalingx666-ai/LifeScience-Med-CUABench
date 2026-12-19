@@ -21,3 +21,18 @@ def test_corrupt_low():
     files={f'/home/cua/out/{n}': b'garbage' for n in ['lead_variant.csv','region_summary.csv','summary.ods','region_stats.ods','igv_session.xml','region_session.xml','locus_lead_session.xml','report.odt','igv_panel.xcf','igv_panel.png']}
     sc=asyncio.run(mod.evaluate(mod.load()[0], MockSession(files)))[0]
     assert sc < 0.25
+
+
+def test_malformed_or_duplicate_lead_cannot_receive_csv_credit():
+    header = b'rsid,chrom,pos,ref,alt,info_af,info_dp\n'
+    row = b'rs136152,22,36655261,C,T,0.9998,18321\n'
+
+    def score(body):
+        files = {'/home/cua/out/lead_variant.csv': header + body}
+        return asyncio.run(mod.evaluate(mod.load()[0], MockSession(files)))[0]
+
+    assert score(row) == 0.278
+    assert score(row + row) == 0
+    assert score(row.replace(b'36655261', b'NA')) == 0
+    assert score(row.replace(b'36655261', b'36655261.5')) == 0
+    assert score(b'rs136152,22\n') == 0
