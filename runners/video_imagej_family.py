@@ -424,7 +424,11 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 row = {hdr[i]: raw[i] for i in range(len(hdr))}
                 got_rows.append(row)
             keyname = 'ROI_ID' if cfg['variant'] == 'roi_intensity' else 'Field'
-            byk = {str(r.get(keyname, '')).strip(): r for r in got_rows}
+            byk = {}
+            for row in got_rows:
+                key = row.get(keyname, '').strip()
+                # A duplicated field or ROI is ambiguous regardless of row order.
+                byk[key] = None if key in byk else row
             checks = []
             for key, exp in exp_by_key.items():
                 g = byk.get(key)
@@ -438,7 +442,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                     except Exception:
                         ok = False
                 checks.append(ok)
-            csv_score += 0.8 * (sum(1 for x in checks if x) / max(len(checks), 1))
+            csv_score += 0.8 * sum(checks) / max(len(checks), len(rr) - 1, 1)
     score += 0.15 * min(csv_score, 1.0)
 
     # 3. summary.ods (0.20)

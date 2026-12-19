@@ -485,9 +485,10 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
                 if 'excluded' in str(row[0]).lower() and _cell_num(row[1]) == 2:
                     has_e = True
         checks += [has_v, has_e]
-        # 10 rows present
-        n_field_rows = sum(1 for row in vals[1:] if row and str(row[0]).startswith('Field') and len(str(row[0])) == 7)
-        checks.append(n_field_rows >= 10)
+        expected_fields = e['valid_fields'] + [r['field'] for r in e['excluded']]
+        field_rows = [str(row[0]).strip() for row in vals[1:]
+                      if row and str(row[0]).strip().startswith('Field')]
+        checks.append(sorted(field_rows) == sorted(expected_fields))
         qc_score = sum(1 for x in checks if x) / len(checks)
     score += 0.03 * qc_score
 

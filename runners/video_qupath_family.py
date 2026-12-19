@@ -265,13 +265,19 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 keys = {k.strip().lower(): k for k in raw[0].keys() if k}
                 ci = keys.get('image'); cc = keys.get('classification') or keys.get('class'); cd = keys.get('nucleus: dab od mean')
                 if ci and cc and cd:
-                    score += 0.02
                     got = {}
+                    in_scope = True
                     for r in raw:
                         img = Path(str(r.get(ci,'')).strip()).stem
                         cls = str(r.get(cc,'')).strip()
-                        if img in valid and cls in ('Positive','Negative'):
+                        if img not in valid:
+                            in_scope = False
+                        elif cls in ('Positive','Negative'):
                             got.setdefault(img, []).append((cls, float(str(r.get(cd,'')).replace(',',''))))
+                    # A failed case belongs in the project and QC sheet only.
+                    # Keep partial credit for correct measurements of valid cases.
+                    if in_scope:
+                        score += 0.02
                     for name in valid:
                         exp = cases_exp[name]; g = got.get(name, [])
                         if not g: continue
@@ -336,12 +342,18 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 vals = sheet_values(sheets, 'Cases')
                 hdr = [str(x) for x in (vals[0] if vals else [])]
                 req = ['CaseID','Image','Tissue','Total_Cells','Positive_Cells','Negative_Cells','Positive_Pct','Mean_DAB_All','Mean_DAB_Positive','Mean_DAB_Negative']
-                if all(c in hdr for c in req): score += 0.015
                 by = {}
+                expected_ids = {cases_exp[n]['case_id']: n for n in valid}
+                in_scope = True
                 for r in sheets['Cases'][1:]:
-                    if not r: continue
+                    if not any(c.get('v') not in (None, '') for c in r): continue
                     d = {hdr[i]: (r[i].get('v') if i<len(r) else None) for i in range(len(hdr))}
-                    by[str(d.get('CaseID'))] = d
+                    case_id = str(d.get('CaseID'))
+                    if case_id in by or Path(str(d.get('Image'))).stem != expected_ids.get(case_id):
+                        in_scope = False
+                    by[case_id] = d
+                if in_scope and by.keys() == expected_ids.keys() and all(c in hdr for c in req):
+                    score += 0.015
                 for name in valid:
                     exp=cases_exp[name]; g=by.get(exp['case_id'])
                     if not g: continue
@@ -352,11 +364,16 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                     except Exception: pass
                 print('QP_DBG ods', by, 'formula', any(c.get('f') for r in sheets['Cases'][1:] for c in r), 'qc', sheet_values(sheets, 'QC') if 'QC' in sheets else None)
                 if any(c.get('f') for r in sheets['Cases'][1:] for c in r): score += 0.01
-            if 'QC' in sheets:
+            if 'QC' in sheets and len(valid) < len(cfg['images']):
                 qv = sheet_values(sheets, 'QC')
-                for row in qv:
-                    if row and any(str(x) in ('Case05','P05') for x in row if x is not None):
-                        if any('fail' in str(x).lower() for x in row if x is not None): score += 0.01
+                if qv and qv[0][:4] == ['CaseID', 'Image', 'QC_Status', 'QC_Reason']:
+                    for name in cfg['images']:
+                        if name in valid:
+                            continue
+                        exp = cases_exp[name]
+                        records = [row for row in qv[1:] if row and row[0] == exp['case_id']]
+                        if len(records) == 1 and records[0][1:4] == [name, 'fail', exp['qc_reason']]:
+                            score += 0.01
             if cfg.get('chart') and charts and any(c.get('series',0)>=1 for c in charts): score += 0.015
         except Exception: pass
     # ODT 0.15
