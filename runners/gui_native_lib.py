@@ -160,6 +160,8 @@ def parse_ods(data: bytes):
                 if t and not title:
                     title = t
         charts.append({"path": n, "has_chart": True, "series": nseries, "title": title, "class": cls})
+    from runners.ods_check import check_caches
+    check_caches(sheets)
     return sheets, charts
 
 

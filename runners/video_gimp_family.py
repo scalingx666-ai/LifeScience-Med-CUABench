@@ -73,7 +73,7 @@ for r in rows:
 cols=['Condition','Mean_Signal','Positivity','Signal_Norm']
 lines=[','.join(cols)]+[','.join(str(r[c]) for c in cols) for r in out_rows]
 (OUT/'summary.csv').write_text('\n'.join(lines)+'\n')
-ods_rows=[cols]+[[r['Condition'],r['Mean_Signal'],r['Positivity'],{'v':r['Signal_Norm'],'f':f'=ROUND(B{i+2}/$B$2,4)'}] for i,r in enumerate(out_rows)]
+ods_rows=[cols]+[[r['Condition'],r['Mean_Signal'],r['Positivity'],{'v':r['Signal_Norm'],'f':f'=ROUND([.B{i+2}]/[.$B$2];4)'}] for i,r in enumerate(out_rows)]
 (OUT/'summary.ods').write_bytes(build_ods({'Summary':ods_rows}, chart_sheet='Summary', chart_title='Mean Signal by Condition'))
 png=(OUT/'fluorescence_panel.png').read_bytes() if (OUT/'fluorescence_panel.png').exists() else None
 sections=[('Objective',['Assemble a labeled four-condition fluorescence panel in GIMP and summarize signal changes in LibreOffice.']),

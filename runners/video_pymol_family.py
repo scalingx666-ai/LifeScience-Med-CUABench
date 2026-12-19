@@ -99,8 +99,8 @@ if variant == 'clean':
     rows=[['Metric','Value'],['Atoms',n_atoms],['Residues',n_res],['Chains','A'],['Removed_Waters',waters]]
     cols=['Metric','Value']
     (OUT/'summary.csv').write_text('Metric,Value\nAtoms,%d\nResidues,%d\nChains,A\nRemoved_Waters,%d\n' % (n_atoms,n_res,waters))
-    ods_rows=[cols,['Atoms',{'v':n_atoms,'f':'=VALUE(B2)'}],['Residues',n_res],['Chains','A'],['Removed_Waters',waters]]
-    (OUT/'summary.ods').write_bytes(build_ods({'Summary':ods_rows}))
+    ods_rows=[cols,['Atoms',{'v':n_atoms,'f':'=SUM([Chains.B2:.B2])'}],['Residues',n_res],['Chains','A'],['Removed_Waters',waters]]
+    (OUT/'summary.ods').write_bytes(build_ods({'Summary':ods_rows, 'Chains':[['Chain','Atoms'],['A',n_atoms]]}))
     png=(OUT/f'{stem}_clean.png').read_bytes() if (OUT/f'{stem}_clean.png').exists() else None
     sections=[('Objective',[CFG.get('objective','Clean the protein structure in PyMOL and report structure counts.')]),
               ('Methods',['Loaded the PDB in PyMOL, removed waters/non-protein/other chains, saved a cleaned PDB, PNG render and PSE session, and summarized counts in LibreOffice Calc and Writer.']),
@@ -126,8 +126,9 @@ else:
     cols=['Chain','ResName','ResNum','MinDistance_A']
     lines=[','.join(cols)]+[','.join(str(r[c]) for c in cols) for r in rows]
     (OUT/'pocket_residues.csv').write_text('\n'.join(lines)+'\n')
-    ods_rows=[cols]+[[r['Chain'],r['ResName'],r['ResNum'],{'v':r['MinDistance_A'],'f':f'=ROUND(D{i+2},3)'}] for i,r in enumerate(rows)]
-    (OUT/'summary.ods').write_bytes(build_ods({'Pocket':ods_rows}))
+    source = [['MinDistance_A']] + [[best[r['Chain'], r['ResName'], r['ResNum']]] for r in rows]
+    ods_rows=[cols]+[[r['Chain'],r['ResName'],r['ResNum'],{'v':r['MinDistance_A'],'f':f'=ROUND([Source.A{i+2}];3)'}] for i,r in enumerate(rows)]
+    (OUT/'summary.ods').write_bytes(build_ods({'Pocket':ods_rows, 'Source':source}))
     png=(OUT/'pocket.png').read_bytes() if (OUT/'pocket.png').exists() else None
     sections=[('Objective',[CFG.get('objective','Identify ligand-pocket residues in PyMOL and report them.')]),
               ('Methods',[f'Loaded {pdb} in PyMOL, selected {lig} chain A and protein residues within {cutoff} A, rendered a pocket PNG and PSE, and reported residue contacts in Calc/Writer.']),
