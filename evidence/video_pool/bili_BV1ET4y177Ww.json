@@ -1,0 +1,50 @@
+{
+ "video_id": "bili_BV1ET4y177Ww",
+ "platform": "bilibili",
+ "platform_id": "BV1ET4y177Ww",
+ "source_url": "https://www.bilibili.com/video/BV1ET4y177Ww/",
+ "title": "科研插图练习（十八-慢速讲解版）",
+ "channel": "Panda科研绘图",
+ "language": "zh",
+ "duration_s": 1486.0,
+ "query": "GIMP 科研 绘图 教程",
+ "software": "figure",
+ "harvested_at": "2026-12-21T00:48:54+08:00",
+ "processed_at": "2026-12-21T03:04:42+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "要想生活过得去.......拿错文案了.....\n欢迎收看今天的插图教程（慢速讲解版）\n期刊：Nature Plants\n文献名称：Root architecture and hydraulics converge for acclimation to changing water availability\n矢量插图链接：https://pan.baidu.com/s/1UbgPy3JejhJv9ik6iP8lHg 提取码: ugq8\n感谢支持!欢迎点赞！欢迎转发！您的支持是我们前进的动力！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "科研插图练习（十八-慢速讲解版）",
+    "要想生活过得去.......拿错文案了....."
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 668.7,
+   "frac": 0.45,
+   "lines": [
+    "欢迎收看今天的插图教程（慢速讲解版）",
+    "期刊：Nature Plants"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1485.0,
+   "frac": 0.9,
+   "lines": [
+    "感谢支持!欢迎点赞！欢迎转发！您的支持是我们前进的动力！",
+    "科研插图练习",
+    "十八-慢速讲解版"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

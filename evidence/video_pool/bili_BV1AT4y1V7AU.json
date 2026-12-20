@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1AT4y1V7AU",
+ "platform": "bilibili",
+ "platform_id": "BV1AT4y1V7AU",
+ "source_url": "https://www.bilibili.com/video/BV1AT4y1V7AU/",
+ "title": "【教程】DS分子对接后Pymol作图方法",
+ "channel": "第二十三只",
+ "language": "zh",
+ "duration_s": 832.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "学习使用过DS和pymol不久，还望大佬指教\n觉得有些许用处的同学还望给个大拇指、钢镚、小星星，谢谢官家了",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【教程】DS分子对接后Pymol作图方法",
+    "学习使用过DS和pymol不久，还望大佬指教"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 374.4,
+   "frac": 0.45,
+   "lines": [
+    "学习使用过DS和pymol不久，还望大佬指教",
+    "觉得有些许用处的同学还望给个大拇指、钢镚、小星星，谢谢官家了"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 831.0,
+   "frac": 0.9,
+   "lines": [
+    "觉得有些许用处的同学还望给个大拇指、钢镚、小星星，谢谢官家了",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

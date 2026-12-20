@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1xxT56TEUz",
+ "platform": "bilibili",
+ "platform_id": "BV1xxT56TEUz",
+ "source_url": "https://www.bilibili.com/video/BV1xxT56TEUz/",
+ "title": "ZEISS ZEN图像处理常见问题——如何分析荧光强度",
+ "channel": "蔡司显微镜官方",
+ "language": "zh",
+ "duration_s": 163.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "通过本课程的学习，你将了解如何分析荧光强度",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ZEISS ZEN图像处理常见问题——如何分析荧光强度",
+    "通过本课程的学习，你将了解如何分析荧光强度"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 73.4,
+   "frac": 0.45,
+   "lines": [
+    "通过本课程的学习，你将了解如何分析荧光强度",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 162.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "ZEISS ZEN图像处理常见问题——如何分析荧光强度 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

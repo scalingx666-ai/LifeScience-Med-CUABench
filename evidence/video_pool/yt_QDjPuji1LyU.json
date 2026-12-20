@@ -1,0 +1,56 @@
+{
+ "video_id": "yt_QDjPuji1LyU",
+ "platform": "youtube",
+ "platform_id": "QDjPuji1LyU",
+ "source_url": "https://www.youtube.com/watch?v=QDjPuji1LyU",
+ "title": "ClustalW | Multiple Sequence Alignment | Intro & Homepage | Lecture 3, Part 1 by Dr. Muhammad Naved",
+ "channel": "Dr. Muhammad Naveed",
+ "language": "en",
+ "duration_s": 574.0,
+ "query": "Clustal Omega multiple sequence alignment tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:35+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ClustalW | Multiple Sequence Alignment | Intro & Homepage | Lecture 3, Part 1 by Dr. Muhammad Naved",
+    "Channel: Dr. Muhammad Naveed",
+    "Search query: Clustal Omega multiple sequence alignment tutorial",
+    "Software family: cloning",
+    "Language: en",
+    "ClustalW",
+    "Multiple Sequence Alignment",
+    "Intro & Homepage"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 258.3,
+   "frac": 0.45,
+   "lines": [
+    "Lecture 3",
+    "Part 1 by Dr. Muhammad Naved"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 573.0,
+   "frac": 0.9,
+   "lines": [
+    "ClustalW | Multiple Sequence Alignment | Intro & Homepage | Lecture 3, Part 1 by Dr. Muhammad Naved",
+    "Channel: Dr. Muhammad Naveed",
+    "Search query: Clustal Omega multiple sequence alignment tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

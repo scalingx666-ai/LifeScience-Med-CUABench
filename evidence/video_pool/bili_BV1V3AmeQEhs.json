@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1V3AmeQEhs",
+ "platform": "bilibili",
+ "platform_id": "BV1V3AmeQEhs",
+ "source_url": "https://www.bilibili.com/video/BV1V3AmeQEhs/",
+ "title": "分子对接前pymol处理",
+ "channel": "芦荟小淘",
+ "language": "zh",
+ "duration_s": 523.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "up自用学习记录分子对接学习过程，之前下载也花了很大功夫，但是没记录，声音比较小，第一次录视频，大家见谅(￣▽￣)\"",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "分子对接前pymol处理",
+    "up自用学习记录分子对接学习过程，之前下载也花了很大功夫，但是没记录，声音比较小，第一次录视频，大家见谅(￣▽￣)\""
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 235.3,
+   "frac": 0.45,
+   "lines": [
+    "up自用学习记录分子对接学习过程，之前下载也花了很大功夫，但是没记录，声音比较小，第一次录视频，大家见谅(￣▽￣)\"",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 522.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "分子对接前pymol处理 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

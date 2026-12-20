@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_TJgmOdTEL4E",
+ "platform": "youtube",
+ "platform_id": "TJgmOdTEL4E",
+ "source_url": "https://www.youtube.com/watch?v=TJgmOdTEL4E",
+ "title": "How To Perform Normality Tests In GraphPad Prism",
+ "channel": "Steven Bradburn",
+ "language": "en",
+ "duration_s": 251.0,
+ "query": "GraphPad Prism survival curve tutorial",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:35:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How To Perform Normality Tests In GraphPad Prism",
+    "Channel: Steven Bradburn",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 113.0,
+   "frac": 0.45,
+   "lines": [
+    "How To Perform Normality Tests In GraphPad Prism",
+    "Channel: Steven Bradburn",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 250.0,
+   "frac": 0.9,
+   "lines": [
+    "How To Perform Normality Tests In GraphPad Prism",
+    "Channel: Steven Bradburn",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

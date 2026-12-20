@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_GrhM-QwyRPk",
+ "platform": "youtube",
+ "platform_id": "GrhM-QwyRPk",
+ "source_url": "https://www.youtube.com/watch?v=GrhM-QwyRPk",
+ "title": "How to use Endnote 20 for referencing. A beginner’s guide",
+ "channel": "Public Health Resources",
+ "language": "en",
+ "duration_s": 1090.0,
+ "query": "EndNote tutorial references",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:35:22+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to use Endnote 20 for referencing. A beginner’s guide",
+    "Channel: Public Health Resources",
+    "Search query: EndNote tutorial references",
+    "Software family: reference",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 490.5,
+   "frac": 0.45,
+   "lines": [
+    "How to use Endnote 20 for referencing. A beginner’s guide",
+    "Channel: Public Health Resources",
+    "Search query: EndNote tutorial references",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 1089.0,
+   "frac": 0.9,
+   "lines": [
+    "How to use Endnote 20 for referencing. A beginner’s guide",
+    "Channel: Public Health Resources",
+    "Search query: EndNote tutorial references",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

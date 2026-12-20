@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_C2g37X_uMok",
+ "platform": "youtube",
+ "platform_id": "C2g37X_uMok",
+ "source_url": "https://www.youtube.com/watch?v=C2g37X_uMok",
+ "title": "Ensembl Genome Browser",
+ "channel": "Ensembl Training",
+ "language": "en",
+ "duration_s": 890.0,
+ "query": "Ensembl genome browser tutorial",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:36:28+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Ensembl Genome Browser",
+    "Channel: Ensembl Training",
+    "Search query: Ensembl genome browser tutorial",
+    "Software family: genomics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 400.5,
+   "frac": 0.45,
+   "lines": [
+    "Ensembl Genome Browser",
+    "Channel: Ensembl Training",
+    "Search query: Ensembl genome browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 889.0,
+   "frac": 0.9,
+   "lines": [
+    "Ensembl Genome Browser",
+    "Channel: Ensembl Training",
+    "Search query: Ensembl genome browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

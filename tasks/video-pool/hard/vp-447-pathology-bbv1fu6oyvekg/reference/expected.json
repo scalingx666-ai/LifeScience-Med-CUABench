@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-447-pathology-bbv1fu6oyvekg",
+  "title": "数字化病理切片标注、分割与计数｜Cellprofiler软件对免疫荧光强调分",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Cellprofiler软件对免疫荧光强调分析」（https://www.bilibili.com/video/BV1Fu6oYvEKg/，作者/频道：未知，时长约 315.3s，证据类型：frame_ocr，证据时间点：25.2, 176.6, 290.1s）。\n任务目标：按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Cellprofiler软件对免疫荧光强调分析。\n输入位于 /home/cua/data/：\n- `/home/cua/data/cell_segmentation_summary_raw.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。\n2. 启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`MendyecondenOljeds / G_Me / C_tportTospresdheet / 因为它是蓝色的 / Q本`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。\n4. 使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。\n5. 运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CdmyOhie / OAPI_outines / Cell_Count / Positive_pct。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1Fu6oYvEKg` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/cell_segmentation_summary.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：CdmyOhie、OAPI_outines、Cell_Count、Positive_pct。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Cellprofiler软件对免疫荧光强调分析。",
+  "steps": [
+    "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+    "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`MendyecondenOljeds / G_Me / C_tportTospresdheet / 因为它是蓝色的 / Q本`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+    "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+    "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CdmyOhie / OAPI_outines / Cell_Count / Positive_pct。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1Fu6oYvEKg` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "QuPath / CellProfiler / Cellpose / ilastik + LibreOffice",
+  "category": "pathology",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1Fu6oYvEKg",
+    "platform": "bilibili",
+    "platform_id": "BV1Fu6oYvEKg",
+    "url": "https://www.bilibili.com/video/BV1Fu6oYvEKg/",
+    "title": "Cellprofiler软件对免疫荧光强调分析",
+    "channel": "",
+    "duration_s": 315.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      25.2,
+      176.6,
+      290.1
+    ],
+    "ocr_excerpt": [
+      "t=25.2s: 春风得意的海的-blb市 | referencedbeforeassignnent | Celholler 42.kOppg ICWhenlle | Rl+t T indons Hel | CNamesledTpens | GMetada | GColoTocray | 要研究的参数有颜色灰度化转换，设定参数测量和导出这",
+      "t=176.6s: Input image, cycle #1 | IVO | 100 | 200 | x00 | 300 | 400 | 400",
+      "t=290.1s: otLcel-MferDih | Z1 | L1 | Iniensiiy | NTeDIy_CREY_DKA | [nngeobjectxaChildren,IntensitlntensitEntensit:latensit:EntensitEatensit:IntensitEntesit | A | B"
+    ]
+  },
+  "inputs": {
+    "cell_segmentation_summary_raw.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nCdmyOhie,9,34.1,32.6,pass\nColoTory,57,66.9,88.9,pass\nGColoTocray,4,51.0,85.98,review\nIVO,99,74.5,8.64,pass\nOAPI_outines,184,27.9,52.69,review\nNoise28,0,0,0,0\nCdmyOhie,9,34.1,32.6,pass\n",
+    "image_metadata.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nCdmyOhie,9,34.1,32.6,pass\nCdmyOhie,9,34.1,32.6,pass\nColoTory,57,66.9,88.9,pass\nGColoTocray,4,51.0,85.98,review\nIVO,99,74.5,8.64,pass\nOAPI_outines,184,27.9,52.69,review\nNoise79,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/cell_segmentation_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status",
+        "CdmyOhie,9,34.1,32.6,pass",
+        "ColoTory,57,66.9,88.9,pass",
+        "GColoTocray,4,51.0,85.98,review",
+        "IVO,99,74.5,8.64,pass",
+        "OAPI_outines,184,27.9,52.69,review"
+      ],
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "CdmyOhie",
+        "ColoTory",
+        "GColoTocray"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "CellQuant": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "CdmyOhie",
+            "9",
+            "34.1",
+            "32.6",
+            "pass"
+          ],
+          [
+            "ColoTory",
+            "57",
+            "66.9",
+            "88.9",
+            "pass"
+          ],
+          [
+            "GColoTocray",
+            "4",
+            "51.0",
+            "85.98",
+            "review"
+          ],
+          [
+            "IVO",
+            "99",
+            "74.5",
+            "8.64",
+            "pass"
+          ],
+          [
+            "OAPI_outines",
+            "184",
+            "27.9",
+            "52.69",
+            "review"
+          ]
+        ]
+      },
+      "sheet_name": "CellQuant",
+      "chart": true,
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "CdmyOhie",
+        "ColoTory",
+        "GColoTocray"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "数字化病理切片标注、分割与计数｜Cellprofiler软件对免疫荧光强调分",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Cellprofiler软件对免疫荧光强调分析。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+              "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`MendyecondenOljeds / G_Me / C_tportTospresdheet / 因为它是蓝色的 / Q本`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+              "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+              "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CdmyOhie / OAPI_outines / Cell_Count / Positive_pct。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1Fu6oYvEKg` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "CdmyOhie; OAPI_outines; Cell_Count; Positive_pct"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "CdmyOhie",
+            "9",
+            "34.1",
+            "32.6",
+            "pass"
+          ],
+          [
+            "ColoTory",
+            "57",
+            "66.9",
+            "88.9",
+            "pass"
+          ],
+          [
+            "GColoTocray",
+            "4",
+            "51.0",
+            "85.98",
+            "review"
+          ],
+          [
+            "IVO",
+            "99",
+            "74.5",
+            "8.64",
+            "pass"
+          ],
+          [
+            "OAPI_outines",
+            "184",
+            "27.9",
+            "52.69",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "CdmyOhie",
+        "OAPI_outines",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "数字化病理切片标注、分割与计数｜Cellprofiler软件对免疫荧光强调分",
+      "labels": [
+        "CdmyOhie",
+        "OAPI_outines",
+        "Cell_Count",
+        "Positive_pct"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1Fu6oYvEKg\", \"fields\": [\"Region\", \"Cell_Count\", \"Positive_pct\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    }
+  ],
+  "must_contain": [
+    "CdmyOhie",
+    "OAPI_outines",
+    "Cell_Count",
+    "Positive_pct"
+  ],
+  "evidence": {
+    "timestamps": [
+      25.2,
+      176.6,
+      290.1
+    ],
+    "ocr_excerpt": [
+      "t=25.2s: 春风得意的海的-blb市 | referencedbeforeassignnent | Celholler 42.kOppg ICWhenlle | Rl+t T indons Hel | CNamesledTpens | GMetada | GColoTocray | 要研究的参数有颜色灰度化转换，设定参数测量和导出这",
+      "t=176.6s: Input image, cycle #1 | IVO | 100 | 200 | x00 | 300 | 400 | 400",
+      "t=290.1s: otLcel-MferDih | Z1 | L1 | Iniensiiy | NTeDIy_CREY_DKA | [nngeobjectxaChildren,IntensitlntensitEntensit:latensit:EntensitEatensit:IntensitEntesit | A | B"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Fu6oYvEKg",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Fu6oYvEKg/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Fu6oYvEKg.json"
+  }
+}

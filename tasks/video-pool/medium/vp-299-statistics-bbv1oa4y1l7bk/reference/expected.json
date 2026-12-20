@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-299-statistics-bbv1oa4y1l7bk",
+  "title": "生物统计数据清洗、检验与图表导出｜SPSS数据分析-数据检查04-多重共线性的",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「SPSS数据分析-数据检查04-多重共线性的诊断和解决办法」（https://www.bilibili.com/video/BV1oa4y1L7Bk/，作者/频道：DataSense，时长约 658.1s，证据类型：frame_ocr，证据时间点：52.6, 289.6, 605.5s）。\n任务目标：复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：SPSS数据分析-数据检查04-多重共线性的诊断和解决办法。\n输入位于 /home/cua/data/：\n- `/home/cua/data/group_comparison_results_raw.csv`: 表格（6 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（6 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`简单交互效应可视化工具 / 删除几余变量后的结果 / 共线性的处理方法 / 参考 / Python数据科学技术交流QQ`定位视频中演示的菜单、面板或按钮。\n3. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n4. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n5. 检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：在线绘制中介效应图 / 里分享可以联系我QQ675495787 / N / Mean_SD。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/group_comparison_results.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：在线绘制中介效应图、里分享可以联系我QQ675495787、N、Mean_SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：SPSS数据分析-数据检查04-多重共线性的诊断和解决办法。",
+  "steps": [
+    "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`简单交互效应可视化工具 / 删除几余变量后的结果 / 共线性的处理方法 / 参考 / Python数据科学技术交流QQ`定位视频中演示的菜单、面板或按钮。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：在线绘制中介效应图 / 里分享可以联系我QQ675495787 / N / Mean_SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1oa4y1L7Bk",
+    "platform": "bilibili",
+    "platform_id": "BV1oa4y1L7Bk",
+    "url": "https://www.bilibili.com/video/BV1oa4y1L7Bk/",
+    "title": "SPSS数据分析-数据检查04-多重共线性的诊断和解决办法",
+    "channel": "DataSense",
+    "duration_s": 658.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      52.6,
+      289.6,
+      605.5
+    ],
+    "ocr_excerpt": [
+      "t=52.6s: 多重共线性的诊断 | 微博@mlln-cn，并附上文章url链接，我就能回答你的问题奥！ | 2828年89月10日 | 常用工具 | 绘图软件 | 在线绘制中介效应图 | 神经网络可视化 | 我们通常在线性回归或者多元方差分析中听过这个词，它通常指的是当回归模型中的自变量相关太高时，它们将无法独",
+      "t=289.6s: *输出1 [文档1] - I8M SPSS Statistics 查看器 | 口 | × | 文件E | 编辑（E) | 查看 | 数据 | 转换①",
+      "t=605.5s: qupyter.cn | #SPSS | 问卷数据分析 | 赞助 | 持续创造有价值的内容，我需要你的帮助 | 推荐使用微信支付 | 推荐使用支付宝 | Help me to Continue"
+    ]
+  },
+  "inputs": {
+    "group_comparison_results_raw.csv": "Comparison,N,Mean_SD,P_Value,Significance\n里分享可以联系我QQ675495787,39,20.99,0.0052,**\nNoise97,0,0,0,0\n在线绘制中介效应图,121,86.78,0.0012,**\n在线绘制中介效应图,121,86.78,0.0012,**\n多重共线性的诊断,149,4.77,0.0089,**\n打开回归对话框,96,73.33,0.0011,**\n",
+    "replicate_measurements.csv": "Comparison,N,Mean_SD,P_Value,Significance\n在线绘制中介效应图,121,86.78,0.0012,**\n多重共线性的诊断,149,4.77,0.0089,**\n打开回归对话框,96,73.33,0.0011,**\n里分享可以联系我QQ675495787,39,20.99,0.0052,**\nNoise64,0,0,0,0\n在线绘制中介效应图,121,86.78,0.0012,**\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/group_comparison_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Comparison,N,Mean_SD,P_Value,Significance",
+        "在线绘制中介效应图,121,86.78,0.0012,**",
+        "多重共线性的诊断,149,4.77,0.0089,**",
+        "打开回归对话框,96,73.33,0.0011,**",
+        "里分享可以联系我QQ675495787,39,20.99,0.0052,**"
+      ],
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "在线绘制中介效应图",
+        "多重共线性的诊断",
+        "打开回归对话框",
+        "里分享可以联系我QQ675495787"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Comparison",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Statistics": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "在线绘制中介效应图",
+            "121",
+            "86.78",
+            "0.0012",
+            "**"
+          ],
+          [
+            "多重共线性的诊断",
+            "149",
+            "4.77",
+            "0.0089",
+            "**"
+          ],
+          [
+            "打开回归对话框",
+            "96",
+            "73.33",
+            "0.0011",
+            "**"
+          ],
+          [
+            "里分享可以联系我QQ675495787",
+            "39",
+            "20.99",
+            "0.0052",
+            "**"
+          ]
+        ]
+      },
+      "sheet_name": "Statistics",
+      "chart": false,
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "在线绘制中介效应图",
+        "多重共线性的诊断",
+        "打开回归对话框",
+        "里分享可以联系我QQ675495787"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物统计数据清洗、检验与图表导出｜SPSS数据分析-数据检查04-多重共线性的",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：SPSS数据分析-数据检查04-多重共线性的诊断和解决办法。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`简单交互效应可视化工具 / 删除几余变量后的结果 / 共线性的处理方法 / 参考 / Python数据科学技术交流QQ`定位视频中演示的菜单、面板或按钮。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：在线绘制中介效应图 / 里分享可以联系我QQ675495787 / N / Mean_SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "在线绘制中介效应图; 里分享可以联系我QQ675495787; N; Mean_SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "在线绘制中介效应图",
+            "121",
+            "86.78",
+            "0.0012",
+            "**"
+          ],
+          [
+            "多重共线性的诊断",
+            "149",
+            "4.77",
+            "0.0089",
+            "**"
+          ],
+          [
+            "打开回归对话框",
+            "96",
+            "73.33",
+            "0.0011",
+            "**"
+          ],
+          [
+            "里分享可以联系我QQ675495787",
+            "39",
+            "20.99",
+            "0.0052",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "在线绘制中介效应图",
+        "里分享可以联系我QQ675495787",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物统计数据清洗、检验与图表导出｜SPSS数据分析-数据检查04-多重共线性的",
+      "labels": [
+        "在线绘制中介效应图",
+        "里分享可以联系我QQ675495787",
+        "N",
+        "Mean_SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "在线绘制中介效应图",
+    "里分享可以联系我QQ675495787",
+    "N",
+    "Mean_SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      52.6,
+      289.6,
+      605.5
+    ],
+    "ocr_excerpt": [
+      "t=52.6s: 多重共线性的诊断 | 微博@mlln-cn，并附上文章url链接，我就能回答你的问题奥！ | 2828年89月10日 | 常用工具 | 绘图软件 | 在线绘制中介效应图 | 神经网络可视化 | 我们通常在线性回归或者多元方差分析中听过这个词，它通常指的是当回归模型中的自变量相关太高时，它们将无法独",
+      "t=289.6s: *输出1 [文档1] - I8M SPSS Statistics 查看器 | 口 | × | 文件E | 编辑（E) | 查看 | 数据 | 转换①",
+      "t=605.5s: qupyter.cn | #SPSS | 问卷数据分析 | 赞助 | 持续创造有价值的内容，我需要你的帮助 | 推荐使用微信支付 | 推荐使用支付宝 | Help me to Continue"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1oa4y1L7Bk",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1oa4y1L7Bk/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1oa4y1L7Bk.json"
+  }
+}

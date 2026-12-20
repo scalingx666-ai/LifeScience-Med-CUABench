@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-022-figure-bbv19myszbejk",
+  "title": "GIMP/Inkscape 图件清理与面板组合｜科研技巧分享：Banana快速AI科研绘图",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「科研技巧分享：Banana快速AI科研绘图」（https://www.bilibili.com/video/BV19mySzbEJk/，作者/频道：未知，时长约 233.7s，证据类型：frame_ocr，证据时间点：18.7, 130.9, 215.0s）。\n任务目标：复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：科研技巧分享：Banana快速AI科研绘图。\n输入位于 /home/cua/data/：\n- `/home/cua/data/export_checks_raw.csv`: 表格（5 行数据；列：Figure, Layers, Width_px, DPI, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Figure, Layers, Width_px, DPI, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。\n2. 启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`汇报人陈文杰 / 陈文杰制作ppt初稿进行PPT汇报 / 时间2026.11.17 / AI集成站简介 / CENERALSOUSVYORETY`定位视频中演示的菜单、面板或按钮。\n3. 建立图层/分组，调整缩放、对齐与面板间距。\n4. 添加文字标签、箭头/比例尺与统一字体颜色。\n5. 在导出对话框中设置 DPI、尺寸与背景，检查预览。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/export_checks_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Banana / 经世政用 / Layers / Width_px。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/export_checks.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Banana、经世政用、Layers、Width_px。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：科研技巧分享：Banana快速AI科研绘图。",
+  "steps": [
+    "打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。",
+    "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`汇报人陈文杰 / 陈文杰制作ppt初稿进行PPT汇报 / 时间2026.11.17 / AI集成站简介 / CENERALSOUSVYORETY`定位视频中演示的菜单、面板或按钮。",
+    "建立图层/分组，调整缩放、对齐与面板间距。",
+    "添加文字标签、箭头/比例尺与统一字体颜色。",
+    "在导出对话框中设置 DPI、尺寸与背景，检查预览。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/export_checks_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Banana / 经世政用 / Layers / Width_px。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GIMP / Inkscape + LibreOffice",
+  "category": "figure",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV19mySzbEJk",
+    "platform": "bilibili",
+    "platform_id": "BV19mySzbEJk",
+    "url": "https://www.bilibili.com/video/BV19mySzbEJk/",
+    "title": "科研技巧分享：Banana快速AI科研绘图",
+    "channel": "",
+    "duration_s": 233.7,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      18.7,
+      130.9,
+      215.0
+    ],
+    "ocr_excerpt": [
+      "t=18.7s: 中南大学 | CENTRALSOUTHUNVERSTY | 品 | Banana | 2 | 第五组：刘珏（分享，解释BananaAi的绘图流程） | 何梦琳（按照流程进行实践，制作汇报示例） | 吕钰洁（审核ppt初稿，美化ppt）",
+      "t=130.9s: 3.1 | Banana2：使用示例 | 中南大学 | NUALOR | 你现在是一名经验丰富的科研绘图设计师，请结合我发你 | 的文本摘要/研究内容生成的对应的biorender风格的可用于 | 标红的字段为文献中的摘要部分，这段话 | 科研发表的机制图（长宽比16：9，背景白色），输出2张图",
+      "t=215.0s: 4.1 | 图片格式：SVG格式 | 中南大学 | CENEALSOVSVORETY | Claude4模型可以复刻SVG格式的流程图，或者自己设置指令也可以命令AI生成SVG格式的流程图 | PA | WRAR | HREA"
+    ]
+  },
+  "inputs": {
+    "export_checks_raw.csv": "Figure,Layers,Width_px,DPI,QC_Status\nBanana,53.7,640,300,pass\n吕钰洁审核ppt初稿美化ppt,80.58,852,600,review\n经世政用,6.76,1024,300,pass\nNoise10,0,0,0,0\nBanana,53.7,640,300,pass\n",
+    "source_records.csv": "Figure,Layers,Width_px,DPI,QC_Status\nBanana,53.7,640,300,pass\n吕钰洁审核ppt初稿美化ppt,80.58,852,600,review\n经世政用,6.76,1024,300,pass\nNoise80,0,0,0,0\nBanana,53.7,640,300,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/export_checks.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Figure,Layers,Width_px,DPI,QC_Status",
+        "Banana,53.7,640,300,pass",
+        "吕钰洁审核ppt初稿美化ppt,80.58,852,600,review",
+        "经世政用,6.76,1024,300,pass"
+      ],
+      "must_contain": [
+        "Figure",
+        "Layers",
+        "Width_px",
+        "DPI",
+        "QC_Status",
+        "Banana",
+        "吕钰洁审核ppt初稿美化ppt",
+        "经世政用"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Figure",
+        "Layers",
+        "Width_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "GIMP/Inkscape 图件清理与面板组合｜科研技巧分享：Banana快速AI科研绘图",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：科研技巧分享：Banana快速AI科研绘图。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。",
+              "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`汇报人陈文杰 / 陈文杰制作ppt初稿进行PPT汇报 / 时间2026.11.17 / AI集成站简介 / CENERALSOUSVYORETY`定位视频中演示的菜单、面板或按钮。",
+              "建立图层/分组，调整缩放、对齐与面板间距。",
+              "添加文字标签、箭头/比例尺与统一字体颜色。",
+              "在导出对话框中设置 DPI、尺寸与背景，检查预览。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/export_checks_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Banana / 经世政用 / Layers / Width_px。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Banana; 经世政用; Layers; Width_px"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Figure",
+            "Layers",
+            "Width_px",
+            "DPI",
+            "QC_Status"
+          ],
+          [
+            "Banana",
+            "53.7",
+            "640",
+            "300",
+            "pass"
+          ],
+          [
+            "吕钰洁审核ppt初稿美化ppt",
+            "80.58",
+            "852",
+            "600",
+            "review"
+          ],
+          [
+            "经世政用",
+            "6.76",
+            "1024",
+            "300",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Banana",
+        "经世政用",
+        "Layers",
+        "Width_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "GIMP/Inkscape 图件清理与面板组合｜科研技巧分享：Banana快速AI科研绘图",
+      "labels": [
+        "Banana",
+        "经世政用",
+        "Layers",
+        "Width_px"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Banana",
+    "经世政用",
+    "Layers",
+    "Width_px"
+  ],
+  "evidence": {
+    "timestamps": [
+      18.7,
+      130.9,
+      215.0
+    ],
+    "ocr_excerpt": [
+      "t=18.7s: 中南大学 | CENTRALSOUTHUNVERSTY | 品 | Banana | 2 | 第五组：刘珏（分享，解释BananaAi的绘图流程） | 何梦琳（按照流程进行实践，制作汇报示例） | 吕钰洁（审核ppt初稿，美化ppt）",
+      "t=130.9s: 3.1 | Banana2：使用示例 | 中南大学 | NUALOR | 你现在是一名经验丰富的科研绘图设计师，请结合我发你 | 的文本摘要/研究内容生成的对应的biorender风格的可用于 | 标红的字段为文献中的摘要部分，这段话 | 科研发表的机制图（长宽比16：9，背景白色），输出2张图",
+      "t=215.0s: 4.1 | 图片格式：SVG格式 | 中南大学 | CENEALSOVSVORETY | Claude4模型可以复刻SVG格式的流程图，或者自己设置指令也可以命令AI生成SVG格式的流程图 | PA | WRAR | HREA"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV19mySzbEJk",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV19mySzbEJk/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV19mySzbEJk.json"
+  }
+}

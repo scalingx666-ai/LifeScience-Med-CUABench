@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1HPfqBHEin",
+ "platform": "bilibili",
+ "platform_id": "BV1HPfqBHEin",
+ "source_url": "https://www.bilibili.com/video/BV1HPfqBHEin/",
+ "title": "Cellpose3D细胞分割与可视化",
+ "channel": "思语视觉",
+ "language": "zh",
+ "duration_s": 772.0,
+ "query": "Cellpose 细胞分割 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:39+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "这一期介绍下cellpose对3d细胞图像的分割。对课程有兴趣的同学欢迎联系！\n视频链接：3D Organoid Segmentation and Feature Extraction - in python https://www.youtube.com/watch?v=WCo1fchV4R8\n欢迎到siyuvisionbbs.com上交流，邀请码imgj\n欢迎来思语视觉官网转转:siyuvision.ai",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Cellpose3D细胞分割与可视化",
+    "这一期介绍下cellpose对3d细胞图像的分割"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 347.4,
+   "frac": 0.45,
+   "lines": [
+    "这一期介绍下cellpose对3d细胞图像的分割",
+    "对课程有兴趣的同学欢迎联系！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 771.0,
+   "frac": 0.9,
+   "lines": [
+    "欢迎到siyuvisionbbs.com上交流，邀请码imgj",
+    "欢迎来思语视觉官网转转:siyuvision.ai"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

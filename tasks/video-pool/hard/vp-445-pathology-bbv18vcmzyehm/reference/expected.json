@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-445-pathology-bbv18vcmzyehm",
+  "title": "数字化病理切片标注、分割与计数｜Qwen4 本地开源模型有多强？90秒零手操",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Qwen4 本地开源模型有多强？90秒零手操跑通 QuPath 多重荧光细胞分割、调阈值与定量统计！」（https://www.bilibili.com/video/BV18vCMzYEhM/，作者/频道：未知，时长约 538.1s，证据类型：frame_ocr，证据时间点：53.8, 312.1, 484.3s）。\n任务目标：按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Qwen4 本地开源模型有多强？90秒零手操跑通 QuPath 多重荧光细胞分割、调阈值与定量统计！。\n输入位于 /home/cua/data/：\n- `/home/cua/data/cell_segmentation_summary_raw.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。\n2. 启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Phenotypecaller / 按亮度设阀值 / CK-_ZIT_g12N / 思语视觉 / sese`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。\n4. 使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。\n5. 运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CD68 / 按亮度设阀值 / Cell_Count / Positive_pct。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV18vCMzYEhM` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/cell_segmentation_summary.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：CD68、按亮度设阀值、Cell_Count、Positive_pct。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Qwen4 本地开源模型有多强？90秒零手操跑通 QuPath 多重荧光细胞分割、调阈值与定量统计！。",
+  "steps": [
+    "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+    "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Phenotypecaller / 按亮度设阀值 / CK-_ZIT_g12N / 思语视觉 / sese`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+    "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+    "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CD68 / 按亮度设阀值 / Cell_Count / Positive_pct。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV18vCMzYEhM` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "QuPath / CellProfiler / Cellpose / ilastik + LibreOffice",
+  "category": "pathology",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV18vCMzYEhM",
+    "platform": "bilibili",
+    "platform_id": "BV18vCMzYEhM",
+    "url": "https://www.bilibili.com/video/BV18vCMzYEhM/",
+    "title": "Qwen4 本地开源模型有多强？90秒零手操跑通 QuPath 多重荧光细胞分割、调阈值与定量统计！",
+    "channel": "",
+    "duration_s": 538.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      53.8,
+      312.1,
+      484.3
+    ],
+    "ocr_excerpt": [
+      "t=53.8s: QL | 0 | 13/6/2824 | 13AM",
+      "t=312.1s: osted/Cellpose | PDL1 | Cell | Cell POL1(Opal 520]:Mean | 4.75 | 1318 | 18.6% | Cell",
+      "t=484.3s: POLT | L4 | 1314 | F0,1- oxh | 131 (0%) | 5004.%) | 10(4.4) | 思语视觉"
+    ]
+  },
+  "inputs": {
+    "cell_segmentation_summary_raw.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nNoise76,0,0,0,0\nCD68,128,21.4,72.51,pass\nCD68,128,21.4,72.51,pass\nPDL1,86,44.8,68.32,pass\nQL,143,4.9,55.03,pass\nworlers-prof1Lingmrang,210,27.5,26.25,review\n按亮度设阀值,42,62.7,27.03,pass\n",
+    "image_metadata.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nNoise36,0,0,0,0\nCD68,128,21.4,72.51,pass\nCD68,128,21.4,72.51,pass\nPDL1,86,44.8,68.32,pass\nQL,143,4.9,55.03,pass\nworlers-prof1Lingmrang,210,27.5,26.25,review\n按亮度设阀值,42,62.7,27.03,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/cell_segmentation_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status",
+        "CD68,128,21.4,72.51,pass",
+        "PDL1,86,44.8,68.32,pass",
+        "QL,143,4.9,55.03,pass",
+        "worlers-prof1Lingmrang,210,27.5,26.25,review",
+        "按亮度设阀值,42,62.7,27.03,pass"
+      ],
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "CD68",
+        "PDL1",
+        "QL"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "CellQuant": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "CD68",
+            "128",
+            "21.4",
+            "72.51",
+            "pass"
+          ],
+          [
+            "PDL1",
+            "86",
+            "44.8",
+            "68.32",
+            "pass"
+          ],
+          [
+            "QL",
+            "143",
+            "4.9",
+            "55.03",
+            "pass"
+          ],
+          [
+            "worlers-prof1Lingmrang",
+            "210",
+            "27.5",
+            "26.25",
+            "review"
+          ],
+          [
+            "按亮度设阀值",
+            "42",
+            "62.7",
+            "27.03",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "CellQuant",
+      "chart": true,
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "CD68",
+        "PDL1",
+        "QL"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "数字化病理切片标注、分割与计数｜Qwen4 本地开源模型有多强？90秒零手操",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Qwen4 本地开源模型有多强？90秒零手操跑通 QuPath 多重荧光细胞分割、调阈值与定量统计！。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+              "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Phenotypecaller / 按亮度设阀值 / CK-_ZIT_g12N / 思语视觉 / sese`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+              "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+              "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CD68 / 按亮度设阀值 / Cell_Count / Positive_pct。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV18vCMzYEhM` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "CD68; 按亮度设阀值; Cell_Count; Positive_pct"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "CD68",
+            "128",
+            "21.4",
+            "72.51",
+            "pass"
+          ],
+          [
+            "PDL1",
+            "86",
+            "44.8",
+            "68.32",
+            "pass"
+          ],
+          [
+            "QL",
+            "143",
+            "4.9",
+            "55.03",
+            "pass"
+          ],
+          [
+            "worlers-prof1Lingmrang",
+            "210",
+            "27.5",
+            "26.25",
+            "review"
+          ],
+          [
+            "按亮度设阀值",
+            "42",
+            "62.7",
+            "27.03",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "CD68",
+        "按亮度设阀值",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "数字化病理切片标注、分割与计数｜Qwen4 本地开源模型有多强？90秒零手操",
+      "labels": [
+        "CD68",
+        "按亮度设阀值",
+        "Cell_Count",
+        "Positive_pct"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV18vCMzYEhM\", \"fields\": [\"Region\", \"Cell_Count\", \"Positive_pct\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    }
+  ],
+  "must_contain": [
+    "CD68",
+    "按亮度设阀值",
+    "Cell_Count",
+    "Positive_pct"
+  ],
+  "evidence": {
+    "timestamps": [
+      53.8,
+      312.1,
+      484.3
+    ],
+    "ocr_excerpt": [
+      "t=53.8s: QL | 0 | 13/6/2824 | 13AM",
+      "t=312.1s: osted/Cellpose | PDL1 | Cell | Cell POL1(Opal 520]:Mean | 4.75 | 1318 | 18.6% | Cell",
+      "t=484.3s: POLT | L4 | 1314 | F0,1- oxh | 131 (0%) | 5004.%) | 10(4.4) | 思语视觉"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV18vCMzYEhM",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV18vCMzYEhM/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV18vCMzYEhM.json"
+  }
+}

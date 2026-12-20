@@ -1,0 +1,63 @@
+{
+ "video_id": "bili_BV1gTpt6QE45",
+ "platform": "bilibili",
+ "platform_id": "BV1gTpt6QE45",
+ "source_url": "https://www.bilibili.com/video/BV1gTpt6QE45/",
+ "title": "Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】",
+ "channel": "跟着小楠学AI",
+ "language": "zh",
+ "duration_s": 660.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "F488：Codex连接Pymol本地skill教程\n【UP还给大家整理了相关科研+论文资料一并发送】\nD212：全流程高分科研skill合集\nF424：科研写作与绘图 Skills 汇总推荐\nClaude Code 科研进阶指南——Skills 篇\n使用 AI 辅助实验优化：Prompt 与技巧指南\n科研小白需安装的 11 个 SKills : \nB636：Codex安装问题解决指南\nB671：Codex的7个科研插件\nB675：Codex 使用前必做的几个设置：配置、权限和 Skill 一次讲清楚\nB719：GPT-5.6-Sol-实战指南 \nB721：2026 ChatGPT（Codex）从安装配置到上手使用\nB788：《Paper-Tutor-Skills 使用指南》\nB805：Zotero-arXiv-Daily 零基础部署教程 \nF460：科研工作台需求表+提示词\n【更多AI学习资料点击置顶评论蓝色字体无偿领取】",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】",
+    "F488：Codex连接Pymol本地skill教程",
+    "【UP还给大家整理了相关科研+论文资料一并发送】",
+    "D212：全流程高分科研skill合集",
+    "F424：科研写作与绘图 Skills 汇总推荐",
+    "Claude Code 科研进阶指南——Skills 篇"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 297.0,
+   "frac": 0.45,
+   "lines": [
+    "使用 AI 辅助实验优化：Prompt 与技巧指南",
+    "科研小白需安装的 11 个 SKills :",
+    "B636：Codex安装问题解决指南",
+    "B671：Codex的7个科研插件",
+    "B675：Codex 使用前必做的几个设置：配置、权限和 Skill 一次讲清楚",
+    "B719：GPT-5.6-Sol-实战指南",
+    "B721：2026 ChatGPT（Codex）从安装配置到上手使用"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 659.0,
+   "frac": 0.9,
+   "lines": [
+    "B788：《Paper-Tutor-Skills 使用指南》",
+    "B805：Zotero-arXiv-Daily 零基础部署教程",
+    "F460：科研工作台需求表+提示词",
+    "【更多AI学习资料点击置顶评论蓝色字体无偿领取】",
+    "Codex链接PyMOL",
+    "一键实现顶刊风格分子对接可视化",
+    "一句话简单快捷。【附skill】"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

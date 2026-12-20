@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_ln2CI-mtEnI",
+ "platform": "youtube",
+ "platform_id": "ln2CI-mtEnI",
+ "source_url": "https://www.youtube.com/watch?v=ln2CI-mtEnI",
+ "title": "How to perform correlation analysis in GraphPad Prism",
+ "channel": "Dory Video",
+ "language": "en",
+ "duration_s": 385.0,
+ "query": "GraphPad Prism survival curve tutorial",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:35:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to perform correlation analysis in GraphPad Prism",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 173.2,
+   "frac": 0.45,
+   "lines": [
+    "How to perform correlation analysis in GraphPad Prism",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 384.0,
+   "frac": 0.9,
+   "lines": [
+    "How to perform correlation analysis in GraphPad Prism",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,33 @@
+{
+ "video_id": "bili_BV1zqBWBfERx",
+ "platform": "bilibili",
+ "platform_id": "BV1zqBWBfERx",
+ "source_url": "https://www.bilibili.com/video/BV1zqBWBfERx/",
+ "title": "手把手教程！如何用TBtools轻松完成基因差异表达分析？",
+ "channel": "生信石头",
+ "language": "zh",
+ "duration_s": 1160.0,
+ "query": "GEO2R 差异表达 分析",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:48:13+08:00",
+ "processed_at": "2026-12-21T02:10:35+0800",
+ "frames": [
+  {
+   "t": 92.8,
+   "frac": 0.08,
+   "lines": [
+    "Dimerential Gene ExpressionAnalysis(OESeq2)"
+   ],
+   "boxes": [
+    [
+     285,
+     117,
+     477,
+     128,
+     0.95
+    ]
+   ]
+  }
+ ],
+ "n_frames": 1
+}

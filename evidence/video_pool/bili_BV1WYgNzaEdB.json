@@ -1,0 +1,73 @@
+{
+ "video_id": "bili_BV1WYgNzaEdB",
+ "platform": "bilibili",
+ "platform_id": "BV1WYgNzaEdB",
+ "source_url": "https://www.bilibili.com/video/BV1WYgNzaEdB/",
+ "title": "【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene",
+ "channel": "搬砖小陈聊病毒",
+ "language": "zh",
+ "duration_s": 280.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "大家好～ 今天开始带大家系统学习分子生物学必备软件 Snapgene，分三期从界面到实操，新手也能轻松上手！\n一、软件版本与初始界面\n免费版（Viewer）：只能看序列，无设计功能；\n付费版（带版本号）：功能完整，新手选基础版即可。\n初始界面 3 个常用按钮：\n\n直接输入序列（支持从 addgene 导入载体，自动识别功能元件）；\n打开 DNA/GB 格式文件（保留标注信息）；\nImport - NCBI Sequence：输入转录本 ID 直接调取序列。\n二、核心功能区详解\n▪️ 左侧功能区（高频操作）：\n\n酶切位点：选 Unique/Dual Cutters 找载体酶切位点，Noncutters 查片段不含的酶；\n翻译区：Frame +1 Only 可固定编码框，改氨基酸超方便；\n支持切换氨基酸密码子显示形式。\n\n▪️ 下方功能区：\n\nMAP/Sequence 切换图谱和序列；\nCtrl+F 搜索：验证引物、靶点匹配度，查酶切位点超高效（举例：验证 TP53 引物、EGFP 抗原序列）。\n\n▪️ 上方功能区：\n\n导入 NCBI 序列、保存带标注文件；\nCtrl+T 标序列特征，Ctrl+R 加引物标注，操作和 Word 兼容（复制、粘贴、撤回全通用）。\n三、序列编辑小技巧\n删改、插入碱基直接用键盘操作，Ctrl+Z 多次撤回，新手也不怕出错～\n\n本期整理了 PDF 教程，含密码子表 + 几百个通用序列，需要的同学评论区扣 “想要”！下期教 Actions 功能实操，分子设计更简单～ 有问题欢迎留言交流哦～\n如果对你有帮助的话麻烦帮学长点赞，转发，投个币啦！\n找学长：GENECHEM_H",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene",
+    "大家好～ 今天开始带大家系统学习分子生物学必备软件 Snapgene，分三期从界面到实操，新手也能轻松上手！",
+    "一、软件版本与初始界面",
+    "免费版（Viewer）：只能看序列，无设计功能",
+    "付费版（带版本号）：功能完整，新手选基础版即可",
+    "初始界面 3 个常用按钮：",
+    "直接输入序列（支持从 addgene 导入载体，自动识别功能元件）",
+    "打开 DNA/GB 格式文件（保留标注信息）",
+    "Import - NCBI Sequence：输入转录本 ID 直接调取序列",
+    "二、核心功能区详解"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 126.0,
+   "frac": 0.45,
+   "lines": [
+    "▪️ 左侧功能区（高频操作）：",
+    "酶切位点：选 Unique/Dual Cutters 找载体酶切位点，Noncutters 查片段不含的酶",
+    "翻译区：Frame +1 Only 可固定编码框，改氨基酸超方便",
+    "支持切换氨基酸密码子显示形式",
+    "▪️ 下方功能区：",
+    "MAP/Sequence 切换图谱和序列",
+    "Ctrl+F 搜索：验证引物、靶点匹配度，查酶切位点超高效（举例：验证 TP53 引物、EGFP 抗原序列）",
+    "▪️ 上方功能区：",
+    "导入 NCBI 序列、保存带标注文件",
+    "Ctrl+T 标序列特征，Ctrl+R 加引物标注，操作和 Word 兼容（复制、粘贴、撤回全通用）"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 279.0,
+   "frac": 0.9,
+   "lines": [
+    "三、序列编辑小技巧",
+    "删改、插入碱基直接用键盘操作，Ctrl+Z 多次撤回，新手也不怕出错～",
+    "如果对你有帮助的话麻烦帮学长点赞，转发，投个币啦！",
+    "找学长：GENECHEM_H",
+    "【保姆级教程】Snapgene 入门！三期吃透序列操作",
+    "分子设计不求人",
+    "附 PDF",
+    "大牛软件 Snapgene 入门",
+    "Snapgene教程",
+    "Snapgene"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

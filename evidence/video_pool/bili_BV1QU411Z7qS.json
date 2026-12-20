@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1QU411Z7qS",
+ "platform": "bilibili",
+ "platform_id": "BV1QU411Z7qS",
+ "source_url": "https://www.bilibili.com/video/BV1QU411Z7qS/",
+ "title": "3D slicer 肿瘤勾画  瘤周瘤内  MR多序列",
+ "channel": "Zhaosl",
+ "language": "zh",
+ "duration_s": 1735.0,
+ "query": "3D Slicer 教程",
+ "software": "imaging",
+ "harvested_at": "2026-12-21T00:47:44+08:00",
+ "processed_at": "2026-12-21T03:04:42+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "3D slicer 肿瘤勾画  瘤周瘤内  MR多序列",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 780.8,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "3D slicer 肿瘤勾画  瘤周瘤内  MR多序列 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1734.0,
+   "frac": 0.9,
+   "lines": [
+    "3D slicer 肿瘤勾画  瘤周瘤内  MR多序列 操作步骤",
+    "3D slicer 肿瘤勾画  瘤周瘤内  MR多序列 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

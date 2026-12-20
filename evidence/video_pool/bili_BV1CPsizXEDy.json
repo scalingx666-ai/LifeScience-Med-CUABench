@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1CPsizXEDy",
+ "platform": "bilibili",
+ "platform_id": "BV1CPsizXEDy",
+ "source_url": "https://www.bilibili.com/video/BV1CPsizXEDy/",
+ "title": "Pymol设置同一蛋白不同颜色和显示方式",
+ "channel": "计算小猪莹",
+ "language": "zh",
+ "duration_s": 1006.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Pymol设置同一蛋白不同颜色和显示方式",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 452.7,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "Pymol设置同一蛋白不同颜色和显示方式 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1005.0,
+   "frac": 0.9,
+   "lines": [
+    "Pymol设置同一蛋白不同颜色和显示方式 操作步骤",
+    "Pymol设置同一蛋白不同颜色和显示方式 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

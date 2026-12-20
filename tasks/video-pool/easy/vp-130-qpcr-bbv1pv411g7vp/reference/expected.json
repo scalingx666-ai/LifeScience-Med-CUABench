@@ -1,0 +1,204 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-130-qpcr-bbv1pv411g7vp",
+  "title": "扩增曲线质控、复孔合并与结果导出｜qPCR 分析 建议与技巧: 基线调整",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「qPCR 分析 建议与技巧: 基线调整」（https://www.bilibili.com/video/BV1pV411G7VP/，作者/频道：未知，时长约 152.8s，证据类型：frame_ocr，证据时间点：18.3, 97.8, 134.4s）。\n任务目标：复现视频中的 Ct 导出、复孔合并与 2^-ΔΔCt 分析流程，整理质控结果。 视频主题：qPCR 分析 建议与技巧: 基线调整。\n输入位于 /home/cua/data/：\n- `/home/cua/data/ct_qc_summary_raw.csv`: 表格（5 行数据；列：Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）\n- `/home/cua/data/replicate_measurements.csv`: 表格（5 行数据；列：Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/ct_qc_summary_raw.csv`，核对表头（Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。\n2. 启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`Usenoiseslopecorrectio / lgnorefirstcycles / adjusttake-offpoints / iftake-offpoint / usetake-offcycle`定位视频中演示的菜单、面板或按钮。\n3. 在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。\n4. 合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。\n5. 在结果表中检查异常值并设置 QC_Status 标记。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/ct_qc_summary.csv`（CSV，列顺序为 Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/ct_qc_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Normalization / Well_Selector / Sample_Group / Delta_Ct / Usenoiseslopecorrectio。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/ct_qc_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Normalization、Well_Selector、Sample_Group、Delta_Ct、Usenoiseslopecorrectio。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的 Ct 导出、复孔合并与 2^-ΔΔCt 分析流程，整理质控结果。 视频主题：qPCR 分析 建议与技巧: 基线调整。",
+  "steps": [
+    "打开 `/home/cua/data/ct_qc_summary_raw.csv`，核对表头（Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+    "启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`Usenoiseslopecorrectio / lgnorefirstcycles / adjusttake-offpoints / iftake-offpoint / usetake-offcycle`定位视频中演示的菜单、面板或按钮。",
+    "在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。",
+    "合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。",
+    "在结果表中检查异常值并设置 QC_Status 标记。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/ct_qc_summary.csv`（CSV，列顺序为 Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/ct_qc_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Normalization / Well_Selector / Sample_Group / Delta_Ct / Usenoiseslopecorrectio。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice",
+  "category": "qpcr",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1pV411G7VP",
+    "platform": "bilibili",
+    "platform_id": "BV1pV411G7VP",
+    "url": "https://www.bilibili.com/video/BV1pV411G7VP/",
+    "title": "qPCR 分析 建议与技巧: 基线调整",
+    "channel": "",
+    "duration_s": 152.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      18.3,
+      97.8,
+      134.4
+    ],
+    "ocr_excerpt": [
+      "t=18.3s: QIAGEN凯杰生命科学Lii | KatrinRiemschoss | GlobalProductManager | 我们在这里将回答关于aPCR分析的相关问题",
+      "t=97.8s: Data | Analysis | Well Selector | Target | Red | Filterdata | Normalization | Dynamicwell",
+      "t=134.4s: 并具备复杂的数据分析功能"
+    ]
+  },
+  "inputs": {
+    "ct_qc_summary_raw.csv": "Gene,Sample_Group,Delta_Ct,Fold_Change,QC_Status\nNormalization,13.15,-0.27,3.26,pass\nNormalization,13.15,-0.27,3.26,pass\nUsenoiseslopecorrectio,47.1,-0.34,0.88,pass\nWell_Selector,29.7,3.04,1.87,pass\nNoise64,0,0,0,0\n",
+    "replicate_measurements.csv": "Gene,Sample_Group,Delta_Ct,Fold_Change,QC_Status\nNoise93,0,0,0,0\nNormalization,13.15,-0.27,3.26,pass\nNormalization,13.15,-0.27,3.26,pass\nUsenoiseslopecorrectio,47.1,-0.34,0.88,pass\nWell_Selector,29.7,3.04,1.87,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/ct_qc_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Gene,Sample_Group,Delta_Ct,Fold_Change,QC_Status",
+        "Normalization,13.15,-0.27,3.26,pass",
+        "Usenoiseslopecorrectio,47.1,-0.34,0.88,pass",
+        "Well_Selector,29.7,3.04,1.87,pass"
+      ],
+      "must_contain": [
+        "Gene",
+        "Sample_Group",
+        "Delta_Ct",
+        "Fold_Change",
+        "QC_Status",
+        "Normalization",
+        "Usenoiseslopecorrectio",
+        "Well_Selector"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Gene",
+        "Sample_Group",
+        "Delta_Ct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "扩增曲线质控、复孔合并与结果导出｜qPCR 分析 建议与技巧: 基线调整",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的 Ct 导出、复孔合并与 2^-ΔΔCt 分析流程，整理质控结果。 视频主题：qPCR 分析 建议与技巧: 基线调整。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/ct_qc_summary_raw.csv`，核对表头（Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+              "启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`Usenoiseslopecorrectio / lgnorefirstcycles / adjusttake-offpoints / iftake-offpoint / usetake-offcycle`定位视频中演示的菜单、面板或按钮。",
+              "在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。",
+              "合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。",
+              "在结果表中检查异常值并设置 QC_Status 标记。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/ct_qc_summary.csv`（CSV，列顺序为 Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/ct_qc_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Normalization / Well_Selector / Sample_Group / Delta_Ct / Usenoiseslopecorrectio。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Normalization; Well_Selector; Sample_Group; Delta_Ct; Usenoiseslopecorrectio"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Gene",
+            "Sample_Group",
+            "Delta_Ct",
+            "Fold_Change",
+            "QC_Status"
+          ],
+          [
+            "Normalization",
+            "13.15",
+            "-0.27",
+            "3.26",
+            "pass"
+          ],
+          [
+            "Usenoiseslopecorrectio",
+            "47.1",
+            "-0.34",
+            "0.88",
+            "pass"
+          ],
+          [
+            "Well_Selector",
+            "29.7",
+            "3.04",
+            "1.87",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Normalization",
+        "Well_Selector",
+        "Sample_Group",
+        "Delta_Ct",
+        "Usenoiseslopecorrectio"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "扩增曲线质控、复孔合并与结果导出｜qPCR 分析 建议与技巧: 基线调整",
+      "labels": [
+        "Normalization",
+        "Well_Selector",
+        "Sample_Group",
+        "Delta_Ct",
+        "Usenoiseslopecorrectio"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Normalization",
+    "Well_Selector",
+    "Sample_Group",
+    "Delta_Ct",
+    "Usenoiseslopecorrectio"
+  ],
+  "evidence": {
+    "timestamps": [
+      18.3,
+      97.8,
+      134.4
+    ],
+    "ocr_excerpt": [
+      "t=18.3s: QIAGEN凯杰生命科学Lii | KatrinRiemschoss | GlobalProductManager | 我们在这里将回答关于aPCR分析的相关问题",
+      "t=97.8s: Data | Analysis | Well Selector | Target | Red | Filterdata | Normalization | Dynamicwell",
+      "t=134.4s: 并具备复杂的数据分析功能"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1pV411G7VP",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1pV411G7VP/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1pV411G7VP.json"
+  }
+}

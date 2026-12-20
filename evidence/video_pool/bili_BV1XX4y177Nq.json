@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1XX4y177Nq",
+ "platform": "bilibili",
+ "platform_id": "BV1XX4y177Nq",
+ "source_url": "https://www.bilibili.com/video/BV1XX4y177Nq/",
+ "title": "ImageJ的SNT插件进行神经元构建",
+ "channel": "莫妮卡颜",
+ "language": "zh",
+ "duration_s": 388.0,
+ "query": "ImageJ WB 灰度分析",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:30+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "ImageJ 的SNT插件使用的简单分享",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ImageJ的SNT插件进行神经元构建",
+    "ImageJ 的SNT插件使用的简单分享"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 174.6,
+   "frac": 0.45,
+   "lines": [
+    "ImageJ 的SNT插件使用的简单分享",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 387.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "ImageJ的SNT插件进行神经元构建 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

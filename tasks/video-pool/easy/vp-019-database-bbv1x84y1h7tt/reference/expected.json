@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-019-database-bbv1x84y1h7tt",
+  "title": "生物数据库记录筛选与导出清单｜Uniport数据库检索蛋白质结构",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Uniport数据库检索蛋白质结构」（https://www.bilibili.com/video/BV1x84y1H7tt/，作者/频道：小L-Daily，时长约 222.5s，证据类型：frame_ocr，证据时间点：17.8, 124.6, 204.7s）。\n任务目标：复现视频中的检索式、过滤条件与条目详情查看流程，导出可追溯的数据库结果。 视频主题：Uniport数据库检索蛋白质结构。\n输入位于 /home/cua/data/：\n- `/home/cua/data/search_hits_summary_raw.csv`: 表格（5 行数据；列：Query_ID, Database, Hits, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Query_ID, Database, Hits, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/search_hits_summary_raw.csv`，核对表头（Query_ID, Database, Hits, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Query_ID` 升序整理。\n2. 启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`LTA_TNFRTNFSF1 / Hono_sapiens_Human / PO9225 / TNFBMOUSE / Lymgbctoxin-alpha`定位视频中演示的菜单、面板或按钮。\n3. 使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。\n4. 进入目标条目详情页，记录推荐名称、基因、物种与关键字段。\n5. 将筛选结果加入集合/下载表格或复制到 LibreOffice Calc。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/search_hits_summary.csv`（CSV，列顺序为 Query_ID, Database, Hits, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/search_hits_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Lta_TnfTrfyf1 / TNFE / Database / Hits。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/search_hits_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Lta_TnfTrfyf1、TNFE、Database、Hits。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的检索式、过滤条件与条目详情查看流程，导出可追溯的数据库结果。 视频主题：Uniport数据库检索蛋白质结构。",
+  "steps": [
+    "打开 `/home/cua/data/search_hits_summary_raw.csv`，核对表头（Query_ID, Database, Hits, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Query_ID` 升序整理。",
+    "启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`LTA_TNFRTNFSF1 / Hono_sapiens_Human / PO9225 / TNFBMOUSE / Lymgbctoxin-alpha`定位视频中演示的菜单、面板或按钮。",
+    "使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。",
+    "进入目标条目详情页，记录推荐名称、基因、物种与关键字段。",
+    "将筛选结果加入集合/下载表格或复制到 LibreOffice Calc。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/search_hits_summary.csv`（CSV，列顺序为 Query_ID, Database, Hits, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/search_hits_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Lta_TnfTrfyf1 / TNFE / Database / Hits。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "UniProt / NCBI / Ensembl / PDB + LibreOffice",
+  "category": "database",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1x84y1H7tt",
+    "platform": "bilibili",
+    "platform_id": "BV1x84y1H7tt",
+    "url": "https://www.bilibili.com/video/BV1x84y1H7tt/",
+    "title": "Uniport数据库检索蛋白质结构",
+    "channel": "小L-Daily",
+    "duration_s": 222.5,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      17.8,
+      124.6,
+      204.7
+    ],
+    "ocr_excerpt": [
+      "t=17.8s: idesearchIDm | SPARQL | TNFE | UniProtKB46results | EL. | Doundoad | Vew:Cards OTcle | Entry.",
+      "t=124.6s: warch IDmappingSPARQL | robcB | Structure' | SOURCE | IDENTIFIER | QOHI3N | RESOLUTION | CHAIN",
+      "t=204.7s: earch IDmapping SPARQK | Una | Structure' | SOURCE | IDENTIFIER | METHOD | RESOLUTION | CHAIN"
+    ]
+  },
+  "inputs": {
+    "search_hits_summary_raw.csv": "Query_ID,Database,Hits,Score,QC_Status\nLta_TnfTrfyf1,24.7,13,0.753,pass\nrydje-upxogoqdal,61.49,11,0.904,pass\nTNFE,16.98,24,0.631,pass\nNoise45,0,0,0,0\nLta_TnfTrfyf1,24.7,13,0.753,pass\n",
+    "reference_records.csv": "Query_ID,Database,Hits,Score,QC_Status\nTNFE,16.98,24,0.631,pass\nNoise82,0,0,0,0\nLta_TnfTrfyf1,24.7,13,0.753,pass\nLta_TnfTrfyf1,24.7,13,0.753,pass\nrydje-upxogoqdal,61.49,11,0.904,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/search_hits_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Query_ID,Database,Hits,Score,QC_Status",
+        "Lta_TnfTrfyf1,24.7,13,0.753,pass",
+        "rydje-upxogoqdal,61.49,11,0.904,pass",
+        "TNFE,16.98,24,0.631,pass"
+      ],
+      "must_contain": [
+        "Query_ID",
+        "Database",
+        "Hits",
+        "Score",
+        "QC_Status",
+        "Lta_TnfTrfyf1",
+        "rydje-upxogoqdal",
+        "TNFE"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Query_ID",
+        "Database",
+        "Hits"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物数据库记录筛选与导出清单｜Uniport数据库检索蛋白质结构",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的检索式、过滤条件与条目详情查看流程，导出可追溯的数据库结果。 视频主题：Uniport数据库检索蛋白质结构。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/search_hits_summary_raw.csv`，核对表头（Query_ID, Database, Hits, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Query_ID` 升序整理。",
+              "启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`LTA_TNFRTNFSF1 / Hono_sapiens_Human / PO9225 / TNFBMOUSE / Lymgbctoxin-alpha`定位视频中演示的菜单、面板或按钮。",
+              "使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。",
+              "进入目标条目详情页，记录推荐名称、基因、物种与关键字段。",
+              "将筛选结果加入集合/下载表格或复制到 LibreOffice Calc。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/search_hits_summary.csv`（CSV，列顺序为 Query_ID, Database, Hits, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/search_hits_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Lta_TnfTrfyf1 / TNFE / Database / Hits。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Lta_TnfTrfyf1; TNFE; Database; Hits"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Query_ID",
+            "Database",
+            "Hits",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "Lta_TnfTrfyf1",
+            "24.7",
+            "13",
+            "0.753",
+            "pass"
+          ],
+          [
+            "rydje-upxogoqdal",
+            "61.49",
+            "11",
+            "0.904",
+            "pass"
+          ],
+          [
+            "TNFE",
+            "16.98",
+            "24",
+            "0.631",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Lta_TnfTrfyf1",
+        "TNFE",
+        "Database",
+        "Hits"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物数据库记录筛选与导出清单｜Uniport数据库检索蛋白质结构",
+      "labels": [
+        "Lta_TnfTrfyf1",
+        "TNFE",
+        "Database",
+        "Hits"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Lta_TnfTrfyf1",
+    "TNFE",
+    "Database",
+    "Hits"
+  ],
+  "evidence": {
+    "timestamps": [
+      17.8,
+      124.6,
+      204.7
+    ],
+    "ocr_excerpt": [
+      "t=17.8s: idesearchIDm | SPARQL | TNFE | UniProtKB46results | EL. | Doundoad | Vew:Cards OTcle | Entry.",
+      "t=124.6s: warch IDmappingSPARQL | robcB | Structure' | SOURCE | IDENTIFIER | QOHI3N | RESOLUTION | CHAIN",
+      "t=204.7s: earch IDmapping SPARQK | Una | Structure' | SOURCE | IDENTIFIER | METHOD | RESOLUTION | CHAIN"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1x84y1H7tt",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1x84y1H7tt/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1x84y1H7tt.json"
+  }
+}

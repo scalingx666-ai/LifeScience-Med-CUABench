@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_hlgB3aRyE_8",
+ "platform": "youtube",
+ "platform_id": "hlgB3aRyE_8",
+ "source_url": "https://www.youtube.com/watch?v=hlgB3aRyE_8",
+ "title": "How to use Molecular evolutionary Genetic Analysis (MEGA) software",
+ "channel": "Genomics Lab",
+ "language": "en",
+ "duration_s": 273.0,
+ "query": "MEGA software phylogenetic tree tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:26+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to use Molecular evolutionary Genetic Analysis (MEGA) software",
+    "Channel: Genomics Lab",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 122.9,
+   "frac": 0.45,
+   "lines": [
+    "How to use Molecular evolutionary Genetic Analysis (MEGA) software",
+    "Channel: Genomics Lab",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 272.0,
+   "frac": 0.9,
+   "lines": [
+    "How to use Molecular evolutionary Genetic Analysis (MEGA) software",
+    "Channel: Genomics Lab",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

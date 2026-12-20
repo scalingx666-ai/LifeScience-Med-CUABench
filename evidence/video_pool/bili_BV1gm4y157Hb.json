@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1gm4y157Hb",
+ "platform": "bilibili",
+ "platform_id": "BV1gm4y157Hb",
+ "source_url": "https://www.bilibili.com/video/BV1gm4y157Hb/",
+ "title": "转录组加代谢组联合分析，九象限图以及O2PLS分析，感谢感谢",
+ "channel": "河豚系数",
+ "language": "zh",
+ "duration_s": 992.0,
+ "query": "RStudio 转录组 分析",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:48:05+08:00",
+ "processed_at": "2026-12-21T03:04:51+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "找了很多天的联合分析，终于找到了",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "转录组加代谢组联合分析，九象限图以及O2PLS分析，感谢感谢",
+    "找了很多天的联合分析，终于找到了"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 446.4,
+   "frac": 0.45,
+   "lines": [
+    "找了很多天的联合分析，终于找到了",
+    "转录组加代谢组联合分析"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 991.0,
+   "frac": 0.9,
+   "lines": [
+    "九象限图以及O2PLS分析",
+    "感谢感谢"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

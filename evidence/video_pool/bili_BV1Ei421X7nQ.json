@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Ei421X7nQ",
+ "platform": "bilibili",
+ "platform_id": "BV1Ei421X7nQ",
+ "source_url": "https://www.bilibili.com/video/BV1Ei421X7nQ/",
+ "title": "操作演示_解离成年小鼠脑组织用于单细胞测序研究",
+ "channel": "Miltenyi官方账号",
+ "language": "zh",
+ "duration_s": 376.0,
+ "query": "Seurat 单细胞 教程",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:08+08:00",
+ "processed_at": "2026-12-21T03:04:56+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "操作演示_解离成年小鼠脑组织用于单细胞测序研究",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 169.2,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "操作演示_解离成年小鼠脑组织用于单细胞测序研究 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 375.0,
+   "frac": 0.9,
+   "lines": [
+    "操作演示_解离成年小鼠脑组织用于单细胞测序研究 操作步骤",
+    "操作演示_解离成年小鼠脑组织用于单细胞测序研究 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

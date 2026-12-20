@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1234y1v7co",
+ "platform": "bilibili",
+ "platform_id": "BV1234y1v7co",
+ "source_url": "https://www.bilibili.com/video/BV1234y1v7co/",
+ "title": "pymol做分子对接3D图，处理薛定谔分子对接后蛋白-化合物可视化",
+ "channel": "清池池池池",
+ "language": "zh",
+ "duration_s": 434.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "pymol做分子对接3D图，处理薛定谔分子对接后蛋白-化合物可视化",
+    "pymol做分子对接3D图"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 195.3,
+   "frac": 0.45,
+   "lines": [
+    "pymol做分子对接3D图",
+    "处理薛定谔分子对接后蛋白-化合物可视化"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 433.0,
+   "frac": 0.9,
+   "lines": [
+    "处理薛定谔分子对接后蛋白-化合物可视化",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

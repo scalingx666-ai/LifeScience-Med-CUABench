@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_8jLKfbaX0bk",
+ "platform": "youtube",
+ "platform_id": "8jLKfbaX0bk",
+ "source_url": "https://www.youtube.com/watch?v=8jLKfbaX0bk",
+ "title": "Jamovi 1.2/1.6 Tutorial: Descriptive Statistics (Episode 4)",
+ "channel": "Alexander Swan, Ph.D.",
+ "language": "en",
+ "duration_s": 607.0,
+ "query": "jamovi tutorial statistics",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:37:55+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Jamovi 1.2/1.6 Tutorial: Descriptive Statistics (Episode 4)",
+    "Channel: Alexander Swan, Ph.D.",
+    "Search query: jamovi tutorial statistics",
+    "Software family: statistics",
+    "Language: en",
+    "Jamovi 1.2",
+    "1.6 Tutorial",
+    "Descriptive Statistics (Episode 4)"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 273.2,
+   "frac": 0.45,
+   "lines": [
+    "Jamovi 1.2/1.6 Tutorial: Descriptive Statistics (Episode 4)",
+    "Channel: Alexander Swan, Ph.D.",
+    "Search query: jamovi tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 606.0,
+   "frac": 0.9,
+   "lines": [
+    "Jamovi 1.2/1.6 Tutorial: Descriptive Statistics (Episode 4)",
+    "Channel: Alexander Swan, Ph.D.",
+    "Search query: jamovi tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

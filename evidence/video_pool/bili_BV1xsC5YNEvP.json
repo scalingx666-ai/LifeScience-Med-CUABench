@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1xsC5YNEvP",
+ "platform": "bilibili",
+ "platform_id": "BV1xsC5YNEvP",
+ "source_url": "https://www.bilibili.com/video/BV1xsC5YNEvP/",
+ "title": "【Graphpad Prism】克隆工具的使用",
+ "channel": "Senn生物学长-",
+ "language": "zh",
+ "duration_s": 188.0,
+ "query": "GraphPad Prism 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:26+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "大家好，我是Senn生物学长，主页有更多干货视频，感谢大家的支持，你们的点赞、投币和收藏是我持续更新的最大动力！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【Graphpad Prism】克隆工具的使用",
+    "大家好，我是Senn生物学长，主页有更多干货视频，感谢大家的支持，你们的点赞、投币和收藏是我持续更新的最大动力！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 84.6,
+   "frac": 0.45,
+   "lines": [
+    "大家好，我是Senn生物学长，主页有更多干货视频，感谢大家的支持，你们的点赞、投币和收藏是我持续更新的最大动力！",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 187.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "【Graphpad Prism】克隆工具的使用 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

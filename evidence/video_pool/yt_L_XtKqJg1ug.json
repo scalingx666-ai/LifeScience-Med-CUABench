@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_L_XtKqJg1ug",
+ "platform": "youtube",
+ "platform_id": "L_XtKqJg1ug",
+ "source_url": "https://www.youtube.com/watch?v=L_XtKqJg1ug",
+ "title": "How to do a Kaplan Meier survival analysis in GraphPad Prism",
+ "channel": "Dory Video",
+ "language": "en",
+ "duration_s": 816.0,
+ "query": "GraphPad Prism survival curve tutorial",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:35:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to do a Kaplan Meier survival analysis in GraphPad Prism",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 367.2,
+   "frac": 0.45,
+   "lines": [
+    "How to do a Kaplan Meier survival analysis in GraphPad Prism",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 815.0,
+   "frac": 0.9,
+   "lines": [
+    "How to do a Kaplan Meier survival analysis in GraphPad Prism",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

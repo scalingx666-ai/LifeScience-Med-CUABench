@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1YCdaYFEan",
+ "platform": "bilibili",
+ "platform_id": "BV1YCdaYFEan",
+ "source_url": "https://www.bilibili.com/video/BV1YCdaYFEan/",
+ "title": "快速上手公共数据库（四）——UniProt",
+ "channel": "程师兄的科研笔记",
+ "language": "zh",
+ "duration_s": 2106.0,
+ "query": "UniProt 数据库 教程",
+ "software": "database",
+ "harvested_at": "2026-12-21T00:48:23+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "快速上手公共数据库系列课程第四讲，主要讲解Uniprot的使用，包括蛋白查询及数据下载等等。主讲人：南大小程聊科研，专注分享科研干货，全网同名，欢迎关注。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "快速上手公共数据库（四）——UniProt",
+    "快速上手公共数据库系列课程第四讲，主要讲解Uniprot的使用，包括蛋白查询及数据下载等等"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 947.7,
+   "frac": 0.45,
+   "lines": [
+    "快速上手公共数据库系列课程第四讲，主要讲解Uniprot的使用，包括蛋白查询及数据下载等等",
+    "主讲人：南大小程聊科研，专注分享科研干货，全网同名，欢迎关注"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 2105.0,
+   "frac": 0.9,
+   "lines": [
+    "快速上手公共数据库",
+    "——UniProt"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

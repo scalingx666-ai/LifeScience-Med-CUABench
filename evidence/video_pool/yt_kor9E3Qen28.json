@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_kor9E3Qen28",
+ "platform": "youtube",
+ "platform_id": "kor9E3Qen28",
+ "source_url": "https://www.youtube.com/watch?v=kor9E3Qen28",
+ "title": "FIJI (ImageJ): Regions of Interest and the ROI Manager",
+ "channel": "Johanna M. Dela Cruz",
+ "language": "en",
+ "duration_s": 272.0,
+ "query": "Fiji TrackMate tutorial",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:33:10+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "FIJI (ImageJ): Regions of Interest and the ROI Manager",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: Fiji TrackMate tutorial",
+    "Software family: imagej",
+    "Language: en",
+    "FIJI (ImageJ)",
+    "Regions of Interest and the ROI Manager"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 122.4,
+   "frac": 0.45,
+   "lines": [
+    "FIJI (ImageJ): Regions of Interest and the ROI Manager",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: Fiji TrackMate tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 271.0,
+   "frac": 0.9,
+   "lines": [
+    "FIJI (ImageJ): Regions of Interest and the ROI Manager",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: Fiji TrackMate tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

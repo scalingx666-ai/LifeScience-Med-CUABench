@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1mksSzPEoY",
+ "platform": "bilibili",
+ "platform_id": "BV1mksSzPEoY",
+ "source_url": "https://www.bilibili.com/video/BV1mksSzPEoY/",
+ "title": "超详细版，pymol分子对接可视化初学者包会，分子对接找不到小分子怎么办，分子对接显示不出小分子",
+ "channel": "橘井留芳",
+ "language": "zh",
+ "duration_s": 937.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "初学者专用，我自己也是初学者，中途遇到很多很多的问题，要么是显示不出小分子，要么显示不出蛋白，用这个视频记录我自己近期分子对接遇到些奇奇怪怪的问题，如果你有更好的方案，可以在评论区留言讨论",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "超详细版，pymol分子对接可视化初学者包会，分子对接找不到小分子怎么办，分子对接显示不出小分子",
+    "超详细版"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 421.7,
+   "frac": 0.45,
+   "lines": [
+    "超详细版",
+    "pymol分子对接可视化初学者包会"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 936.0,
+   "frac": 0.9,
+   "lines": [
+    "分子对接找不到小分子怎么办",
+    "分子对接显示不出小分子"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

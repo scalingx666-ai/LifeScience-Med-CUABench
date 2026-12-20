@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV13B4y1g7BF",
+ "platform": "bilibili",
+ "platform_id": "BV13B4y1g7BF",
+ "source_url": "https://www.bilibili.com/video/BV13B4y1g7BF/",
+ "title": "「SnapGene」用SnapGene模拟无缝克隆 Simulating In-Fusion Cloning In SnapGene",
+ "channel": "基因编辑社",
+ "language": "zh",
+ "duration_s": 290.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "YouTube：SnapGene",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "「SnapGene」用SnapGene模拟无缝克隆 Simulating In-Fusion Cloning In SnapGene",
+    "YouTube：SnapGene"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 130.5,
+   "frac": 0.45,
+   "lines": [
+    "YouTube：SnapGene",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 289.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "「SnapGene」用SnapGene模拟无缝克隆 Simulating In-Fusion Cloning In SnapGene 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

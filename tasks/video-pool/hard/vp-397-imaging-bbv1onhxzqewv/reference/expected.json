@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-397-imaging-bbv1onhxzqewv",
+  "title": "3D Slicer/ITK-SNAP 影像分割与体积统计｜【2025最新】3D-Slicer提取CT影",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【2025最新】3D-Slicer提取CT影像组学特征」（https://www.bilibili.com/video/BV1onhXzqEwv/，作者/频道：马飞影像，时长约 408.2s，证据类型：frame_ocr，证据时间点：32.7, 228.6, 375.5s）。\n任务目标：复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：【2025最新】3D-Slicer提取CT影像组学特征。\n输入位于 /home/cua/data/：\n- `/home/cua/data/segmentation_metrics_raw.csv`: 表格（7 行数据；列：Series, Slice_Count, ROI_Volume, Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Series, Slice_Count, ROI_Volume, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。\n2. 启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`Loaded_data / Node / ZhuYXGang_12357266 / Lung_1.0 / DICOM_networking`定位视频中演示的菜单、面板或按钮。\n3. 调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。\n4. 编辑分割掩膜，检查边界并计算感兴趣区体积/面积。\n5. 切换多平面重建/3D 视图，设置透明度与颜色映射。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：DataProb / Yiea / Slice_Count / ROI_Volume。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1onhXzqEwv` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/segmentation_metrics.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：DataProb、Yiea、Slice_Count、ROI_Volume。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：【2025最新】3D-Slicer提取CT影像组学特征。",
+  "steps": [
+    "打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。",
+    "启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`Loaded_data / Node / ZhuYXGang_12357266 / Lung_1.0 / DICOM_networking`定位视频中演示的菜单、面板或按钮。",
+    "调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。",
+    "编辑分割掩膜，检查边界并计算感兴趣区体积/面积。",
+    "切换多平面重建/3D 视图，设置透明度与颜色映射。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：DataProb / Yiea / Slice_Count / ROI_Volume。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1onhXzqEwv` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice",
+  "category": "imaging",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1onhXzqEwv",
+    "platform": "bilibili",
+    "platform_id": "BV1onhXzqEwv",
+    "url": "https://www.bilibili.com/video/BV1onhXzqEwv/",
+    "title": "【2025最新】3D-Slicer提取CT影像组学特征",
+    "channel": "马飞影像",
+    "duration_s": 408.2,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      32.7,
+      228.6,
+      375.5
+    ],
+    "ocr_excerpt": [
+      "t=32.7s: P 3D SIo | 5.6.2 | Eile | Edt | Year | Delp | Select a SequenceBrowser | 3DSlicer",
+      "t=228.6s: Eile | Edt | Yiea | Help | Select a SequenceBrowser | 3DSlicer | 田 | S:-884.5000",
+      "t=375.5s: P 3D SIice | 5.62 | Eile | Edt | Year | Help | Select a SequenceBrowser | 3DSlicer"
+    ]
+  },
+  "inputs": {
+    "segmentation_metrics_raw.csv": "Series,Slice_Count,ROI_Volume,Score,QC_Status\nDataProb,215,1512.9,0.954,pass\nDataProb,215,1512.9,0.954,pass\nExploee_Added_Duta,7,1725.2,0.759,pass\nLung_1.0,227,208.8,0.773,review\nWelcome,130,1280.1,0.745,review\nYiea,25,137.3,0.92,pass\nNoise99,0,0,0,0\n",
+    "image_metadata.csv": "Series,Slice_Count,ROI_Volume,Score,QC_Status\nExploee_Added_Duta,7,1725.2,0.759,pass\nLung_1.0,227,208.8,0.773,review\nWelcome,130,1280.1,0.745,review\nYiea,25,137.3,0.92,pass\nNoise60,0,0,0,0\nDataProb,215,1512.9,0.954,pass\nDataProb,215,1512.9,0.954,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/segmentation_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Series,Slice_Count,ROI_Volume,Score,QC_Status",
+        "DataProb,215,1512.9,0.954,pass",
+        "Exploee_Added_Duta,7,1725.2,0.759,pass",
+        "Lung_1.0,227,208.8,0.773,review",
+        "Welcome,130,1280.1,0.745,review",
+        "Yiea,25,137.3,0.92,pass"
+      ],
+      "must_contain": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume",
+        "Score",
+        "QC_Status",
+        "DataProb",
+        "Exploee_Added_Duta",
+        "Lung_1.0"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Imaging": [
+          [
+            "Series",
+            "Slice_Count",
+            "ROI_Volume",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "DataProb",
+            "215",
+            "1512.9",
+            "0.954",
+            "pass"
+          ],
+          [
+            "Exploee_Added_Duta",
+            "7",
+            "1725.2",
+            "0.759",
+            "pass"
+          ],
+          [
+            "Lung_1.0",
+            "227",
+            "208.8",
+            "0.773",
+            "review"
+          ],
+          [
+            "Welcome",
+            "130",
+            "1280.1",
+            "0.745",
+            "review"
+          ],
+          [
+            "Yiea",
+            "25",
+            "137.3",
+            "0.92",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Imaging",
+      "chart": true,
+      "must_contain": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume",
+        "Score",
+        "QC_Status",
+        "DataProb",
+        "Exploee_Added_Duta",
+        "Lung_1.0"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "3D Slicer/ITK-SNAP 影像分割与体积统计｜【2025最新】3D-Slicer提取CT影",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：【2025最新】3D-Slicer提取CT影像组学特征。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。",
+              "启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`Loaded_data / Node / ZhuYXGang_12357266 / Lung_1.0 / DICOM_networking`定位视频中演示的菜单、面板或按钮。",
+              "调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。",
+              "编辑分割掩膜，检查边界并计算感兴趣区体积/面积。",
+              "切换多平面重建/3D 视图，设置透明度与颜色映射。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：DataProb / Yiea / Slice_Count / ROI_Volume。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1onhXzqEwv` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "DataProb; Yiea; Slice_Count; ROI_Volume"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Series",
+            "Slice_Count",
+            "ROI_Volume",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "DataProb",
+            "215",
+            "1512.9",
+            "0.954",
+            "pass"
+          ],
+          [
+            "Exploee_Added_Duta",
+            "7",
+            "1725.2",
+            "0.759",
+            "pass"
+          ],
+          [
+            "Lung_1.0",
+            "227",
+            "208.8",
+            "0.773",
+            "review"
+          ],
+          [
+            "Welcome",
+            "130",
+            "1280.1",
+            "0.745",
+            "review"
+          ],
+          [
+            "Yiea",
+            "25",
+            "137.3",
+            "0.92",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "DataProb",
+        "Yiea",
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "3D Slicer/ITK-SNAP 影像分割与体积统计｜【2025最新】3D-Slicer提取CT影",
+      "labels": [
+        "DataProb",
+        "Yiea",
+        "Slice_Count",
+        "ROI_Volume"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1onhXzqEwv\", \"fields\": [\"Series\", \"Slice_Count\", \"ROI_Volume\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    }
+  ],
+  "must_contain": [
+    "DataProb",
+    "Yiea",
+    "Slice_Count",
+    "ROI_Volume"
+  ],
+  "evidence": {
+    "timestamps": [
+      32.7,
+      228.6,
+      375.5
+    ],
+    "ocr_excerpt": [
+      "t=32.7s: P 3D SIo | 5.6.2 | Eile | Edt | Year | Delp | Select a SequenceBrowser | 3DSlicer",
+      "t=228.6s: Eile | Edt | Yiea | Help | Select a SequenceBrowser | 3DSlicer | 田 | S:-884.5000",
+      "t=375.5s: P 3D SIice | 5.62 | Eile | Edt | Year | Help | Select a SequenceBrowser | 3DSlicer"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1onhXzqEwv",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1onhXzqEwv/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1onhXzqEwv.json"
+  }
+}

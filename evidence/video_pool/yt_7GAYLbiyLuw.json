@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_7GAYLbiyLuw",
+ "platform": "youtube",
+ "platform_id": "7GAYLbiyLuw",
+ "source_url": "https://www.youtube.com/watch?v=7GAYLbiyLuw",
+ "title": "MEGA X: How to construct a phylogenetic tree",
+ "channel": "Amer Al-Jawabreh",
+ "language": "en",
+ "duration_s": 420.0,
+ "query": "MEGA software phylogenetic tree tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:26+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "MEGA X: How to construct a phylogenetic tree",
+    "Channel: Amer Al-Jawabreh",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning",
+    "Language: en",
+    "MEGA X",
+    "How to construct a phylogenetic tree"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 189.0,
+   "frac": 0.45,
+   "lines": [
+    "MEGA X: How to construct a phylogenetic tree",
+    "Channel: Amer Al-Jawabreh",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 419.0,
+   "frac": 0.9,
+   "lines": [
+    "MEGA X: How to construct a phylogenetic tree",
+    "Channel: Amer Al-Jawabreh",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

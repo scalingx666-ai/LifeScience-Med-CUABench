@@ -1,0 +1,203 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-159-statistics-bbv1ahwuzvent",
+  "title": "统计软件组间比较与显著性报告｜音频转换MIDI音符识别插件 Aurally",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win」（https://www.bilibili.com/video/BV1ahwUzVEnT/，作者/频道：251编曲网，时长约 494.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 222.3, 493.0s）。\n任务目标：按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win。\n输入位于 /home/cua/data/：\n- `/home/cua/data/statistics_summary_raw.csv`: 表格（5 行数据；列：Group, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（5 行数据；列：Group, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频标题/简介元数据关键词：`科研软件教程 / 资源下载地址`定位视频中演示的菜单、面板或按钮。\n3. 在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。\n4. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n5. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/statistics_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：STAT_VEnT_3 / 资源下载地址 / N / Mean_SD / 科研软件教程。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/statistics_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：STAT_VEnT_3、资源下载地址、N、Mean_SD、科研软件教程。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win。",
+  "steps": [
+    "打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频标题/简介元数据关键词：`科研软件教程 / 资源下载地址`定位视频中演示的菜单、面板或按钮。",
+    "在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/statistics_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：STAT_VEnT_3 / 资源下载地址 / N / Mean_SD / 科研软件教程。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1ahwUzVEnT",
+    "platform": "bilibili",
+    "platform_id": "BV1ahwUzVEnT",
+    "url": "https://www.bilibili.com/video/BV1ahwUzVEnT/",
+    "title": "音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win",
+    "channel": "251编曲网",
+    "duration_s": 494.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      222.3,
+      493.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win | 资源下载地址",
+      "t=222.3s: 资源下载地址 | https://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post",
+      "t=493.0s: https://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post | 科研软件教程"
+    ]
+  },
+  "inputs": {
+    "statistics_summary_raw.csv": "Group,N,Mean_SD,P_Value,Significance\nSTAT_VEnT_3,138,11.01,0.0002,**\n科研软件教程,37,89.34,0.0104,*\n资源下载地址,104,12.66,0.0004,**\nNoise25,0,0,0,0\nSTAT_VEnT_3,138,11.01,0.0002,**\n",
+    "replicate_measurements.csv": "Group,N,Mean_SD,P_Value,Significance\n资源下载地址,104,12.66,0.0004,**\nNoise52,0,0,0,0\nSTAT_VEnT_3,138,11.01,0.0002,**\nSTAT_VEnT_3,138,11.01,0.0002,**\n科研软件教程,37,89.34,0.0104,*\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/statistics_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Group,N,Mean_SD,P_Value,Significance",
+        "STAT_VEnT_3,138,11.01,0.0002,**",
+        "科研软件教程,37,89.34,0.0104,*",
+        "资源下载地址,104,12.66,0.0004,**"
+      ],
+      "must_contain": [
+        "Group",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "STAT_VEnT_3",
+        "科研软件教程",
+        "资源下载地址"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Group",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "统计软件组间比较与显著性报告｜音频转换MIDI音符识别插件 Aurally",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频标题/简介元数据关键词：`科研软件教程 / 资源下载地址`定位视频中演示的菜单、面板或按钮。",
+              "在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/statistics_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：STAT_VEnT_3 / 资源下载地址 / N / Mean_SD / 科研软件教程。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "STAT_VEnT_3; 资源下载地址; N; Mean_SD; 科研软件教程"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Group",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "STAT_VEnT_3",
+            "138",
+            "11.01",
+            "0.0002",
+            "**"
+          ],
+          [
+            "科研软件教程",
+            "37",
+            "89.34",
+            "0.0104",
+            "*"
+          ],
+          [
+            "资源下载地址",
+            "104",
+            "12.66",
+            "0.0004",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "STAT_VEnT_3",
+        "资源下载地址",
+        "N",
+        "Mean_SD",
+        "科研软件教程"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "统计软件组间比较与显著性报告｜音频转换MIDI音符识别插件 Aurally",
+      "labels": [
+        "STAT_VEnT_3",
+        "资源下载地址",
+        "N",
+        "Mean_SD",
+        "科研软件教程"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "STAT_VEnT_3",
+    "资源下载地址",
+    "N",
+    "Mean_SD",
+    "科研软件教程"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      222.3,
+      493.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win | 资源下载地址",
+      "t=222.3s: 资源下载地址 | https://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post",
+      "t=493.0s: https://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post | 科研软件教程"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1ahwUzVEnT",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1ahwUzVEnT/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1ahwUzVEnT.json"
+  }
+}

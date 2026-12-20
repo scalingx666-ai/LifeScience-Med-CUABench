@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_i-Ta4vCRW2s",
+ "platform": "youtube",
+ "platform_id": "i-Ta4vCRW2s",
+ "source_url": "https://www.youtube.com/watch?v=i-Ta4vCRW2s",
+ "title": "Processing z Stacks 2: 3D Reconstruction & Volume Rendering (FIJI/ ImageJ)",
+ "channel": "Johanna M. Dela Cruz",
+ "language": "en",
+ "duration_s": 580.0,
+ "query": "ImageJ 3D reconstruction tutorial",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:33:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Processing z Stacks 2: 3D Reconstruction & Volume Rendering (FIJI/ ImageJ)",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ 3D reconstruction tutorial",
+    "Software family: imagej",
+    "Language: en",
+    "Processing z Stacks 2",
+    "3D Reconstruction & Volume Rendering (FIJI",
+    "ImageJ)"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 261.0,
+   "frac": 0.45,
+   "lines": [
+    "Processing z Stacks 2: 3D Reconstruction & Volume Rendering (FIJI/ ImageJ)",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ 3D reconstruction tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 579.0,
+   "frac": 0.9,
+   "lines": [
+    "Processing z Stacks 2: 3D Reconstruction & Volume Rendering (FIJI/ ImageJ)",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ 3D reconstruction tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

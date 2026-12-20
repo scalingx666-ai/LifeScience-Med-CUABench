@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1yP411e7es",
+ "platform": "bilibili",
+ "platform_id": "BV1yP411e7es",
+ "source_url": "https://www.bilibili.com/video/BV1yP411e7es/",
+ "title": "利用Fiji Image J计算组织Masson染色胶原容积分数的方式。",
+ "channel": "超人也养猫猫",
+ "language": "zh",
+ "duration_s": 567.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "利用Fiji Image J计算组织Masson染色胶原容积分数的方式。",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 255.2,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "利用Fiji Image J计算组织Masson染色胶原容积分数的方式。 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 566.0,
+   "frac": 0.9,
+   "lines": [
+    "利用Fiji Image J计算组织Masson染色胶原容积分数的方式。 操作步骤",
+    "利用Fiji Image J计算组织Masson染色胶原容积分数的方式。 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Ee4y177fZ",
+ "platform": "bilibili",
+ "platform_id": "BV1Ee4y177fZ",
+ "source_url": "https://www.bilibili.com/video/BV1Ee4y177fZ/",
+ "title": "EXFLOW流式细胞仪应用之TBNK检测",
+ "channel": "达科为科学仪器",
+ "language": "zh",
+ "duration_s": 603.0,
+ "query": "流式细胞术 门控 分析",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:36+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "EXFLOW流式细胞仪应用之TBNK检测",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 271.4,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "EXFLOW流式细胞仪应用之TBNK检测 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 602.0,
+   "frac": 0.9,
+   "lines": [
+    "EXFLOW流式细胞仪应用之TBNK检测 操作步骤",
+    "EXFLOW流式细胞仪应用之TBNK检测 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Xqn4zeEPy",
+ "platform": "bilibili",
+ "platform_id": "BV1Xqn4zeEPy",
+ "source_url": "https://www.bilibili.com/video/BV1Xqn4zeEPy/",
+ "title": "分子对接第四弹：pymol可视化对接结果",
+ "channel": "计算小猪莹",
+ "language": "zh",
+ "duration_s": 422.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "分子对接第四弹：pymol可视化对接结果",
+    "分子对接第四弹"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 189.9,
+   "frac": 0.45,
+   "lines": [
+    "分子对接第四弹",
+    "pymol可视化对接结果"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 421.0,
+   "frac": 0.9,
+   "lines": [
+    "pymol可视化对接结果",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

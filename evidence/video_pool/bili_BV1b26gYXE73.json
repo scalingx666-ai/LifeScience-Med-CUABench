@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1b26gYXE73",
+ "platform": "bilibili",
+ "platform_id": "BV1b26gYXE73",
+ "source_url": "https://www.bilibili.com/video/BV1b26gYXE73/",
+ "title": "SnapGene教程：快速了解 SnapGene 8.0 界面",
+ "channel": "Reachsoft",
+ "language": "zh",
+ "duration_s": 181.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "在本视频中快速了解 SnapGene 8.0 界面。涵盖了SnapGene的主要功能，包括项目面板、编辑工具、视图选项、菜单功能等，帮助您进行基因序列分析和实验模拟。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "SnapGene教程：快速了解 SnapGene 8.0 界面",
+    "在本视频中快速了解 SnapGene 8.0 界面"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 81.5,
+   "frac": 0.45,
+   "lines": [
+    "在本视频中快速了解 SnapGene 8.0 界面",
+    "涵盖了SnapGene的主要功能，包括项目面板、编辑工具、视图选项、菜单功能等，帮助您进行基因序列分析和实验模拟"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 180.0,
+   "frac": 0.9,
+   "lines": [
+    "SnapGene教程",
+    "快速了解 SnapGene 8.0 界面"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

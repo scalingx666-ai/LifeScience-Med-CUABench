@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-224-imagej-bbv1qe4y1z7d3",
+  "title": "Fiji 显微图像批处理与结果导出｜保姆级用Image J批量处理画标尺，批处理",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「保姆级用Image J批量处理画标尺，批处理画横线，适用于切片和细胞标尺添加」（https://www.bilibili.com/video/BV1qe4y1z7D3/，作者/频道：小螃蟹爱科研，时长约 385.3s，证据类型：frame_ocr，证据时间点：30.8, 215.7, 354.4s）。\n任务目标：按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：保姆级用Image J批量处理画标尺，批处理画横线，适用于切片和细胞标尺添加。\n输入位于 /home/cua/data/：\n- `/home/cua/data/fiji_particle_metrics_raw.csv`: 表格（6 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Dv / alue247.202.233f7cae9 / Distance_in_pixels / 在ImageJ中搜索 / Known_distance`定位视频中演示的菜单、面板或按钮。\n3. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n4. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n5. 用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：AO / 此电 / Particles / Mean_Area。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/fiji_particle_metrics.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：AO、此电、Particles、Mean_Area。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：保姆级用Image J批量处理画标尺，批处理画横线，适用于切片和细胞标尺添加。",
+  "steps": [
+    "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Dv / alue247.202.233f7cae9 / Distance_in_pixels / 在ImageJ中搜索 / Known_distance`定位视频中演示的菜单、面板或按钮。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：AO / 此电 / Particles / Mean_Area。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1qe4y1z7D3",
+    "platform": "bilibili",
+    "platform_id": "BV1qe4y1z7D3",
+    "url": "https://www.bilibili.com/video/BV1qe4y1z7D3/",
+    "title": "保姆级用Image J批量处理画标尺，批处理画横线，适用于切片和细胞标尺添加",
+    "channel": "小螃蟹爱科研",
+    "duration_s": 385.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      30.8,
+      215.7,
+      354.4
+    ],
+    "ocr_excerpt": [
+      "t=30.8s: 151 | 文件 | M-4129-2022-04-1515.34.21.if9M82160*1456像置.1/1 | 00:00:30 | 固定到快 | 速访问 | 快递 | HE",
+      "t=215.7s: 文件 | 主页 | 共享 | 查 | 图片工具 | 00:01:38 | Image) | 复制路径",
+      "t=354.4s: 文件 | 主页 | 共享 | 查看 | 图片工具 | e6ew] | 00:03:57 | File Edt Image Process Analyze Plugins Window Help"
+    ]
+  },
+  "inputs": {
+    "fiji_particle_metrics_raw.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\n此电,22.2,69.72,0.923,pass\nNoise85,0,0,0,0\nAO,54.29,92.68,0.92,pass\nAO,54.29,92.68,0.92,pass\nDEt,62.43,61.74,0.965,review\nIrn,25.08,85.36,0.863,pass\n",
+    "image_metadata.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\nNoise62,0,0,0,0\nAO,54.29,92.68,0.92,pass\nAO,54.29,92.68,0.92,pass\nDEt,62.43,61.74,0.965,review\nIrn,25.08,85.36,0.863,pass\n此电,22.2,69.72,0.923,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/fiji_particle_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status",
+        "AO,54.29,92.68,0.92,pass",
+        "DEt,62.43,61.74,0.965,review",
+        "Irn,25.08,85.36,0.863,pass",
+        "此电,22.2,69.72,0.923,pass"
+      ],
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "AO",
+        "DEt",
+        "Irn"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "ROI_Summary": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "AO",
+            "54.29",
+            "92.68",
+            "0.92",
+            "pass"
+          ],
+          [
+            "DEt",
+            "62.43",
+            "61.74",
+            "0.965",
+            "review"
+          ],
+          [
+            "Irn",
+            "25.08",
+            "85.36",
+            "0.863",
+            "pass"
+          ],
+          [
+            "此电",
+            "22.2",
+            "69.72",
+            "0.923",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "ROI_Summary",
+      "chart": false,
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "AO",
+        "DEt",
+        "Irn"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Fiji 显微图像批处理与结果导出｜保姆级用Image J批量处理画标尺，批处理",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：保姆级用Image J批量处理画标尺，批处理画横线，适用于切片和细胞标尺添加。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Dv / alue247.202.233f7cae9 / Distance_in_pixels / 在ImageJ中搜索 / Known_distance`定位视频中演示的菜单、面板或按钮。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：AO / 此电 / Particles / Mean_Area。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "AO; 此电; Particles; Mean_Area"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "AO",
+            "54.29",
+            "92.68",
+            "0.92",
+            "pass"
+          ],
+          [
+            "DEt",
+            "62.43",
+            "61.74",
+            "0.965",
+            "review"
+          ],
+          [
+            "Irn",
+            "25.08",
+            "85.36",
+            "0.863",
+            "pass"
+          ],
+          [
+            "此电",
+            "22.2",
+            "69.72",
+            "0.923",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "AO",
+        "此电",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Fiji 显微图像批处理与结果导出｜保姆级用Image J批量处理画标尺，批处理",
+      "labels": [
+        "AO",
+        "此电",
+        "Particles",
+        "Mean_Area"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "AO",
+    "此电",
+    "Particles",
+    "Mean_Area"
+  ],
+  "evidence": {
+    "timestamps": [
+      30.8,
+      215.7,
+      354.4
+    ],
+    "ocr_excerpt": [
+      "t=30.8s: 151 | 文件 | M-4129-2022-04-1515.34.21.if9M82160*1456像置.1/1 | 00:00:30 | 固定到快 | 速访问 | 快递 | HE",
+      "t=215.7s: 文件 | 主页 | 共享 | 查 | 图片工具 | 00:01:38 | Image) | 复制路径",
+      "t=354.4s: 文件 | 主页 | 共享 | 查看 | 图片工具 | e6ew] | 00:03:57 | File Edt Image Process Analyze Plugins Window Help"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1qe4y1z7D3",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1qe4y1z7D3/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1qe4y1z7D3.json"
+  }
+}

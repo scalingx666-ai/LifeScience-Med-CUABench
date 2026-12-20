@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV12JAoeTEtq",
+ "platform": "bilibili",
+ "platform_id": "BV12JAoeTEtq",
+ "source_url": "https://www.bilibili.com/video/BV12JAoeTEtq/",
+ "title": "奥林巴斯Olyvia软件对免疫荧光图像分析单通道以及merge导出",
+ "channel": "红翼飞鱼aa",
+ "language": "zh",
+ "duration_s": 407.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:45+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "奥林巴斯Olyvia软件对免疫荧光图像分析单通道以及merge导出",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "奥林巴斯Olyvia软件对免疫荧光图像分析单通道以及merge导出",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 183.2,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "奥林巴斯Olyvia软件对免疫荧光图像分析单通道以及merge导出 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 406.0,
+   "frac": 0.9,
+   "lines": [
+    "奥林巴斯Olyvia软件对免疫荧光图像分析单通道以及merge导出 操作步骤",
+    "奥林巴斯Olyvia软件对免疫荧光图像分析单通道以及merge导出 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

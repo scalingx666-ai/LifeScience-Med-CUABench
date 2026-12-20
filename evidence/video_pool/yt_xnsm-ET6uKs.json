@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_xnsm-ET6uKs",
+ "platform": "youtube",
+ "platform_id": "xnsm-ET6uKs",
+ "source_url": "https://www.youtube.com/watch?v=xnsm-ET6uKs",
+ "title": "Multiple sequence alignment and analysis with Jalview",
+ "channel": "Jalview ",
+ "language": "en",
+ "duration_s": 238.0,
+ "query": "Jalview tutorial alignment",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:40+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Multiple sequence alignment and analysis with Jalview",
+    "Channel: Jalview ",
+    "Search query: Jalview tutorial alignment",
+    "Software family: cloning",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 107.1,
+   "frac": 0.45,
+   "lines": [
+    "Multiple sequence alignment and analysis with Jalview",
+    "Channel: Jalview ",
+    "Search query: Jalview tutorial alignment",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 237.0,
+   "frac": 0.9,
+   "lines": [
+    "Multiple sequence alignment and analysis with Jalview",
+    "Channel: Jalview ",
+    "Search query: Jalview tutorial alignment",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

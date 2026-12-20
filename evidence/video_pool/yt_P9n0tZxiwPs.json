@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_P9n0tZxiwPs",
+ "platform": "youtube",
+ "platform_id": "P9n0tZxiwPs",
+ "source_url": "https://www.youtube.com/watch?v=P9n0tZxiwPs",
+ "title": "Visualization in IGV",
+ "channel": "GenomeSpace",
+ "language": "en",
+ "duration_s": 218.0,
+ "query": "IGV tutorial variant visualization",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:34+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Visualization in IGV",
+    "Channel: GenomeSpace",
+    "Search query: IGV tutorial variant visualization",
+    "Software family: genomics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 98.1,
+   "frac": 0.45,
+   "lines": [
+    "Visualization in IGV",
+    "Channel: GenomeSpace",
+    "Search query: IGV tutorial variant visualization",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 217.0,
+   "frac": 0.9,
+   "lines": [
+    "Visualization in IGV",
+    "Channel: GenomeSpace",
+    "Search query: IGV tutorial variant visualization",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1PqUzB3EBG",
+ "platform": "bilibili",
+ "platform_id": "BV1PqUzB3EBG",
+ "source_url": "https://www.bilibili.com/video/BV1PqUzB3EBG/",
+ "title": "SNAPGENE+CRISPOR进行sgRNA表达质粒设计",
+ "channel": "帮我踢下板凳啊",
+ "language": "zh",
+ "duration_s": 814.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "参考B站学习资料，自己进行操作的全过程，自学使用",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "SNAPGENE+CRISPOR进行sgRNA表达质粒设计",
+    "参考B站学习资料，自己进行操作的全过程，自学使用"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 366.3,
+   "frac": 0.45,
+   "lines": [
+    "参考B站学习资料，自己进行操作的全过程，自学使用",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 813.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "SNAPGENE+CRISPOR进行sgRNA表达质粒设计 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

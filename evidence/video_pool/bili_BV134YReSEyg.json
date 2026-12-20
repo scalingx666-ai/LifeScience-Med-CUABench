@@ -1,0 +1,50 @@
+{
+ "video_id": "bili_BV134YReSEyg",
+ "platform": "bilibili",
+ "platform_id": "BV134YReSEyg",
+ "source_url": "https://www.bilibili.com/video/BV134YReSEyg/",
+ "title": "生物学小白不容错过~ImageJ进行WB图灰度统计，及归一化处理!",
+ "channel": "奇迹柳儿",
+ "language": "zh",
+ "duration_s": 382.0,
+ "query": "ImageJ WB 灰度分析",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:30+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "这是关于使用ImageJ进行WB图灰度统计，及归一化处理的流程！\n\n内含保姆级步骤讲解~超详细~\n助力每一个生物学小白！\n\n如果帮到你，也请三连支持欧~",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "生物学小白不容错过~ImageJ进行WB图灰度统计，及归一化处理!",
+    "这是关于使用ImageJ进行WB图灰度统计，及归一化处理的流程！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 171.9,
+   "frac": 0.45,
+   "lines": [
+    "内含保姆级步骤讲解~超详细~",
+    "助力每一个生物学小白！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 381.0,
+   "frac": 0.9,
+   "lines": [
+    "如果帮到你，也请三连支持欧~",
+    "生物学小白不容错过~ImageJ进行WB图灰度统计",
+    "及归一化处理!"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

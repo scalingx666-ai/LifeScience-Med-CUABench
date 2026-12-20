@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-047-genomics-bbv17k4y1k7yx",
+  "title": "基因组浏览器轨道配置与结果导出｜3. UCSC Genome Browser",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「3. UCSC Genome Browser Tutorial_ BLAT」（https://www.bilibili.com/video/BV17K4y1k7yx/，作者/频道：未知，时长约 578.9s，证据类型：frame_ocr，证据时间点：57.9, 335.7, 521.0s）。\n任务目标：复现视频中的基因组导航、轨道设置与变异/覆盖度查看流程，导出可复核结果。 视频主题：3. UCSC Genome Browser Tutorial_ BLAT。\n输入位于 /home/cua/data/：\n- `/home/cua/data/igv_track_notes_raw.csv`: 表格（5 行数据；列：Gene, Transcript, Variants, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Gene, Transcript, Variants, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/igv_track_notes_raw.csv`，核对表头（Gene, Transcript, Variants, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。\n2. 启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`clear / thesequence / Uploadsequence / Browse / Nofle_selected`定位视频中演示的菜单、面板或按钮。\n3. 加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。\n4. 放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。\n5. 使用截图/保存视图功能记录关键区域并在表中记下坐标与基因名。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/igv_track_notes.csv`（CSV，列顺序为 Gene, Transcript, Variants, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/igv_track_notes_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Human_BLATSearch / query.score / Transcript / Variants。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/igv_track_notes.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Human_BLATSearch、query.score、Transcript、Variants。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的基因组导航、轨道设置与变异/覆盖度查看流程，导出可复核结果。 视频主题：3. UCSC Genome Browser Tutorial_ BLAT。",
+  "steps": [
+    "打开 `/home/cua/data/igv_track_notes_raw.csv`，核对表头（Gene, Transcript, Variants, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+    "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`clear / thesequence / Uploadsequence / Browse / Nofle_selected`定位视频中演示的菜单、面板或按钮。",
+    "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+    "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+    "使用截图/保存视图功能记录关键区域并在表中记下坐标与基因名。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/igv_track_notes.csv`（CSV，列顺序为 Gene, Transcript, Variants, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/igv_track_notes_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Human_BLATSearch / query.score / Transcript / Variants。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "IGV / UCSC Genome Browser / Ensembl + LibreOffice",
+  "category": "genomics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV17K4y1k7yx",
+    "platform": "bilibili",
+    "platform_id": "BV17K4y1k7yx",
+    "url": "https://www.bilibili.com/video/BV17K4y1k7yx/",
+    "title": "3. UCSC Genome Browser Tutorial_ BLAT",
+    "channel": "",
+    "duration_s": 578.9,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      57.9,
+      335.7,
+      521.0
+    ],
+    "ocr_excerpt": [
+      "t=57.9s: Ele EdiYiewHgtoryBoekmarksIoolsHelp | Human BLATSearch | K | Human BLATSearch | Human ELATSeach | genome.ucsc.edu'cgi-bin/hgElat7commandstat | Genomes | Gencme Browser",
+      "t=335.7s: Human BLATSearch | Problemloaing page | Human ELATSeach | →genome.ucsceducgi-bin/hgllat7command：stan | Genomes | Genome Browser | Tools | Mirrors",
+      "t=521.0s: Ele Edt Yiew | Hgteey | Boekmarks Iools Hep | Human BLAT Search | Problemloading page | Human ch2187540429-18 | genome.ucsc.edu'cgi-bin/hgTracs7db:hg198posi6on:ch2%3A187540429-1875422465ihgsid：390210159_5Fxd9ohSAFfig7dBPIMSpFs0.17qn | Genomes"
+    ]
+  },
+  "inputs": {
+    "igv_track_notes_raw.csv": "Gene,Transcript,Variants,Score,QC_Status\nHuman_BLATSearch,42.57,53.34,0.843,pass\nMirrors,71.01,68.05,0.58,pass\nquery.score,90.21,66.58,0.921,pass\nNoise95,0,0,0,0\nHuman_BLATSearch,42.57,53.34,0.843,pass\n",
+    "reference_records.csv": "Gene,Transcript,Variants,Score,QC_Status\nquery.score,90.21,66.58,0.921,pass\nNoise17,0,0,0,0\nHuman_BLATSearch,42.57,53.34,0.843,pass\nHuman_BLATSearch,42.57,53.34,0.843,pass\nMirrors,71.01,68.05,0.58,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/igv_track_notes.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Gene,Transcript,Variants,Score,QC_Status",
+        "Human_BLATSearch,42.57,53.34,0.843,pass",
+        "Mirrors,71.01,68.05,0.58,pass",
+        "query.score,90.21,66.58,0.921,pass"
+      ],
+      "must_contain": [
+        "Gene",
+        "Transcript",
+        "Variants",
+        "Score",
+        "QC_Status",
+        "Human_BLATSearch",
+        "Mirrors",
+        "query.score"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Gene",
+        "Transcript",
+        "Variants"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "基因组浏览器轨道配置与结果导出｜3. UCSC Genome Browser",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的基因组导航、轨道设置与变异/覆盖度查看流程，导出可复核结果。 视频主题：3. UCSC Genome Browser Tutorial_ BLAT。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/igv_track_notes_raw.csv`，核对表头（Gene, Transcript, Variants, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+              "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`clear / thesequence / Uploadsequence / Browse / Nofle_selected`定位视频中演示的菜单、面板或按钮。",
+              "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+              "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+              "使用截图/保存视图功能记录关键区域并在表中记下坐标与基因名。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/igv_track_notes.csv`（CSV，列顺序为 Gene, Transcript, Variants, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/igv_track_notes_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Human_BLATSearch / query.score / Transcript / Variants。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Human_BLATSearch; query.score; Transcript; Variants"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Gene",
+            "Transcript",
+            "Variants",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "Human_BLATSearch",
+            "42.57",
+            "53.34",
+            "0.843",
+            "pass"
+          ],
+          [
+            "Mirrors",
+            "71.01",
+            "68.05",
+            "0.58",
+            "pass"
+          ],
+          [
+            "query.score",
+            "90.21",
+            "66.58",
+            "0.921",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Human_BLATSearch",
+        "query.score",
+        "Transcript",
+        "Variants"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "基因组浏览器轨道配置与结果导出｜3. UCSC Genome Browser",
+      "labels": [
+        "Human_BLATSearch",
+        "query.score",
+        "Transcript",
+        "Variants"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Human_BLATSearch",
+    "query.score",
+    "Transcript",
+    "Variants"
+  ],
+  "evidence": {
+    "timestamps": [
+      57.9,
+      335.7,
+      521.0
+    ],
+    "ocr_excerpt": [
+      "t=57.9s: Ele EdiYiewHgtoryBoekmarksIoolsHelp | Human BLATSearch | K | Human BLATSearch | Human ELATSeach | genome.ucsc.edu'cgi-bin/hgElat7commandstat | Genomes | Gencme Browser",
+      "t=335.7s: Human BLATSearch | Problemloaing page | Human ELATSeach | →genome.ucsceducgi-bin/hgllat7command：stan | Genomes | Genome Browser | Tools | Mirrors",
+      "t=521.0s: Ele Edt Yiew | Hgteey | Boekmarks Iools Hep | Human BLAT Search | Problemloading page | Human ch2187540429-18 | genome.ucsc.edu'cgi-bin/hgTracs7db:hg198posi6on:ch2%3A187540429-1875422465ihgsid：390210159_5Fxd9ohSAFfig7dBPIMSpFs0.17qn | Genomes"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV17K4y1k7yx",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV17K4y1k7yx/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV17K4y1k7yx.json"
+  }
+}

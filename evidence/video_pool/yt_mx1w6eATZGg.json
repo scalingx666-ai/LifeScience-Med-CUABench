@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_mx1w6eATZGg",
+ "platform": "youtube",
+ "platform_id": "mx1w6eATZGg",
+ "source_url": "https://www.youtube.com/watch?v=mx1w6eATZGg",
+ "title": "JASP Tutorial - Descriptive Statistics",
+ "channel": "Rene Nob",
+ "language": "en",
+ "duration_s": 270.0,
+ "query": "JASP tutorial statistics",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:37:49+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "JASP Tutorial - Descriptive Statistics",
+    "Channel: Rene Nob",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics",
+    "Language: en",
+    "JASP Tutorial",
+    "Descriptive Statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 121.5,
+   "frac": 0.45,
+   "lines": [
+    "JASP Tutorial - Descriptive Statistics",
+    "Channel: Rene Nob",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 269.0,
+   "frac": 0.9,
+   "lines": [
+    "JASP Tutorial - Descriptive Statistics",
+    "Channel: Rene Nob",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

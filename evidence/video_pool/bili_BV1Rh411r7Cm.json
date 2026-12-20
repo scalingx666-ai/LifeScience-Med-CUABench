@@ -1,0 +1,50 @@
+{
+ "video_id": "bili_BV1Rh411r7Cm",
+ "platform": "bilibili",
+ "platform_id": "BV1Rh411r7Cm",
+ "source_url": "https://www.bilibili.com/video/BV1Rh411r7Cm/",
+ "title": "CellProfiler | ilasktik | Tutorial: pixel-based classification with ilastik",
+ "channel": "emberwhirl",
+ "language": "zh",
+ "duration_s": 1248.0,
+ "query": "CellProfiler 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:35+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://www.youtube.com/watch?v=89XPqczqhvU&t=10s\nCellProfiler Tutorial: pixel-based classification with ilastik\n《CellProfiler教程：利用ilastik进行基于像素的分类任务》（迷惑的标题……）\n\n本视频教程已获得COBA (Center for Open Bioimage Analysis) 授权转载，官网：https://openbioimageanalysis.org",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "CellProfiler | ilasktik | Tutorial: pixel-based classification with ilastik",
+    "https://www.youtube.com/watch?v=89XPqczqhvU&t=10s"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 561.6,
+   "frac": 0.45,
+   "lines": [
+    "《CellProfiler教程：利用ilastik进行基于像素的分类任务》（迷惑的标题……）",
+    "CellProfiler"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1247.0,
+   "frac": 0.9,
+   "lines": [
+    "ilasktik",
+    "Tutorial",
+    "pixel-based classification with ilastik"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

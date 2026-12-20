@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1sh4y1o7UM",
+ "platform": "bilibili",
+ "platform_id": "BV1sh4y1o7UM",
+ "source_url": "https://www.bilibili.com/video/BV1sh4y1o7UM/",
+ "title": "学会Cytoscape安装,Cytoscape中文版下载(附安装包)",
+ "channel": "尹文轩dyp",
+ "language": "zh",
+ "duration_s": 133.0,
+ "query": "Cytoscape 教程 网络",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:47:20+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "下载链接：\nhttps://pan.baidu.com/s/1iny82I8xnhWXjMPgFnBOAw?pwd=lczv",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "学会Cytoscape安装,Cytoscape中文版下载(附安装包)",
+    "下载链接："
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 59.9,
+   "frac": 0.45,
+   "lines": [
+    "https://pan.baidu.com/s/1iny82I8xnhWXjMPgFnBOAw?pwd=lczv",
+    "学会Cytoscape安装"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 132.0,
+   "frac": 0.9,
+   "lines": [
+    "Cytoscape中文版下载",
+    "附安装包"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

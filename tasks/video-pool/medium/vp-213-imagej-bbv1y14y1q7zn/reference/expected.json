@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-213-imagej-bbv1y14y1q7zn",
+  "title": "Fiji 显微图像批处理与结果导出｜手把手教你用Image J测量细胞划痕面积及",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「手把手教你用Image J测量细胞划痕面积及批量操作」（https://www.bilibili.com/video/BV1Y14y1q7zn/，作者/频道：未知，时长约 1142.6s，证据类型：frame_ocr，证据时间点：91.4, 639.8, 1051.2s）。\n任务目标：按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：手把手教你用Image J测量细胞划痕面积及批量操作。\n输入位于 /home/cua/data/：\n- `/home/cua/data/fiji_particle_metrics_raw.csv`: 表格（6 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`rr_Ss / DNt0151-2.a / NDNt01-A51-1st / wnd / 1_IG`定位视频中演示的菜单、面板或按钮。\n3. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n4. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n5. 用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：201-AS1-1aF / NC-2AI / Particles / Mean_Area。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/fiji_particle_metrics.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：201-AS1-1aF、NC-2AI、Particles、Mean_Area。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：手把手教你用Image J测量细胞划痕面积及批量操作。",
+  "steps": [
+    "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`rr_Ss / DNt0151-2.a / NDNt01-A51-1st / wnd / 1_IG`定位视频中演示的菜单、面板或按钮。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：201-AS1-1aF / NC-2AI / Particles / Mean_Area。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1Y14y1q7zn",
+    "platform": "bilibili",
+    "platform_id": "BV1Y14y1q7zn",
+    "url": "https://www.bilibili.com/video/BV1Y14y1q7zn/",
+    "title": "手把手教你用Image J测量细胞划痕面积及批量操作",
+    "channel": "",
+    "duration_s": 1142.6,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      91.4,
+      639.8,
+      1051.2
+    ],
+    "ocr_excerpt": [
+      "t=91.4s: Cet | mage Process Aayze Pugins Vinds He | De | CR | 497.G | Ss | 42G | Ss",
+      "t=639.8s: geProcessAaePuginsVindoHe | 18:30 | G | 4720G | 4.21 3 | 4,79 G | 4 | 1 IG",
+      "t=1051.2s: 18:48 | OLR | X | InaeAgeDeyAageplD | doelDinecdoe'Select the souce deeton | TerR | oflename.' | oper(Tlenumel"
+    ]
+  },
+  "inputs": {
+    "fiji_particle_metrics_raw.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\nNC-2AI,92.34,70.99,0.871,pass\nNoise43,0,0,0,0\n201-AS1-1aF,90.13,47.09,0.8,pass\n201-AS1-1aF,90.13,47.09,0.8,pass\niistenytlu.X,82.5,4.02,0.766,pass\nN014S1-1,16.56,38.22,0.674,pass\n",
+    "image_metadata.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\niistenytlu.X,82.5,4.02,0.766,pass\nN014S1-1,16.56,38.22,0.674,pass\nNC-2AI,92.34,70.99,0.871,pass\nNoise53,0,0,0,0\n201-AS1-1aF,90.13,47.09,0.8,pass\n201-AS1-1aF,90.13,47.09,0.8,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/fiji_particle_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status",
+        "201-AS1-1aF,90.13,47.09,0.8,pass",
+        "iistenytlu.X,82.5,4.02,0.766,pass",
+        "N014S1-1,16.56,38.22,0.674,pass",
+        "NC-2AI,92.34,70.99,0.871,pass"
+      ],
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "201-AS1-1aF",
+        "iistenytlu.X",
+        "N014S1-1"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "ROI_Summary": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "201-AS1-1aF",
+            "90.13",
+            "47.09",
+            "0.8",
+            "pass"
+          ],
+          [
+            "iistenytlu.X",
+            "82.5",
+            "4.02",
+            "0.766",
+            "pass"
+          ],
+          [
+            "N014S1-1",
+            "16.56",
+            "38.22",
+            "0.674",
+            "pass"
+          ],
+          [
+            "NC-2AI",
+            "92.34",
+            "70.99",
+            "0.871",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "ROI_Summary",
+      "chart": false,
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "201-AS1-1aF",
+        "iistenytlu.X",
+        "N014S1-1"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Fiji 显微图像批处理与结果导出｜手把手教你用Image J测量细胞划痕面积及",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：手把手教你用Image J测量细胞划痕面积及批量操作。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`rr_Ss / DNt0151-2.a / NDNt01-A51-1st / wnd / 1_IG`定位视频中演示的菜单、面板或按钮。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：201-AS1-1aF / NC-2AI / Particles / Mean_Area。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "201-AS1-1aF; NC-2AI; Particles; Mean_Area"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "201-AS1-1aF",
+            "90.13",
+            "47.09",
+            "0.8",
+            "pass"
+          ],
+          [
+            "iistenytlu.X",
+            "82.5",
+            "4.02",
+            "0.766",
+            "pass"
+          ],
+          [
+            "N014S1-1",
+            "16.56",
+            "38.22",
+            "0.674",
+            "pass"
+          ],
+          [
+            "NC-2AI",
+            "92.34",
+            "70.99",
+            "0.871",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "201-AS1-1aF",
+        "NC-2AI",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Fiji 显微图像批处理与结果导出｜手把手教你用Image J测量细胞划痕面积及",
+      "labels": [
+        "201-AS1-1aF",
+        "NC-2AI",
+        "Particles",
+        "Mean_Area"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "201-AS1-1aF",
+    "NC-2AI",
+    "Particles",
+    "Mean_Area"
+  ],
+  "evidence": {
+    "timestamps": [
+      91.4,
+      639.8,
+      1051.2
+    ],
+    "ocr_excerpt": [
+      "t=91.4s: Cet | mage Process Aayze Pugins Vinds He | De | CR | 497.G | Ss | 42G | Ss",
+      "t=639.8s: geProcessAaePuginsVindoHe | 18:30 | G | 4720G | 4.21 3 | 4,79 G | 4 | 1 IG",
+      "t=1051.2s: 18:48 | OLR | X | InaeAgeDeyAageplD | doelDinecdoe'Select the souce deeton | TerR | oflename.' | oper(Tlenumel"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Y14y1q7zn",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Y14y1q7zn/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Y14y1q7zn.json"
+  }
+}

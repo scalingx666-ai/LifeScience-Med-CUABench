@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1KJsdz5EGR",
+ "platform": "bilibili",
+ "platform_id": "BV1KJsdz5EGR",
+ "source_url": "https://www.bilibili.com/video/BV1KJsdz5EGR/",
+ "title": "240324生信实战：cBioportal和ChIP Atlas数据库实操",
+ "channel": "芒果Mango1235",
+ "language": "zh",
+ "duration_s": 1768.0,
+ "query": "cBioPortal 教程",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:16+08:00",
+ "processed_at": "2026-12-21T03:04:42+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "240324生信实战：cBioportal和ChIP Atlas数据库实操",
+    "240324生信实战"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 795.6,
+   "frac": 0.45,
+   "lines": [
+    "240324生信实战",
+    "cBioportal和ChIP Atlas数据库实操"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1767.0,
+   "frac": 0.9,
+   "lines": [
+    "cBioportal和ChIP Atlas数据库实操",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

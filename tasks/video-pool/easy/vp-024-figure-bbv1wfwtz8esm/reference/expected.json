@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-024-figure-bbv1wfwtz8esm",
+  "title": "科研图像排版、标注与导出｜科研绘图神器 Figdraw",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「科研绘图神器 Figdraw」（https://www.bilibili.com/video/BV1WFWtz8ESM/，作者/频道：未知，时长约 510.7s，证据类型：frame_ocr，证据时间点：51.1, 296.2, 459.6s）。\n任务目标：按视频演示在图像/矢量编辑软件中完成裁剪、分辨率调整、面板排版与标注，整理图件元数据表并输出交付物。 视频主题：科研绘图神器 Figdraw。\n输入位于 /home/cua/data/：\n- `/home/cua/data/figure_panel_specs_raw.csv`: 表格（5 行数据；列：Panel, Width_px, Height_px, DPI, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Panel, Width_px, Height_px, DPI, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/figure_panel_specs_raw.csv`，核对表头（Panel, Width_px, Height_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Panel` 升序整理。\n2. 启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`budsog / tetting / EUSEI / rgewgrew / Late_sorting`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/画布，检查分辨率、色彩模式并裁剪到目标区域。\n4. 建立图层/分组，调整缩放、对齐与面板间距。\n5. 添加文字标签、箭头/比例尺与统一字体颜色。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/figure_panel_specs.csv`（CSV，列顺序为 Panel, Width_px, Height_px, DPI, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/figure_panel_specs_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：bodies / Exosomes / Width_px / Height_px。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/figure_panel_specs.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：bodies、Exosomes、Width_px、Height_px。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在图像/矢量编辑软件中完成裁剪、分辨率调整、面板排版与标注，整理图件元数据表并输出交付物。 视频主题：科研绘图神器 Figdraw。",
+  "steps": [
+    "打开 `/home/cua/data/figure_panel_specs_raw.csv`，核对表头（Panel, Width_px, Height_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Panel` 升序整理。",
+    "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`budsog / tetting / EUSEI / rgewgrew / Late_sorting`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/画布，检查分辨率、色彩模式并裁剪到目标区域。",
+    "建立图层/分组，调整缩放、对齐与面板间距。",
+    "添加文字标签、箭头/比例尺与统一字体颜色。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/figure_panel_specs.csv`（CSV，列顺序为 Panel, Width_px, Height_px, DPI, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/figure_panel_specs_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：bodies / Exosomes / Width_px / Height_px。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GIMP / Inkscape + LibreOffice",
+  "category": "figure",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1WFWtz8ESM",
+    "platform": "bilibili",
+    "platform_id": "BV1WFWtz8ESM",
+    "url": "https://www.bilibili.com/video/BV1WFWtz8ESM/",
+    "title": "科研绘图神器 Figdraw",
+    "channel": "",
+    "duration_s": 510.7,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      51.1,
+      296.2,
+      459.6
+    ],
+    "ocr_excerpt": [
+      "t=51.1s: 科研者之家·HOMEforresearchers | 官网:- www.home-for-researchers.com",
+      "t=296.2s: 科研者之家·HOMEforresearchers | EUSEI | rgewgrew | Late sorting | Microvesicles | endosome | Endocytosis | Receptor-mediated",
+      "t=459.6s: 科研者家·HOMEforresearchers | 官网:- www.home-for-researchers.com"
+    ]
+  },
+  "inputs": {
+    "figure_panel_specs_raw.csv": "Panel,Width_px,Height_px,DPI,QC_Status\nNoise98,0,0,0,0\nbodies,640,1024,300,pass\nbodies,640,1024,300,pass\nEUSEI,1280,852,300,review\nExosomes,852,640,300,pass\n",
+    "source_records.csv": "Panel,Width_px,Height_px,DPI,QC_Status\nEUSEI,1280,852,300,review\nExosomes,852,640,300,pass\nNoise31,0,0,0,0\nbodies,640,1024,300,pass\nbodies,640,1024,300,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/figure_panel_specs.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Panel,Width_px,Height_px,DPI,QC_Status",
+        "bodies,640,1024,300,pass",
+        "EUSEI,1280,852,300,review",
+        "Exosomes,852,640,300,pass"
+      ],
+      "must_contain": [
+        "Panel",
+        "Width_px",
+        "Height_px",
+        "DPI",
+        "QC_Status",
+        "bodies",
+        "EUSEI",
+        "Exosomes"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Panel",
+        "Width_px",
+        "Height_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "科研图像排版、标注与导出｜科研绘图神器 Figdraw",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在图像/矢量编辑软件中完成裁剪、分辨率调整、面板排版与标注，整理图件元数据表并输出交付物。 视频主题：科研绘图神器 Figdraw。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/figure_panel_specs_raw.csv`，核对表头（Panel, Width_px, Height_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Panel` 升序整理。",
+              "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`budsog / tetting / EUSEI / rgewgrew / Late_sorting`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/画布，检查分辨率、色彩模式并裁剪到目标区域。",
+              "建立图层/分组，调整缩放、对齐与面板间距。",
+              "添加文字标签、箭头/比例尺与统一字体颜色。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/figure_panel_specs.csv`（CSV，列顺序为 Panel, Width_px, Height_px, DPI, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/figure_panel_specs_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：bodies / Exosomes / Width_px / Height_px。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "bodies; Exosomes; Width_px; Height_px"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Panel",
+            "Width_px",
+            "Height_px",
+            "DPI",
+            "QC_Status"
+          ],
+          [
+            "bodies",
+            "640",
+            "1024",
+            "300",
+            "pass"
+          ],
+          [
+            "EUSEI",
+            "1280",
+            "852",
+            "300",
+            "review"
+          ],
+          [
+            "Exosomes",
+            "852",
+            "640",
+            "300",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "bodies",
+        "Exosomes",
+        "Width_px",
+        "Height_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "科研图像排版、标注与导出｜科研绘图神器 Figdraw",
+      "labels": [
+        "bodies",
+        "Exosomes",
+        "Width_px",
+        "Height_px"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "bodies",
+    "Exosomes",
+    "Width_px",
+    "Height_px"
+  ],
+  "evidence": {
+    "timestamps": [
+      51.1,
+      296.2,
+      459.6
+    ],
+    "ocr_excerpt": [
+      "t=51.1s: 科研者之家·HOMEforresearchers | 官网:- www.home-for-researchers.com",
+      "t=296.2s: 科研者之家·HOMEforresearchers | EUSEI | rgewgrew | Late sorting | Microvesicles | endosome | Endocytosis | Receptor-mediated",
+      "t=459.6s: 科研者家·HOMEforresearchers | 官网:- www.home-for-researchers.com"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1WFWtz8ESM",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1WFWtz8ESM/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1WFWtz8ESM.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1LF411u7hi",
+ "platform": "bilibili",
+ "platform_id": "BV1LF411u7hi",
+ "source_url": "https://www.bilibili.com/video/BV1LF411u7hi/",
+ "title": "image pro plus 测荧光平均光密度",
+ "channel": "小瓢虫--",
+ "language": "zh",
+ "duration_s": 174.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Image J pro plus 测平均荧光密度",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "image pro plus 测荧光平均光密度",
+    "Image J pro plus 测平均荧光密度"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 78.3,
+   "frac": 0.45,
+   "lines": [
+    "Image J pro plus 测平均荧光密度",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 173.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "image pro plus 测荧光平均光密度 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

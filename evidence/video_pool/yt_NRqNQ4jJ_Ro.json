@@ -1,0 +1,56 @@
+{
+ "video_id": "yt_NRqNQ4jJ_Ro",
+ "platform": "youtube",
+ "platform_id": "NRqNQ4jJ_Ro",
+ "source_url": "https://www.youtube.com/watch?v=NRqNQ4jJ_Ro",
+ "title": "How to use Zotero reference manager (A to Z for beginners): Install, cite, manage reference, cite.",
+ "channel": "XploreBio",
+ "language": "en",
+ "duration_s": 779.0,
+ "query": "Zotero tutorial literature library",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:35:17+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to use Zotero reference manager (A to Z for beginners): Install, cite, manage reference, cite.",
+    "Channel: XploreBio",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference",
+    "Language: en",
+    "How to use Zotero reference manager (A to Z for beginners)",
+    "Install",
+    "cite"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 350.6,
+   "frac": 0.45,
+   "lines": [
+    "manage reference",
+    "cite."
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 778.0,
+   "frac": 0.9,
+   "lines": [
+    "How to use Zotero reference manager (A to Z for beginners): Install, cite, manage reference, cite.",
+    "Channel: XploreBio",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

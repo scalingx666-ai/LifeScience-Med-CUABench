@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1CiQYBtEWZ",
+ "platform": "bilibili",
+ "platform_id": "BV1CiQYBtEWZ",
+ "source_url": "https://www.bilibili.com/video/BV1CiQYBtEWZ/",
+ "title": "【autodockvina】使用pymol对蛋白质进行前处理2",
+ "channel": "思喵o",
+ "language": "zh",
+ "duration_s": 200.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "供本人及学生教学使用",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【autodockvina】使用pymol对蛋白质进行前处理2",
+    "供本人及学生教学使用"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 90.0,
+   "frac": 0.45,
+   "lines": [
+    "供本人及学生教学使用",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 199.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "【autodockvina】使用pymol对蛋白质进行前处理2 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

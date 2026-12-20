@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-172-flow-bbv13h4y1o7yf",
+  "title": "FlowJo 补偿、设门与结果导出｜流式细胞实验之JC-1",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「流式细胞实验之JC-1」（https://www.bilibili.com/video/BV13H4y1o7Yf/，作者/频道：流式细胞马老师，时长约 173.9s，证据类型：frame_ocr，证据时间点：13.9, 97.4, 160.0s）。\n任务目标：复现视频中的补偿调整与层级门控流程，核对每级门内比例和质控标记。 视频主题：流式细胞实验之JC-1。\n输入位于 /home/cua/data/：\n- `/home/cua/data/population_frequencies_raw.csv`: 表格（6 行数据；列：Population, Parent_Gate, Percentage, Events, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Population, Parent_Gate, Percentage, Events, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/population_frequencies_raw.csv`，核对表头（Population, Parent_Gate, Percentage, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Population` 升序整理。\n2. 启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`流式细胞鸟老师 / FL3_INT_LOG / 10通道电压呢 / FL1INTLOG / FL3INTLOG`定位视频中演示的菜单、面板或按钮。\n3. 在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。\n4. 打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。\n5. 在门控层级中添加目标亚群，读取各群体占父门的百分比与事件数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/population_frequencies.csv`（CSV，列顺序为 Population, Parent_Gate, Percentage, Events, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `FlowGating`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：FL1INT_LOG / 光强度的检测线粒体膜电位的变化 / Parent_Gate / Percentage。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/population_frequencies.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：FL1INT_LOG、光强度的检测线粒体膜电位的变化、Parent_Gate、Percentage。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的补偿调整与层级门控流程，核对每级门内比例和质控标记。 视频主题：流式细胞实验之JC-1。",
+  "steps": [
+    "打开 `/home/cua/data/population_frequencies_raw.csv`，核对表头（Population, Parent_Gate, Percentage, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Population` 升序整理。",
+    "启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`流式细胞鸟老师 / FL3_INT_LOG / 10通道电压呢 / FL1INTLOG / FL3INTLOG`定位视频中演示的菜单、面板或按钮。",
+    "在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。",
+    "打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。",
+    "在门控层级中添加目标亚群，读取各群体占父门的百分比与事件数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/population_frequencies.csv`（CSV，列顺序为 Population, Parent_Gate, Percentage, Events, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `FlowGating`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：FL1INT_LOG / 光强度的检测线粒体膜电位的变化 / Parent_Gate / Percentage。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "FlowJo / 流式分析 GUI + LibreOffice",
+  "category": "flow",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV13H4y1o7Yf",
+    "platform": "bilibili",
+    "platform_id": "BV13H4y1o7Yf",
+    "url": "https://www.bilibili.com/video/BV13H4y1o7Yf/",
+    "title": "流式细胞实验之JC-1",
+    "channel": "流式细胞马老师",
+    "duration_s": 173.9,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      13.9,
+      97.4,
+      160.0
+    ],
+    "ocr_excerpt": [
+      "t=13.9s: JC-1线粒体膜电位 | 1、在细胞凋亡的过程中会伴有线粒体跨膜电位的破坏，这是细 | 胞凋亡过程中最早发生的事。 | 2、线粒体膜电位的检测有很多方法，JC-1的流式检测是比较常见 | 的一种方法。正常细胞，线粒体膜电位正常时，JC-1检测探针通 | 过线粒体膜极性进入线粒体内，并因浓度升高而形成发射红色荧 | 光的多聚体，而凋亡细胞，线粒体跨膜电位去极化，JC-1从线粒 | 体内释放，浓度降低，逆转为发射绿色荧光的单体。故而可以通",
+      "t=97.4s: 1U | B | B | 10 | B | %966 | %0'66 | 93.7%",
+      "t=160.0s: 10 | B | B | 10 | B | %966 | %0'66 | 93.7%"
+    ]
+  },
+  "inputs": {
+    "population_frequencies_raw.csv": "Population,Parent_Gate,Percentage,Events,QC_Status\nFL1INT_LOG,4.71,31.7,223,review\nFL1INT_LOG,4.71,31.7,223,review\nFL3INTLOG,43.73,30.6,152,review\nTTT,24.91,40.1,76,review\n光强度的检测线粒体膜电位的变化,26.81,5.3,56,review\nNoise51,0,0,0,0\n",
+    "image_metadata.csv": "Population,Parent_Gate,Percentage,Events,QC_Status\nFL1INT_LOG,4.71,31.7,223,review\nFL3INTLOG,43.73,30.6,152,review\nTTT,24.91,40.1,76,review\n光强度的检测线粒体膜电位的变化,26.81,5.3,56,review\nNoise82,0,0,0,0\nFL1INT_LOG,4.71,31.7,223,review\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/population_frequencies.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Population,Parent_Gate,Percentage,Events,QC_Status",
+        "FL1INT_LOG,4.71,31.7,223,review",
+        "FL3INTLOG,43.73,30.6,152,review",
+        "TTT,24.91,40.1,76,review",
+        "光强度的检测线粒体膜电位的变化,26.81,5.3,56,review"
+      ],
+      "must_contain": [
+        "Population",
+        "Parent_Gate",
+        "Percentage",
+        "Events",
+        "QC_Status",
+        "FL1INT_LOG",
+        "FL3INTLOG",
+        "TTT"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Population",
+        "Parent_Gate",
+        "Percentage"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "FlowGating": [
+          [
+            "Population",
+            "Parent_Gate",
+            "Percentage",
+            "Events",
+            "QC_Status"
+          ],
+          [
+            "FL1INT_LOG",
+            "4.71",
+            "31.7",
+            "223",
+            "review"
+          ],
+          [
+            "FL3INTLOG",
+            "43.73",
+            "30.6",
+            "152",
+            "review"
+          ],
+          [
+            "TTT",
+            "24.91",
+            "40.1",
+            "76",
+            "review"
+          ],
+          [
+            "光强度的检测线粒体膜电位的变化",
+            "26.81",
+            "5.3",
+            "56",
+            "review"
+          ]
+        ]
+      },
+      "sheet_name": "FlowGating",
+      "chart": false,
+      "must_contain": [
+        "Population",
+        "Parent_Gate",
+        "Percentage",
+        "Events",
+        "QC_Status",
+        "FL1INT_LOG",
+        "FL3INTLOG",
+        "TTT"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "FlowJo 补偿、设门与结果导出｜流式细胞实验之JC-1",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的补偿调整与层级门控流程，核对每级门内比例和质控标记。 视频主题：流式细胞实验之JC-1。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/population_frequencies_raw.csv`，核对表头（Population, Parent_Gate, Percentage, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Population` 升序整理。",
+              "启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`流式细胞鸟老师 / FL3_INT_LOG / 10通道电压呢 / FL1INTLOG / FL3INTLOG`定位视频中演示的菜单、面板或按钮。",
+              "在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。",
+              "打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。",
+              "在门控层级中添加目标亚群，读取各群体占父门的百分比与事件数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/population_frequencies.csv`（CSV，列顺序为 Population, Parent_Gate, Percentage, Events, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `FlowGating`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：FL1INT_LOG / 光强度的检测线粒体膜电位的变化 / Parent_Gate / Percentage。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "FL1INT_LOG; 光强度的检测线粒体膜电位的变化; Parent_Gate; Percentage"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Population",
+            "Parent_Gate",
+            "Percentage",
+            "Events",
+            "QC_Status"
+          ],
+          [
+            "FL1INT_LOG",
+            "4.71",
+            "31.7",
+            "223",
+            "review"
+          ],
+          [
+            "FL3INTLOG",
+            "43.73",
+            "30.6",
+            "152",
+            "review"
+          ],
+          [
+            "TTT",
+            "24.91",
+            "40.1",
+            "76",
+            "review"
+          ],
+          [
+            "光强度的检测线粒体膜电位的变化",
+            "26.81",
+            "5.3",
+            "56",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "FL1INT_LOG",
+        "光强度的检测线粒体膜电位的变化",
+        "Parent_Gate",
+        "Percentage"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "FlowJo 补偿、设门与结果导出｜流式细胞实验之JC-1",
+      "labels": [
+        "FL1INT_LOG",
+        "光强度的检测线粒体膜电位的变化",
+        "Parent_Gate",
+        "Percentage"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "FL1INT_LOG",
+    "光强度的检测线粒体膜电位的变化",
+    "Parent_Gate",
+    "Percentage"
+  ],
+  "evidence": {
+    "timestamps": [
+      13.9,
+      97.4,
+      160.0
+    ],
+    "ocr_excerpt": [
+      "t=13.9s: JC-1线粒体膜电位 | 1、在细胞凋亡的过程中会伴有线粒体跨膜电位的破坏，这是细 | 胞凋亡过程中最早发生的事。 | 2、线粒体膜电位的检测有很多方法，JC-1的流式检测是比较常见 | 的一种方法。正常细胞，线粒体膜电位正常时，JC-1检测探针通 | 过线粒体膜极性进入线粒体内，并因浓度升高而形成发射红色荧 | 光的多聚体，而凋亡细胞，线粒体跨膜电位去极化，JC-1从线粒 | 体内释放，浓度降低，逆转为发射绿色荧光的单体。故而可以通",
+      "t=97.4s: 1U | B | B | 10 | B | %966 | %0'66 | 93.7%",
+      "t=160.0s: 10 | B | B | 10 | B | %966 | %0'66 | 93.7%"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV13H4y1o7Yf",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV13H4y1o7Yf/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV13H4y1o7Yf.json"
+  }
+}

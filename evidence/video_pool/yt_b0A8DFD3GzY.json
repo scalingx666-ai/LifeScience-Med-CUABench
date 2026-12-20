@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_b0A8DFD3GzY",
+ "platform": "youtube",
+ "platform_id": "b0A8DFD3GzY",
+ "source_url": "https://www.youtube.com/watch?v=b0A8DFD3GzY",
+ "title": "qPCR Analysis with CFX Maestro™ Software: Plate Setup",
+ "channel": "Bio-Rad Laboratories",
+ "language": "en",
+ "duration_s": 577.0,
+ "query": "Bio-Rad CFX Maestro qPCR tutorial",
+ "software": "qpcr",
+ "harvested_at": "2026-12-21T00:37:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "qPCR Analysis with CFX Maestro™ Software: Plate Setup",
+    "Channel: Bio-Rad Laboratories",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr",
+    "Language: en",
+    "qPCR Analysis with CFX Maestro™ Software",
+    "Plate Setup"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 259.7,
+   "frac": 0.45,
+   "lines": [
+    "qPCR Analysis with CFX Maestro™ Software: Plate Setup",
+    "Channel: Bio-Rad Laboratories",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 576.0,
+   "frac": 0.9,
+   "lines": [
+    "qPCR Analysis with CFX Maestro™ Software: Plate Setup",
+    "Channel: Bio-Rad Laboratories",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

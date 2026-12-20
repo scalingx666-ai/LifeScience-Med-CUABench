@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1wJY56aEee",
+ "platform": "bilibili",
+ "platform_id": "BV1wJY56aEee",
+ "source_url": "https://www.bilibili.com/video/BV1wJY56aEee/",
+ "title": "FlowJo保姆级教程 | 细胞增殖数据分析全攻略",
+ "channel": "上海优宁维生物",
+ "language": "zh",
+ "duration_s": 346.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "FlowJo保姆级教程 | 细胞增殖数据分析全攻略",
+    "FlowJo保姆级教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 155.7,
+   "frac": 0.45,
+   "lines": [
+    "FlowJo保姆级教程",
+    "细胞增殖数据分析全攻略"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 345.0,
+   "frac": 0.9,
+   "lines": [
+    "细胞增殖数据分析全攻略",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

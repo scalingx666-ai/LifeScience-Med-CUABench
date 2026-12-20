@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-021-figure-bbv17ccrzyemm",
+  "title": "科研图像排版、标注与导出｜科研绘图神器！免费替代Adobe Illus",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「科研绘图神器！免费替代Adobe Illustrator（AI）｜Inkscape零基础入门教程｜论文绘图与科研组图」（https://www.bilibili.com/video/BV17CCRzyEmm/，作者/频道：姜汁时节，时长约 190.3s，证据类型：frame_ocr，证据时间点：19.0, 110.4, 171.3s）。\n任务目标：按视频演示在图像/矢量编辑软件中完成裁剪、分辨率调整、面板排版与标注，整理图件元数据表并输出交付物。 视频主题：科研绘图神器！免费替代Adobe Illustrator（AI）｜Inkscape零基础入门教程｜论文绘图与科研组图。\n输入位于 /home/cua/data/：\n- `/home/cua/data/figure_panel_specs_raw.csv`: 表格（5 行数据；列：Panel, Width_px, Height_px, DPI, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Panel, Width_px, Height_px, DPI, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/figure_panel_specs_raw.csv`，核对表头（Panel, Width_px, Height_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Panel` 升序整理。\n2. 启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`页面属性 / CleanUp_Document / DocumentResources / 快捷键CtrlShiftD白色页面 / ShiftCtrlD`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/画布，检查分辨率、色彩模式并裁剪到目标区域。\n4. 建立图层/分组，调整缩放、对齐与面板间距。\n5. 添加文字标签、箭头/比例尺与统一字体颜色。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/figure_panel_specs.csv`（CSV，列顺序为 Panel, Width_px, Height_px, DPI, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/figure_panel_specs_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Ouit / 打开页面属性 / Width_px / Height_px。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/figure_panel_specs.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Ouit、打开页面属性、Width_px、Height_px。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在图像/矢量编辑软件中完成裁剪、分辨率调整、面板排版与标注，整理图件元数据表并输出交付物。 视频主题：科研绘图神器！免费替代Adobe Illustrator（AI）｜Inkscape零基础入门教程｜论文绘图与科研组图。",
+  "steps": [
+    "打开 `/home/cua/data/figure_panel_specs_raw.csv`，核对表头（Panel, Width_px, Height_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Panel` 升序整理。",
+    "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`页面属性 / CleanUp_Document / DocumentResources / 快捷键CtrlShiftD白色页面 / ShiftCtrlD`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/画布，检查分辨率、色彩模式并裁剪到目标区域。",
+    "建立图层/分组，调整缩放、对齐与面板间距。",
+    "添加文字标签、箭头/比例尺与统一字体颜色。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/figure_panel_specs.csv`（CSV，列顺序为 Panel, Width_px, Height_px, DPI, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/figure_panel_specs_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Ouit / 打开页面属性 / Width_px / Height_px。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GIMP / Inkscape + LibreOffice",
+  "category": "figure",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV17CCRzyEmm",
+    "platform": "bilibili",
+    "platform_id": "BV17CCRzyEmm",
+    "url": "https://www.bilibili.com/video/BV17CCRzyEmm/",
+    "title": "科研绘图神器！免费替代Adobe Illustrator（AI）｜Inkscape零基础入门教程｜论文绘图与科研组图",
+    "channel": "姜汁时节",
+    "duration_s": 190.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      19.0,
+      110.4,
+      171.3
+    ],
+    "ocr_excerpt": [
+      "t=19.0s: INKSCAPE 1.4.4 | 科研组图操作课 | 姜汁时落人bii | 打开页面属性 | File>DocumentProperties | 02开画布 | Print... | Ctrl+P",
+      "t=110.4s: INKSCAPE1.4.4 | 科研组图操作课 | 姜汁时范人bii | 在左上角添加a、b | Texttool>F8 | 07标面板 | Provincial solarclearingpricesin2026 | ：6 solar clearing price (CNY/kWh)",
+      "t=171.3s: INKSCAPE 1.4.4 | 科研组图操作课 | 姜汁时荐人bii | 热力图要检查原始像素 | 有效ppi=原始像素宽÷最终宽度（英寸） | 原始网格宽度 | 10位图 | 497 px"
+    ]
+  },
+  "inputs": {
+    "figure_panel_specs_raw.csv": "Panel,Width_px,Height_px,DPI,QC_Status\nOuit,640,1280,300,pass\n姜汁时范人bii,852,1024,300,pass\n打开页面属性,1024,1280,300,pass\nNoise75,0,0,0,0\nOuit,640,1280,300,pass\n",
+    "source_records.csv": "Panel,Width_px,Height_px,DPI,QC_Status\n打开页面属性,1024,1280,300,pass\nNoise97,0,0,0,0\nOuit,640,1280,300,pass\nOuit,640,1280,300,pass\n姜汁时范人bii,852,1024,300,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/figure_panel_specs.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Panel,Width_px,Height_px,DPI,QC_Status",
+        "Ouit,640,1280,300,pass",
+        "姜汁时范人bii,852,1024,300,pass",
+        "打开页面属性,1024,1280,300,pass"
+      ],
+      "must_contain": [
+        "Panel",
+        "Width_px",
+        "Height_px",
+        "DPI",
+        "QC_Status",
+        "Ouit",
+        "姜汁时范人bii",
+        "打开页面属性"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Panel",
+        "Width_px",
+        "Height_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "科研图像排版、标注与导出｜科研绘图神器！免费替代Adobe Illus",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在图像/矢量编辑软件中完成裁剪、分辨率调整、面板排版与标注，整理图件元数据表并输出交付物。 视频主题：科研绘图神器！免费替代Adobe Illustrator（AI）｜Inkscape零基础入门教程｜论文绘图与科研组图。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/figure_panel_specs_raw.csv`，核对表头（Panel, Width_px, Height_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Panel` 升序整理。",
+              "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`页面属性 / CleanUp_Document / DocumentResources / 快捷键CtrlShiftD白色页面 / ShiftCtrlD`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/画布，检查分辨率、色彩模式并裁剪到目标区域。",
+              "建立图层/分组，调整缩放、对齐与面板间距。",
+              "添加文字标签、箭头/比例尺与统一字体颜色。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/figure_panel_specs.csv`（CSV，列顺序为 Panel, Width_px, Height_px, DPI, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/figure_panel_specs_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Ouit / 打开页面属性 / Width_px / Height_px。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Ouit; 打开页面属性; Width_px; Height_px"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Panel",
+            "Width_px",
+            "Height_px",
+            "DPI",
+            "QC_Status"
+          ],
+          [
+            "Ouit",
+            "640",
+            "1280",
+            "300",
+            "pass"
+          ],
+          [
+            "姜汁时范人bii",
+            "852",
+            "1024",
+            "300",
+            "pass"
+          ],
+          [
+            "打开页面属性",
+            "1024",
+            "1280",
+            "300",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Ouit",
+        "打开页面属性",
+        "Width_px",
+        "Height_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "科研图像排版、标注与导出｜科研绘图神器！免费替代Adobe Illus",
+      "labels": [
+        "Ouit",
+        "打开页面属性",
+        "Width_px",
+        "Height_px"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Ouit",
+    "打开页面属性",
+    "Width_px",
+    "Height_px"
+  ],
+  "evidence": {
+    "timestamps": [
+      19.0,
+      110.4,
+      171.3
+    ],
+    "ocr_excerpt": [
+      "t=19.0s: INKSCAPE 1.4.4 | 科研组图操作课 | 姜汁时落人bii | 打开页面属性 | File>DocumentProperties | 02开画布 | Print... | Ctrl+P",
+      "t=110.4s: INKSCAPE1.4.4 | 科研组图操作课 | 姜汁时范人bii | 在左上角添加a、b | Texttool>F8 | 07标面板 | Provincial solarclearingpricesin2026 | ：6 solar clearing price (CNY/kWh)",
+      "t=171.3s: INKSCAPE 1.4.4 | 科研组图操作课 | 姜汁时荐人bii | 热力图要检查原始像素 | 有效ppi=原始像素宽÷最终宽度（英寸） | 原始网格宽度 | 10位图 | 497 px"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV17CCRzyEmm",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV17CCRzyEmm/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV17CCRzyEmm.json"
+  }
+}

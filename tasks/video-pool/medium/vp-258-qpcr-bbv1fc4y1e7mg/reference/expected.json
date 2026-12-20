@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-258-qpcr-bbv1fc4y1e7mg",
+  "title": "qPCR Ct 检查与 2^-ΔΔCt 相对定量｜感动哭II终于有人把QPCR实验一次性说清楚",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「感动哭II终于有人把QPCR实验一次性说清楚了」（https://www.bilibili.com/video/BV1fC4y1e7mg/，作者/频道：噗啦噗啦实验室，时长约 1040.8s，证据类型：frame_ocr，证据时间点：83.3, 582.8, 957.5s）。\n任务目标：按视频演示检查扩增曲线/熔解曲线、设定阈值与内参基因，计算相对表达并输出统计表、工作簿、报告和图件。 视频主题：感动哭II终于有人把QPCR实验一次性说清楚了。\n输入位于 /home/cua/data/：\n- `/home/cua/data/qpcr_relative_expression_raw.csv`: 表格（6 行数据；列：Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status）\n- `/home/cua/data/replicate_measurements.csv`: 表格（6 行数据；列：Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/qpcr_relative_expression_raw.csv`，核对表头（Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Target` 升序整理。\n2. 启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`RNA全部 / 分配于 / 上层水相 / 室温放置使 / 其完全溶解`定位视频中演示的菜单、面板或按钮。\n3. 导入 qPCR 结果表，检查目标基因、内参基因、样本分组与复孔 Ct。\n4. 在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。\n5. 合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/qpcr_relative_expression.csv`（CSV，列顺序为 Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `qPCR`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：For_Science / 普拉特泽 / Ct_Mean / Relative_Expression。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/qpcr_relative_expression.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：For_Science、普拉特泽、Ct_Mean、Relative_Expression。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示检查扩增曲线/熔解曲线、设定阈值与内参基因，计算相对表达并输出统计表、工作簿、报告和图件。 视频主题：感动哭II终于有人把QPCR实验一次性说清楚了。",
+  "steps": [
+    "打开 `/home/cua/data/qpcr_relative_expression_raw.csv`，核对表头（Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Target` 升序整理。",
+    "启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`RNA全部 / 分配于 / 上层水相 / 室温放置使 / 其完全溶解`定位视频中演示的菜单、面板或按钮。",
+    "导入 qPCR 结果表，检查目标基因、内参基因、样本分组与复孔 Ct。",
+    "在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。",
+    "合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/qpcr_relative_expression.csv`（CSV，列顺序为 Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `qPCR`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：For_Science / 普拉特泽 / Ct_Mean / Relative_Expression。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice",
+  "category": "qpcr",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1fC4y1e7mg",
+    "platform": "bilibili",
+    "platform_id": "BV1fC4y1e7mg",
+    "url": "https://www.bilibili.com/video/BV1fC4y1e7mg/",
+    "title": "感动哭II终于有人把QPCR实验一次性说清楚了",
+    "channel": "噗啦噗啦实验室",
+    "duration_s": 1040.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      83.3,
+      582.8,
+      957.5
+    ],
+    "ocr_excerpt": [
+      "t=83.3s: U平台 | 春风 | For Science | QPCR实验应用及分类 | 普拉特泽 | 实验概念 | 绝对定量 | 应用及分类",
+      "t=582.8s: U平台 | 春风 | For Sclence | 普拉特泽 | 实验步骤-设计引物（常用引物设计软件） | 实验概念 | http://www.primer3plus.com/cgi- | https://pga.mgh.harvard.edu/primerbank/",
+      "t=957.5s: U平台 | 春风 | For Science | 经典案例 | 普拉特泽 | 电泳图 | 实验概念 | 28S"
+    ]
+  },
+  "inputs": {
+    "qpcr_relative_expression_raw.csv": "Target,Ct_Mean,Relative_Expression,Efficiency,QC_Status\nFor_Science,21.56,0.43,6.2,pass\nFor_Science,21.56,0.43,6.2,pass\nml的氯仿盖紧管盖,22.52,1.36,46.03,pass\nU平台,28.99,3.6,35.02,review\n普拉特泽,29.28,0.8,32.05,pass\nNoise93,0,0,0,0\n",
+    "replicate_measurements.csv": "Target,Ct_Mean,Relative_Expression,Efficiency,QC_Status\nFor_Science,21.56,0.43,6.2,pass\nFor_Science,21.56,0.43,6.2,pass\nml的氯仿盖紧管盖,22.52,1.36,46.03,pass\nU平台,28.99,3.6,35.02,review\n普拉特泽,29.28,0.8,32.05,pass\nNoise81,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/qpcr_relative_expression.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Target,Ct_Mean,Relative_Expression,Efficiency,QC_Status",
+        "For_Science,21.56,0.43,6.2,pass",
+        "ml的氯仿盖紧管盖,22.52,1.36,46.03,pass",
+        "U平台,28.99,3.6,35.02,review",
+        "普拉特泽,29.28,0.8,32.05,pass"
+      ],
+      "must_contain": [
+        "Target",
+        "Ct_Mean",
+        "Relative_Expression",
+        "Efficiency",
+        "QC_Status",
+        "For_Science",
+        "ml的氯仿盖紧管盖",
+        "U平台"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Target",
+        "Ct_Mean",
+        "Relative_Expression"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "qPCR": [
+          [
+            "Target",
+            "Ct_Mean",
+            "Relative_Expression",
+            "Efficiency",
+            "QC_Status"
+          ],
+          [
+            "For_Science",
+            "21.56",
+            "0.43",
+            "6.2",
+            "pass"
+          ],
+          [
+            "ml的氯仿盖紧管盖",
+            "22.52",
+            "1.36",
+            "46.03",
+            "pass"
+          ],
+          [
+            "U平台",
+            "28.99",
+            "3.6",
+            "35.02",
+            "review"
+          ],
+          [
+            "普拉特泽",
+            "29.28",
+            "0.8",
+            "32.05",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "qPCR",
+      "chart": false,
+      "must_contain": [
+        "Target",
+        "Ct_Mean",
+        "Relative_Expression",
+        "Efficiency",
+        "QC_Status",
+        "For_Science",
+        "ml的氯仿盖紧管盖",
+        "U平台"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "qPCR Ct 检查与 2^-ΔΔCt 相对定量｜感动哭II终于有人把QPCR实验一次性说清楚",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示检查扩增曲线/熔解曲线、设定阈值与内参基因，计算相对表达并输出统计表、工作簿、报告和图件。 视频主题：感动哭II终于有人把QPCR实验一次性说清楚了。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/qpcr_relative_expression_raw.csv`，核对表头（Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Target` 升序整理。",
+              "启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`RNA全部 / 分配于 / 上层水相 / 室温放置使 / 其完全溶解`定位视频中演示的菜单、面板或按钮。",
+              "导入 qPCR 结果表，检查目标基因、内参基因、样本分组与复孔 Ct。",
+              "在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。",
+              "合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/qpcr_relative_expression.csv`（CSV，列顺序为 Target, Ct_Mean, Relative_Expression, Efficiency, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `qPCR`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：For_Science / 普拉特泽 / Ct_Mean / Relative_Expression。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "For_Science; 普拉特泽; Ct_Mean; Relative_Expression"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Target",
+            "Ct_Mean",
+            "Relative_Expression",
+            "Efficiency",
+            "QC_Status"
+          ],
+          [
+            "For_Science",
+            "21.56",
+            "0.43",
+            "6.2",
+            "pass"
+          ],
+          [
+            "ml的氯仿盖紧管盖",
+            "22.52",
+            "1.36",
+            "46.03",
+            "pass"
+          ],
+          [
+            "U平台",
+            "28.99",
+            "3.6",
+            "35.02",
+            "review"
+          ],
+          [
+            "普拉特泽",
+            "29.28",
+            "0.8",
+            "32.05",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "For_Science",
+        "普拉特泽",
+        "Ct_Mean",
+        "Relative_Expression"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "qPCR Ct 检查与 2^-ΔΔCt 相对定量｜感动哭II终于有人把QPCR实验一次性说清楚",
+      "labels": [
+        "For_Science",
+        "普拉特泽",
+        "Ct_Mean",
+        "Relative_Expression"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "For_Science",
+    "普拉特泽",
+    "Ct_Mean",
+    "Relative_Expression"
+  ],
+  "evidence": {
+    "timestamps": [
+      83.3,
+      582.8,
+      957.5
+    ],
+    "ocr_excerpt": [
+      "t=83.3s: U平台 | 春风 | For Science | QPCR实验应用及分类 | 普拉特泽 | 实验概念 | 绝对定量 | 应用及分类",
+      "t=582.8s: U平台 | 春风 | For Sclence | 普拉特泽 | 实验步骤-设计引物（常用引物设计软件） | 实验概念 | http://www.primer3plus.com/cgi- | https://pga.mgh.harvard.edu/primerbank/",
+      "t=957.5s: U平台 | 春风 | For Science | 经典案例 | 普拉特泽 | 电泳图 | 实验概念 | 28S"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1fC4y1e7mg",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1fC4y1e7mg/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1fC4y1e7mg.json"
+  }
+}

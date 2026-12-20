@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1jT411R796",
+ "platform": "bilibili",
+ "platform_id": "BV1jT411R796",
+ "source_url": "https://www.bilibili.com/video/BV1jT411R796/",
+ "title": "Fiji ImageJ 第23讲——用机器学习插件Trainable Weka Segmentation分析液滴的数目和形态",
+ "channel": "tangji0318",
+ "language": "zh",
+ "duration_s": 979.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:45+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Fiji ImageJ 第23讲——用机器学习插件Trainable Weka Segmentation分析液滴的数目和形态",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 440.6,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "Fiji ImageJ 第23讲——用机器学习插件Trainable Weka Segmentation分析液滴的数目和形态 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 978.0,
+   "frac": 0.9,
+   "lines": [
+    "Fiji ImageJ 第23讲——用机器学习插件Trainable Weka Segmentation分析液滴的数目和形态 操作步骤",
+    "Fiji ImageJ 第23讲——用机器学习插件Trainable Weka Segmentation分析液滴的数目和形态 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

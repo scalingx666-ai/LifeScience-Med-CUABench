@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-143-reference-bbv1bqydbke7g",
+  "title": "Zotero/EndNote 文献库整理与引文核对｜配置好的Zotero写综述能有多爽——Zot",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「配置好的Zotero写综述能有多爽——Zotero工作流插件技巧介绍」（https://www.bilibili.com/video/BV1bqyDBKE7g/，作者/频道：木木Stream，时长约 554.1s，证据类型：frame_ocr，证据时间点：44.3, 310.3, 509.8s）。\n任务目标：按视频演示在文献管理 GUI 中导入/去重题录、补全期刊信息并生成参考文献清单，输出表格、工作簿、报告和示意图。 视频主题：配置好的Zotero写综述能有多爽——Zotero工作流插件技巧介绍。\n输入位于 /home/cua/data/：\n- `/home/cua/data/reference_library_clean_raw.csv`: 表格（5 行数据；列：Reference, Author, Year, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Reference, Author, Year, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/reference_library_clean_raw.csv`，核对表头（Reference, Author, Year, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Reference` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`导出与分析 / 排序相关度 / 发表时间被引 / 下载 / easyScholar`定位视频中演示的菜单、面板或按钮。\n3. 在 Zotero/EndNote 中导入参考记录，检查 Title、Author、Journal、Year 字段。\n4. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n5. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/reference_library_clean.csv`（CSV，列顺序为 Reference, Author, Year, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/reference_library_clean_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：导出与分析 / 检索范围总库 / Author / Year。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/reference_library_clean.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：导出与分析、检索范围总库、Author、Year。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在文献管理 GUI 中导入/去重题录、补全期刊信息并生成参考文献清单，输出表格、工作簿、报告和示意图。 视频主题：配置好的Zotero写综述能有多爽——Zotero工作流插件技巧介绍。",
+  "steps": [
+    "打开 `/home/cua/data/reference_library_clean_raw.csv`，核对表头（Reference, Author, Year, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Reference` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`导出与分析 / 排序相关度 / 发表时间被引 / 下载 / easyScholar`定位视频中演示的菜单、面板或按钮。",
+    "在 Zotero/EndNote 中导入参考记录，检查 Title、Author、Journal、Year 字段。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/reference_library_clean.csv`（CSV，列顺序为 Reference, Author, Year, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/reference_library_clean_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：导出与分析 / 检索范围总库 / Author / Year。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1bqyDBKE7g",
+    "platform": "bilibili",
+    "platform_id": "BV1bqyDBKE7g",
+    "url": "https://www.bilibili.com/video/BV1bqyDBKE7g/",
+    "title": "配置好的Zotero写综述能有多爽——Zotero工作流插件技巧介绍",
+    "channel": "木木Stream",
+    "duration_s": 554.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      44.3,
+      310.3,
+      509.8
+    ],
+    "ocr_excerpt": [
+      "t=44.3s: 检索-中国网 | 以A图能体量 | X医学大极型 | 人工 | x|AAgn-G | xModelling so | x|Empowering | × iAgent Whe",
+      "t=310.3s: 自动保 | 同 | TT | 视频示 | Stream li | 田 | 口 | Z",
+      "t=509.8s: Z | 文件 | 编查看 | 工具帮 | C | 视频示例 | C | g C3"
+    ]
+  },
+  "inputs": {
+    "reference_library_clean_raw.csv": "Reference,Author,Year,Score,QC_Status\n检索历史,Smith AB,2024,0.797,pass\n检索范围总库,Wang L,2017,0.722,pass\nNoise46,0,0,0,0\n导出与分析,Wang L,2021,0.619,review\n导出与分析,Wang L,2021,0.619,review\n",
+    "reference_records.csv": "Reference,Author,Year,Score,QC_Status\n检索范围总库,Wang L,2017,0.722,pass\nNoise82,0,0,0,0\n导出与分析,Wang L,2021,0.619,review\n导出与分析,Wang L,2021,0.619,review\n检索历史,Smith AB,2024,0.797,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/reference_library_clean.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Reference,Author,Year,Score,QC_Status",
+        "导出与分析,Wang L,2021,0.619,review",
+        "检索历史,Smith AB,2024,0.797,pass",
+        "检索范围总库,Wang L,2017,0.722,pass"
+      ],
+      "must_contain": [
+        "Reference",
+        "Author",
+        "Year",
+        "Score",
+        "QC_Status",
+        "导出与分析",
+        "Wang L",
+        "检索历史"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Reference",
+        "Author",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Zotero/EndNote 文献库整理与引文核对｜配置好的Zotero写综述能有多爽——Zot",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在文献管理 GUI 中导入/去重题录、补全期刊信息并生成参考文献清单，输出表格、工作簿、报告和示意图。 视频主题：配置好的Zotero写综述能有多爽——Zotero工作流插件技巧介绍。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/reference_library_clean_raw.csv`，核对表头（Reference, Author, Year, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Reference` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`导出与分析 / 排序相关度 / 发表时间被引 / 下载 / easyScholar`定位视频中演示的菜单、面板或按钮。",
+              "在 Zotero/EndNote 中导入参考记录，检查 Title、Author、Journal、Year 字段。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/reference_library_clean.csv`（CSV，列顺序为 Reference, Author, Year, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/reference_library_clean_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：导出与分析 / 检索范围总库 / Author / Year。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "导出与分析; 检索范围总库; Author; Year"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Reference",
+            "Author",
+            "Year",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "导出与分析",
+            "Wang L",
+            "2021",
+            "0.619",
+            "review"
+          ],
+          [
+            "检索历史",
+            "Smith AB",
+            "2024",
+            "0.797",
+            "pass"
+          ],
+          [
+            "检索范围总库",
+            "Wang L",
+            "2017",
+            "0.722",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "导出与分析",
+        "检索范围总库",
+        "Author",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Zotero/EndNote 文献库整理与引文核对｜配置好的Zotero写综述能有多爽——Zot",
+      "labels": [
+        "导出与分析",
+        "检索范围总库",
+        "Author",
+        "Year"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "导出与分析",
+    "检索范围总库",
+    "Author",
+    "Year"
+  ],
+  "evidence": {
+    "timestamps": [
+      44.3,
+      310.3,
+      509.8
+    ],
+    "ocr_excerpt": [
+      "t=44.3s: 检索-中国网 | 以A图能体量 | X医学大极型 | 人工 | x|AAgn-G | xModelling so | x|Empowering | × iAgent Whe",
+      "t=310.3s: 自动保 | 同 | TT | 视频示 | Stream li | 田 | 口 | Z",
+      "t=509.8s: Z | 文件 | 编查看 | 工具帮 | C | 视频示例 | C | g C3"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1bqyDBKE7g",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1bqyDBKE7g/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1bqyDBKE7g.json"
+  }
+}

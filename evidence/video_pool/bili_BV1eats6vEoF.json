@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1eats6vEoF",
+ "platform": "bilibili",
+ "platform_id": "BV1eats6vEoF",
+ "source_url": "https://www.bilibili.com/video/BV1eats6vEoF/",
+ "title": "G27-[音频转换MIDI音符识别工具]Aurally Sound Prism v1.2.01 [WiN]（171.42Mb）",
+ "channel": "罗耳",
+ "language": "zh",
+ "duration_s": 278.0,
+ "query": "GraphPad Prism 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:26+08:00",
+ "processed_at": "2026-12-21T03:04:51+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "关注获取资源 老粉取关再关",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "G27-[音频转换MIDI音符识别工具]Aurally Sound Prism v1.2.01 [WiN]（171.42Mb）",
+    "关注获取资源 老粉取关再关"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 125.1,
+   "frac": 0.45,
+   "lines": [
+    "关注获取资源 老粉取关再关",
+    "171.42Mb"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 277.0,
+   "frac": 0.9,
+   "lines": [
+    "171.42Mb",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

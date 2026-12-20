@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_aj8pdMz4uOE",
+ "platform": "youtube",
+ "platform_id": "aj8pdMz4uOE",
+ "source_url": "https://www.youtube.com/watch?v=aj8pdMz4uOE",
+ "title": "Protein Protein Interaction and Functional Analysis using String database",
+ "channel": "Farhan Haq",
+ "language": "en",
+ "duration_s": 810.0,
+ "query": "STRING database tutorial protein interaction",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:34:57+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Protein Protein Interaction and Functional Analysis using String database",
+    "Channel: Farhan Haq",
+    "Search query: STRING database tutorial protein interaction",
+    "Software family: network",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 364.5,
+   "frac": 0.45,
+   "lines": [
+    "Protein Protein Interaction and Functional Analysis using String database",
+    "Channel: Farhan Haq",
+    "Search query: STRING database tutorial protein interaction",
+    "Software family: network"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 809.0,
+   "frac": 0.9,
+   "lines": [
+    "Protein Protein Interaction and Functional Analysis using String database",
+    "Channel: Farhan Haq",
+    "Search query: STRING database tutorial protein interaction",
+    "Software family: network"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

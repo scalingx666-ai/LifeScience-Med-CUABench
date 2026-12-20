@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-245-imaging-bbv1xa411w7o3",
+  "title": "3D Slicer/ITK-SNAP 影像分割与体积统计｜3D Slicer共学 | 3d slice",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「3D Slicer共学 | 3d slicer中DICOM数据加载和三维可视化」（https://www.bilibili.com/video/BV1xa411W7o3/，作者/频道：未知，时长约 806.1s，证据类型：frame_ocr，证据时间点：64.5, 451.4, 741.6s）。\n任务目标：复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：3D Slicer共学 | 3d slicer中DICOM数据加载和三维可视化。\n输入位于 /home/cua/data/：\n- `/home/cua/data/segmentation_metrics_raw.csv`: 表格（6 行数据；列：Series, Slice_Count, ROI_Volume, Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Series, Slice_Count, ROI_Volume, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。\n2. 启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`有Libiibili / 数据加载和三维可视化 / hochzeitstorte / 进交流群添加此微信 / Slicer5.0`定位视频中演示的菜单、面板或按钮。\n3. 调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。\n4. 编辑分割掩膜，检查边界并计算感兴趣区体积/面积。\n5. 切换多平面重建/3D 视图，设置透明度与颜色映射。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Basedon3DSlicerversion / Part_1 / Slice_Count / ROI_Volume。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/segmentation_metrics.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Basedon3DSlicerversion、Part_1、Slice_Count、ROI_Volume。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：3D Slicer共学 | 3d slicer中DICOM数据加载和三维可视化。",
+  "steps": [
+    "打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。",
+    "启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`有Libiibili / 数据加载和三维可视化 / hochzeitstorte / 进交流群添加此微信 / Slicer5.0`定位视频中演示的菜单、面板或按钮。",
+    "调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。",
+    "编辑分割掩膜，检查边界并计算感兴趣区体积/面积。",
+    "切换多平面重建/3D 视图，设置透明度与颜色映射。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Basedon3DSlicerversion / Part_1 / Slice_Count / ROI_Volume。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice",
+  "category": "imaging",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1xa411W7o3",
+    "platform": "bilibili",
+    "platform_id": "BV1xa411W7o3",
+    "url": "https://www.bilibili.com/video/BV1xa411W7o3/",
+    "title": "3D Slicer共学 | 3d slicer中DICOM数据加载和三维可视化",
+    "channel": "",
+    "duration_s": 806.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      64.5,
+      451.4,
+      741.6
+    ],
+    "ocr_excerpt": [
+      "t=64.5s: 数据加载和三维可视化 | hochzeitstorte | 进交流群添加此微信 | Slicer5.0 | TheSlicer5.oBasicsofdataloadingandvisualizationtutorialshowshowtoload | andvisualizeDICOMimagesand3Dmodelsin3DSlicer. | Author:SoniaPujol,Ph.D. | Modules:DICOM,VolumeRendering,Models",
+      "t=451.4s: Part 1 | R | DICOM Data | Loading | 有Libi",
+      "t=741.6s: 3DSlicer | 02:20 | 有Libilibii"
+    ]
+  },
+  "inputs": {
+    "segmentation_metrics_raw.csv": "Series,Slice_Count,ROI_Volume,Score,QC_Status\nPart_1,34,447.2,0.743,pass\nNoise55,0,0,0,0\nBasedon3DSlicerversion,194,20.3,0.919,pass\nBasedon3DSlicerversion,194,20.3,0.919,pass\nDICOMimagesand3D,152,848.9,0.72,pass\nintroductiontothebasic,112,1203.8,0.934,review\n",
+    "image_metadata.csv": "Series,Slice_Count,ROI_Volume,Score,QC_Status\nBasedon3DSlicerversion,194,20.3,0.919,pass\nBasedon3DSlicerversion,194,20.3,0.919,pass\nDICOMimagesand3D,152,848.9,0.72,pass\nintroductiontothebasic,112,1203.8,0.934,review\nPart_1,34,447.2,0.743,pass\nNoise75,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/segmentation_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Series,Slice_Count,ROI_Volume,Score,QC_Status",
+        "Basedon3DSlicerversion,194,20.3,0.919,pass",
+        "DICOMimagesand3D,152,848.9,0.72,pass",
+        "introductiontothebasic,112,1203.8,0.934,review",
+        "Part_1,34,447.2,0.743,pass"
+      ],
+      "must_contain": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume",
+        "Score",
+        "QC_Status",
+        "Basedon3DSlicerversion",
+        "DICOMimagesand3D",
+        "introductiontothebasic"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Imaging": [
+          [
+            "Series",
+            "Slice_Count",
+            "ROI_Volume",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "Basedon3DSlicerversion",
+            "194",
+            "20.3",
+            "0.919",
+            "pass"
+          ],
+          [
+            "DICOMimagesand3D",
+            "152",
+            "848.9",
+            "0.72",
+            "pass"
+          ],
+          [
+            "introductiontothebasic",
+            "112",
+            "1203.8",
+            "0.934",
+            "review"
+          ],
+          [
+            "Part_1",
+            "34",
+            "447.2",
+            "0.743",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Imaging",
+      "chart": false,
+      "must_contain": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume",
+        "Score",
+        "QC_Status",
+        "Basedon3DSlicerversion",
+        "DICOMimagesand3D",
+        "introductiontothebasic"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "3D Slicer/ITK-SNAP 影像分割与体积统计｜3D Slicer共学 | 3d slice",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：3D Slicer共学 | 3d slicer中DICOM数据加载和三维可视化。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。",
+              "启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`有Libiibili / 数据加载和三维可视化 / hochzeitstorte / 进交流群添加此微信 / Slicer5.0`定位视频中演示的菜单、面板或按钮。",
+              "调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。",
+              "编辑分割掩膜，检查边界并计算感兴趣区体积/面积。",
+              "切换多平面重建/3D 视图，设置透明度与颜色映射。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Basedon3DSlicerversion / Part_1 / Slice_Count / ROI_Volume。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Basedon3DSlicerversion; Part_1; Slice_Count; ROI_Volume"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Series",
+            "Slice_Count",
+            "ROI_Volume",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "Basedon3DSlicerversion",
+            "194",
+            "20.3",
+            "0.919",
+            "pass"
+          ],
+          [
+            "DICOMimagesand3D",
+            "152",
+            "848.9",
+            "0.72",
+            "pass"
+          ],
+          [
+            "introductiontothebasic",
+            "112",
+            "1203.8",
+            "0.934",
+            "review"
+          ],
+          [
+            "Part_1",
+            "34",
+            "447.2",
+            "0.743",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Basedon3DSlicerversion",
+        "Part_1",
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "3D Slicer/ITK-SNAP 影像分割与体积统计｜3D Slicer共学 | 3d slice",
+      "labels": [
+        "Basedon3DSlicerversion",
+        "Part_1",
+        "Slice_Count",
+        "ROI_Volume"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Basedon3DSlicerversion",
+    "Part_1",
+    "Slice_Count",
+    "ROI_Volume"
+  ],
+  "evidence": {
+    "timestamps": [
+      64.5,
+      451.4,
+      741.6
+    ],
+    "ocr_excerpt": [
+      "t=64.5s: 数据加载和三维可视化 | hochzeitstorte | 进交流群添加此微信 | Slicer5.0 | TheSlicer5.oBasicsofdataloadingandvisualizationtutorialshowshowtoload | andvisualizeDICOMimagesand3Dmodelsin3DSlicer. | Author:SoniaPujol,Ph.D. | Modules:DICOM,VolumeRendering,Models",
+      "t=451.4s: Part 1 | R | DICOM Data | Loading | 有Libi",
+      "t=741.6s: 3DSlicer | 02:20 | 有Libilibii"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1xa411W7o3",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1xa411W7o3/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1xa411W7o3.json"
+  }
+}

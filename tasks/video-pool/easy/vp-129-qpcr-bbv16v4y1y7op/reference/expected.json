@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-129-qpcr-bbv16v4y1y7op",
+  "title": "扩增曲线质控、复孔合并与结果导出｜qPCR 分析 建议与技巧: 阈值线设置",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「qPCR 分析 建议与技巧:  阈值线设置」（https://www.bilibili.com/video/BV16V4y1Y7op/，作者/频道：未知，时长约 126.2s，证据类型：frame_ocr，证据时间点：15.1, 80.7, 111.0s）。\n任务目标：复现视频中的 Ct 导出、复孔合并与 2^-ΔΔCt 分析流程，整理质控结果。 视频主题：qPCR 分析 建议与技巧: 阈值线设置。\n输入位于 /home/cua/data/：\n- `/home/cua/data/ct_qc_summary_raw.csv`: 表格（5 行数据；列：Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）\n- `/home/cua/data/replicate_measurements.csv`: 表格（5 行数据；列：Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/ct_qc_summary_raw.csv`，核对表头（Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。\n2. 启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`Green / D品 / Analysis / Well_Selector / Target`定位视频中演示的菜单、面板或按钮。\n3. 在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。\n4. 合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。\n5. 在结果表中检查异常值并设置 QC_Status 标记。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/ct_qc_summary.csv`（CSV，列顺序为 Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/ct_qc_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Flourescence / Threshold / Sample_Group / Delta_Ct。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/ct_qc_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Flourescence、Threshold、Sample_Group、Delta_Ct。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的 Ct 导出、复孔合并与 2^-ΔΔCt 分析流程，整理质控结果。 视频主题：qPCR 分析 建议与技巧: 阈值线设置。",
+  "steps": [
+    "打开 `/home/cua/data/ct_qc_summary_raw.csv`，核对表头（Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+    "启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`Green / D品 / Analysis / Well_Selector / Target`定位视频中演示的菜单、面板或按钮。",
+    "在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。",
+    "合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。",
+    "在结果表中检查异常值并设置 QC_Status 标记。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/ct_qc_summary.csv`（CSV，列顺序为 Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/ct_qc_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Flourescence / Threshold / Sample_Group / Delta_Ct。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice",
+  "category": "qpcr",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV16V4y1Y7op",
+    "platform": "bilibili",
+    "platform_id": "BV16V4y1Y7op",
+    "url": "https://www.bilibili.com/video/BV16V4y1Y7op/",
+    "title": "qPCR 分析 建议与技巧:  阈值线设置",
+    "channel": "",
+    "duration_s": 126.2,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      15.1,
+      80.7,
+      111.0
+    ],
+    "ocr_excerpt": [
+      "t=15.1s: QIAGEN凯杰生命科学iili | 欢迎观看“建议与技巧”系列视频",
+      "t=80.7s: QIAGEN凯杰生命科学山 | Normalized Data | Target(s): | Green | D品 | Analysis | Well Selector | Target",
+      "t=111.0s: QIAGEN凯杰生 | 以支持更高级别的研究应用"
+    ]
+  },
+  "inputs": {
+    "ct_qc_summary_raw.csv": "Gene,Sample_Group,Delta_Ct,Fold_Change,QC_Status\nFlourescence,92.05,3.02,1.07,pass\nFlourescence,92.05,3.02,1.07,pass\nNormalized_Data,1.78,-0.38,3.44,pass\nThreshold,76.16,-1.24,0.79,pass\nNoise99,0,0,0,0\n",
+    "replicate_measurements.csv": "Gene,Sample_Group,Delta_Ct,Fold_Change,QC_Status\nNoise23,0,0,0,0\nFlourescence,92.05,3.02,1.07,pass\nFlourescence,92.05,3.02,1.07,pass\nNormalized_Data,1.78,-0.38,3.44,pass\nThreshold,76.16,-1.24,0.79,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/ct_qc_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Gene,Sample_Group,Delta_Ct,Fold_Change,QC_Status",
+        "Flourescence,92.05,3.02,1.07,pass",
+        "Normalized_Data,1.78,-0.38,3.44,pass",
+        "Threshold,76.16,-1.24,0.79,pass"
+      ],
+      "must_contain": [
+        "Gene",
+        "Sample_Group",
+        "Delta_Ct",
+        "Fold_Change",
+        "QC_Status",
+        "Flourescence",
+        "Normalized_Data",
+        "Threshold"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Gene",
+        "Sample_Group",
+        "Delta_Ct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "扩增曲线质控、复孔合并与结果导出｜qPCR 分析 建议与技巧: 阈值线设置",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的 Ct 导出、复孔合并与 2^-ΔΔCt 分析流程，整理质控结果。 视频主题：qPCR 分析 建议与技巧: 阈值线设置。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/ct_qc_summary_raw.csv`，核对表头（Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+              "启动 CFX Maestro / QuantStudio / qPCR 分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`Green / D品 / Analysis / Well_Selector / Target`定位视频中演示的菜单、面板或按钮。",
+              "在扩增曲线/熔解曲线视图中核对异常孔并标记 QC 失败复孔。",
+              "合并复孔均值，计算 ΔCt 与 ΔΔCt，再计算 2^-ΔΔCt 相对表达。",
+              "在结果表中检查异常值并设置 QC_Status 标记。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/ct_qc_summary.csv`（CSV，列顺序为 Gene, Sample_Group, Delta_Ct, Fold_Change, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/ct_qc_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Flourescence / Threshold / Sample_Group / Delta_Ct。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Flourescence; Threshold; Sample_Group; Delta_Ct"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Gene",
+            "Sample_Group",
+            "Delta_Ct",
+            "Fold_Change",
+            "QC_Status"
+          ],
+          [
+            "Flourescence",
+            "92.05",
+            "3.02",
+            "1.07",
+            "pass"
+          ],
+          [
+            "Normalized_Data",
+            "1.78",
+            "-0.38",
+            "3.44",
+            "pass"
+          ],
+          [
+            "Threshold",
+            "76.16",
+            "-1.24",
+            "0.79",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Flourescence",
+        "Threshold",
+        "Sample_Group",
+        "Delta_Ct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "扩增曲线质控、复孔合并与结果导出｜qPCR 分析 建议与技巧: 阈值线设置",
+      "labels": [
+        "Flourescence",
+        "Threshold",
+        "Sample_Group",
+        "Delta_Ct"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Flourescence",
+    "Threshold",
+    "Sample_Group",
+    "Delta_Ct"
+  ],
+  "evidence": {
+    "timestamps": [
+      15.1,
+      80.7,
+      111.0
+    ],
+    "ocr_excerpt": [
+      "t=15.1s: QIAGEN凯杰生命科学iili | 欢迎观看“建议与技巧”系列视频",
+      "t=80.7s: QIAGEN凯杰生命科学山 | Normalized Data | Target(s): | Green | D品 | Analysis | Well Selector | Target",
+      "t=111.0s: QIAGEN凯杰生 | 以支持更高级别的研究应用"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV16V4y1Y7op",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV16V4y1Y7op/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV16V4y1Y7op.json"
+  }
+}

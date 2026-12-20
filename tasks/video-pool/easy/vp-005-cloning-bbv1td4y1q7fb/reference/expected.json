@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-005-cloning-bbv1td4y1q7fb",
+  "title": "序列比对、克隆构建与进化分析整理｜Snapgene6.0.2 | Win |",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程」（https://www.bilibili.com/video/BV1Td4y1Q7Fb/，作者/频道：科研鹿，时长约 162.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 72.9, 161.0s）。\n任务目标：按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程。\n输入位于 /home/cua/data/：\n- `/home/cua/data/sequence_construct_summary_raw.csv`: 表格（5 行数据；列：Construct, Method, Length_bp, GC_pct, QC_Status）\n- `/home/cua/data/sequences.fasta`: FASTA 序列文件（2 条序列）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。\n2. 启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`Snapgene6.0.2 / Win / 分子生物学软件 / 安装教程`定位视频中演示的菜单、面板或按钮。\n3. 在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。\n4. 执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。\n5. 在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Snapgene6.0.2 / 安装教程 / Method / Length_bp。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/sequence_construct_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Snapgene6.0.2、安装教程、Method、Length_bp。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程。",
+  "steps": [
+    "打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。",
+    "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`Snapgene6.0.2 / Win / 分子生物学软件 / 安装教程`定位视频中演示的菜单、面板或按钮。",
+    "在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。",
+    "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+    "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Snapgene6.0.2 / 安装教程 / Method / Length_bp。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice",
+  "category": "cloning",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1Td4y1Q7Fb",
+    "platform": "bilibili",
+    "platform_id": "BV1Td4y1Q7Fb",
+    "url": "https://www.bilibili.com/video/BV1Td4y1Q7Fb/",
+    "title": "Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程",
+    "channel": "科研鹿",
+    "duration_s": 162.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      72.9,
+      161.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程 | 下载链接：https://mp.weixin.qq.com/s/fATo6TXGK6E3j-aDvU4qeQ",
+      "t=72.9s: Snapgene6.0.2 | Win",
+      "t=161.0s: 分子生物学软件 | 安装教程"
+    ]
+  },
+  "inputs": {
+    "sequence_construct_summary_raw.csv": "Construct,Method,Length_bp,GC_pct,QC_Status\nSnapgene6.0.2,Gibson,2094,49.8,review\nSnapgene6.0.2,Gibson,2094,49.8,review\n分子生物学软件,GoldenGate,664,59.4,review\n安装教程,Gibson,1886,60.6,pass\nNoise19,0,0,0,0\n",
+    "sequences.fasta": ">seq_610 target_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDA\n>seq_611 reference_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDG\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/sequence_construct_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Construct,Method,Length_bp,GC_pct,QC_Status",
+        "Snapgene6.0.2,Gibson,2094,49.8,review",
+        "分子生物学软件,GoldenGate,664,59.4,review",
+        "安装教程,Gibson,1886,60.6,pass"
+      ],
+      "must_contain": [
+        "Construct",
+        "Method",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "Snapgene6.0.2",
+        "Gibson",
+        "分子生物学软件"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Construct",
+        "Method",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "序列比对、克隆构建与进化分析整理｜Snapgene6.0.2 | Win |",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。",
+              "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`Snapgene6.0.2 / Win / 分子生物学软件 / 安装教程`定位视频中演示的菜单、面板或按钮。",
+              "在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。",
+              "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+              "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Snapgene6.0.2 / 安装教程 / Method / Length_bp。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Snapgene6.0.2; 安装教程; Method; Length_bp"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Construct",
+            "Method",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "Snapgene6.0.2",
+            "Gibson",
+            "2094",
+            "49.8",
+            "review"
+          ],
+          [
+            "分子生物学软件",
+            "GoldenGate",
+            "664",
+            "59.4",
+            "review"
+          ],
+          [
+            "安装教程",
+            "Gibson",
+            "1886",
+            "60.6",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Snapgene6.0.2",
+        "安装教程",
+        "Method",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "序列比对、克隆构建与进化分析整理｜Snapgene6.0.2 | Win |",
+      "labels": [
+        "Snapgene6.0.2",
+        "安装教程",
+        "Method",
+        "Length_bp"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Snapgene6.0.2",
+    "安装教程",
+    "Method",
+    "Length_bp"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      72.9,
+      161.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程 | 下载链接：https://mp.weixin.qq.com/s/fATo6TXGK6E3j-aDvU4qeQ",
+      "t=72.9s: Snapgene6.0.2 | Win",
+      "t=161.0s: 分子生物学软件 | 安装教程"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Td4y1Q7Fb",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Td4y1Q7Fb/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1Td4y1Q7Fb.json"
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_VaE3gxaGmN8",
+ "platform": "youtube",
+ "platform_id": "VaE3gxaGmN8",
+ "source_url": "https://www.youtube.com/watch?v=VaE3gxaGmN8",
+ "title": "How to use EndNote 2025 in three minutes (Windows)",
+ "channel": "EndNoteTraining",
+ "language": "en",
+ "duration_s": 222.0,
+ "query": "EndNote tutorial references",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:35:22+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to use EndNote 2025 in three minutes (Windows)",
+    "Channel: EndNoteTraining",
+    "Search query: EndNote tutorial references",
+    "Software family: reference",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 99.9,
+   "frac": 0.45,
+   "lines": [
+    "How to use EndNote 2025 in three minutes (Windows)",
+    "Channel: EndNoteTraining",
+    "Search query: EndNote tutorial references",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 221.0,
+   "frac": 0.9,
+   "lines": [
+    "How to use EndNote 2025 in three minutes (Windows)",
+    "Channel: EndNoteTraining",
+    "Search query: EndNote tutorial references",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

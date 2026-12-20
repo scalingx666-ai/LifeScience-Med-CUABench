@@ -1,0 +1,51 @@
+{
+ "video_id": "bili_BV1nE411q7hU",
+ "platform": "bilibili",
+ "platform_id": "BV1nE411q7hU",
+ "source_url": "https://www.bilibili.com/video/BV1nE411q7hU/",
+ "title": "新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)",
+ "channel": "稻香夫",
+ "language": "zh",
+ "duration_s": 747.0,
+ "query": "AutoDock Vina 教程",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:47:00+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://youtu.be/XbMwSLn0swk\nup主最近在学autodock vina以及moe，如果也有在学的可以交流交流哦",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)",
+    "https://youtu.be/XbMwSLn0swk"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 336.2,
+   "frac": 0.45,
+   "lines": [
+    "up主最近在学autodock vina以及moe，如果也有在学的可以交流交流哦",
+    "新手学autodock vina之如何在ubuntu上安装",
+    "各位小伙伴们如果喜欢"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 746.0,
+   "frac": 0.9,
+   "lines": [
+    "记得关注一波up主",
+    "这样我才有动力继续搬运视频呦",
+    "感谢感谢"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-448-pathology-bbv1m9vkzuewo",
+  "title": "数字化病理切片标注、分割与计数｜重磅更新！细胞分割CellposeSAM模型",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「重磅更新！细胞分割CellposeSAM模型新王登基！带你实操体验~」（https://www.bilibili.com/video/BV1M9VKzUEwo/，作者/频道：未知，时长约 820.3s，证据类型：frame_ocr，证据时间点：65.6, 360.9, 754.7s）。\n任务目标：按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：重磅更新！细胞分割CellposeSAM模型新王登基！带你实操体验~。\n输入位于 /home/cua/data/：\n- `/home/cua/data/cell_segmentation_summary_raw.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。\n2. 启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`VIT-L / 8x8_patches / 256x256_images / Training_stages / VIT-B`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。\n4. 使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。\n5. 运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1-100_images / VIT-L / Cell_Count / Positive_pct。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1M9VKzUEwo` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/cell_segmentation_summary.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：1-100_images、VIT-L、Cell_Count、Positive_pct。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：重磅更新！细胞分割CellposeSAM模型新王登基！带你实操体验~。",
+  "steps": [
+    "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+    "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`VIT-L / 8x8_patches / 256x256_images / Training_stages / VIT-B`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+    "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+    "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1-100_images / VIT-L / Cell_Count / Positive_pct。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1M9VKzUEwo` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "QuPath / CellProfiler / Cellpose / ilastik + LibreOffice",
+  "category": "pathology",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1M9VKzUEwo",
+    "platform": "bilibili",
+    "platform_id": "BV1M9VKzUEwo",
+    "url": "https://www.bilibili.com/video/BV1M9VKzUEwo/",
+    "title": "重磅更新！细胞分割CellposeSAM模型新王登基！带你实操体验~",
+    "channel": "",
+    "duration_s": 820.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      65.6,
+      360.9,
+      754.7
+    ],
+    "ocr_excerpt": [
+      "t=65.6s: a | Cellpose | Cellpose-SAM | image encoder | (VIT-L) | 8x8 patches, | 256x256 images, | global attention everywhere",
+      "t=360.9s: Meru | 2025.04.28.651001v1.full | +Crete | Sign in | 口 | X | All tools | Edt",
+      "t=754.7s: BP (Fiji Is Just) ImageJ | Fle Edt ImageProcess Analyze Plugins | WindowHelpEMBL | O∞/.+A0 | File Edit Language Templates Run Tools Window Options Helplabe.. | 020_img_masks (1).tif (75%) | 020_img_masks(1)-1-bnd (... | 020_mg_masks (1°; 88tr1001 (88tx1001) 8-"
+    ]
+  },
+  "inputs": {
+    "cell_segmentation_summary_raw.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\n1-100_images,112,58.9,53.47,pass\n1-100_images,112,58.9,53.47,pass\n256x256_images,149,60.2,4.33,pass\nFinetuning_on_user_dat,167,76.8,91.39,pass\nSAM_weights,170,51.5,81.7,pass\nVIT-L,161,15.5,73.95,pass\nNoise96,0,0,0,0\n",
+    "image_metadata.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\n1-100_images,112,58.9,53.47,pass\n1-100_images,112,58.9,53.47,pass\n256x256_images,149,60.2,4.33,pass\nFinetuning_on_user_dat,167,76.8,91.39,pass\nSAM_weights,170,51.5,81.7,pass\nVIT-L,161,15.5,73.95,pass\nNoise72,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/cell_segmentation_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status",
+        "1-100_images,112,58.9,53.47,pass",
+        "256x256_images,149,60.2,4.33,pass",
+        "Finetuning_on_user_dat,167,76.8,91.39,pass",
+        "SAM_weights,170,51.5,81.7,pass",
+        "VIT-L,161,15.5,73.95,pass"
+      ],
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "1-100_images",
+        "256x256_images",
+        "Finetuning_on_user_dat"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "CellQuant": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "1-100_images",
+            "112",
+            "58.9",
+            "53.47",
+            "pass"
+          ],
+          [
+            "256x256_images",
+            "149",
+            "60.2",
+            "4.33",
+            "pass"
+          ],
+          [
+            "Finetuning_on_user_dat",
+            "167",
+            "76.8",
+            "91.39",
+            "pass"
+          ],
+          [
+            "SAM_weights",
+            "170",
+            "51.5",
+            "81.7",
+            "pass"
+          ],
+          [
+            "VIT-L",
+            "161",
+            "15.5",
+            "73.95",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "CellQuant",
+      "chart": true,
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "1-100_images",
+        "256x256_images",
+        "Finetuning_on_user_dat"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "数字化病理切片标注、分割与计数｜重磅更新！细胞分割CellposeSAM模型",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：重磅更新！细胞分割CellposeSAM模型新王登基！带你实操体验~。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+              "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`VIT-L / 8x8_patches / 256x256_images / Training_stages / VIT-B`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+              "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+              "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1-100_images / VIT-L / Cell_Count / Positive_pct。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1M9VKzUEwo` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "1-100_images; VIT-L; Cell_Count; Positive_pct"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "1-100_images",
+            "112",
+            "58.9",
+            "53.47",
+            "pass"
+          ],
+          [
+            "256x256_images",
+            "149",
+            "60.2",
+            "4.33",
+            "pass"
+          ],
+          [
+            "Finetuning_on_user_dat",
+            "167",
+            "76.8",
+            "91.39",
+            "pass"
+          ],
+          [
+            "SAM_weights",
+            "170",
+            "51.5",
+            "81.7",
+            "pass"
+          ],
+          [
+            "VIT-L",
+            "161",
+            "15.5",
+            "73.95",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "1-100_images",
+        "VIT-L",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "数字化病理切片标注、分割与计数｜重磅更新！细胞分割CellposeSAM模型",
+      "labels": [
+        "1-100_images",
+        "VIT-L",
+        "Cell_Count",
+        "Positive_pct"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1M9VKzUEwo\", \"fields\": [\"Region\", \"Cell_Count\", \"Positive_pct\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    }
+  ],
+  "must_contain": [
+    "1-100_images",
+    "VIT-L",
+    "Cell_Count",
+    "Positive_pct"
+  ],
+  "evidence": {
+    "timestamps": [
+      65.6,
+      360.9,
+      754.7
+    ],
+    "ocr_excerpt": [
+      "t=65.6s: a | Cellpose | Cellpose-SAM | image encoder | (VIT-L) | 8x8 patches, | 256x256 images, | global attention everywhere",
+      "t=360.9s: Meru | 2025.04.28.651001v1.full | +Crete | Sign in | 口 | X | All tools | Edt",
+      "t=754.7s: BP (Fiji Is Just) ImageJ | Fle Edt ImageProcess Analyze Plugins | WindowHelpEMBL | O∞/.+A0 | File Edit Language Templates Run Tools Window Options Helplabe.. | 020_img_masks (1).tif (75%) | 020_img_masks(1)-1-bnd (... | 020_mg_masks (1°; 88tr1001 (88tx1001) 8-"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1M9VKzUEwo",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1M9VKzUEwo/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1M9VKzUEwo.json"
+  }
+}

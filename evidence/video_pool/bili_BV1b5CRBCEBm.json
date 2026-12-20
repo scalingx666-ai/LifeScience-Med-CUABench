@@ -1,0 +1,54 @@
+{
+ "video_id": "bili_BV1b5CRBCEBm",
+ "platform": "bilibili",
+ "platform_id": "BV1b5CRBCEBm",
+ "source_url": "https://www.bilibili.com/video/BV1b5CRBCEBm/",
+ "title": "Cellpose加强版 — Omnipose详解",
+ "channel": "思语视觉",
+ "language": "zh",
+ "duration_s": 1064.0,
+ "query": "Cellpose 细胞分割 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:39+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "本视频主要介绍了Omnipose。\nOmnipose 是一个通用的图像分割工具。\n基础： 它建立在另一个知名的分割工具 Cellpose 的基础之上，并进行了多方面的扩展。\n适用范围： 它既可以处理 2D 图像，也可以处理 3D 图像。\n通用性： 它可以用于任何成像模式或细胞形状，只要您使用具有代表性的图像来训练它。\n预训练模型： Omnipose 提供了一些预训练模型，可用于特定类型的图像，包括：\n细菌相位衬差图像\n细菌荧光图像\n秀丽隐杆线虫 (C. elegans)\ncyto2（这是一个基于 Cellpose 用户提交的非常多样化的数据训练的模型，可以作为训练自己数据集的良好起点）",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Cellpose加强版 — Omnipose详解",
+    "本视频主要介绍了Omnipose",
+    "Omnipose 是一个通用的图像分割工具"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 478.8,
+   "frac": 0.45,
+   "lines": [
+    "基础： 它建立在另一个知名的分割工具 Cellpose 的基础之上，并进行了多方面的扩展",
+    "适用范围： 它既可以处理 2D 图像，也可以处理 3D 图像",
+    "通用性： 它可以用于任何成像模式或细胞形状，只要您使用具有代表性的图像来训练它",
+    "预训练模型： Omnipose 提供了一些预训练模型，可用于特定类型的图像，包括："
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1063.0,
+   "frac": 0.9,
+   "lines": [
+    "细菌相位衬差图像",
+    "细菌荧光图像",
+    "秀丽隐杆线虫 (C. elegans)",
+    "cyto2（这是一个基于 Cellpose 用户提交的非常多样化的数据训练的模型，可以作为训练自己数据集的良好起点）"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

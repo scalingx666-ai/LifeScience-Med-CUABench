@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1PW4y1z7Dk",
+ "platform": "bilibili",
+ "platform_id": "BV1PW4y1z7Dk",
+ "source_url": "https://www.bilibili.com/video/BV1PW4y1z7Dk/",
+ "title": "ImageJ单细胞多通道荧光强度自动定量",
+ "channel": "Celbin1",
+ "language": "zh",
+ "duration_s": 288.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "科研小白摸索出来的ImageJ对单个细胞多通道同时定量的办法，欢迎大家交流指正。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ImageJ单细胞多通道荧光强度自动定量",
+    "科研小白摸索出来的ImageJ对单个细胞多通道同时定量的办法，欢迎大家交流指正"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 129.6,
+   "frac": 0.45,
+   "lines": [
+    "科研小白摸索出来的ImageJ对单个细胞多通道同时定量的办法，欢迎大家交流指正",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 287.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "ImageJ单细胞多通道荧光强度自动定量 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

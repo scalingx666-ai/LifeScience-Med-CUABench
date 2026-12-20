@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1C34y1L7Rr",
+ "platform": "bilibili",
+ "platform_id": "BV1C34y1L7Rr",
+ "source_url": "https://www.bilibili.com/video/BV1C34y1L7Rr/",
+ "title": "Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type",
+ "channel": "万炳宏",
+ "language": "zh",
+ "duration_s": 1024.0,
+ "query": "ImageJ WB 灰度分析",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:30+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 460.8,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1023.0,
+   "frac": 0.9,
+   "lines": [
+    "Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 操作步骤",
+    "Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

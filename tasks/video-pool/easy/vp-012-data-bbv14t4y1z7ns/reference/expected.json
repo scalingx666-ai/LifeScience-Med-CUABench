@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-012-data-bbv14t4y1z7ns",
+  "title": "KNIME/Orange 数据清洗与可视化工作流｜04-KNIME必备基本概念",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「04-KNIME必备基本概念」（https://www.bilibili.com/video/BV14T4y1z7Ns/，作者/频道：玩转KNIME，时长约 634.9s，证据类型：frame_ocr，证据时间点：63.5, 368.2, 571.4s）。\n任务目标：按视频演示在 KNIME/Orange GUI 中构建数据导入、清洗、转换与可视化节点流，整理输出表并生成交付物。 视频主题：04-KNIME必备基本概念。\n输入位于 /home/cua/data/：\n- `/home/cua/data/workflow_output_summary_raw.csv`: 表格（5 行数据；列：Record, Mean_Value, SD, Score, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Record, Mean_Value, SD, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/workflow_output_summary_raw.csv`，核对表头（Record, Mean_Value, SD, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Record` 升序整理。\n2. 启动 KNIME / Orange / LibreOffice Calc；对照视频 OCR 关键界面/字段：`Node_5 / Node4 / 环查我1个文件内多个sheet表 / C_Fiter / NMCoA`定位视频中演示的菜单、面板或按钮。\n3. 拖入 File/CSV Reader 节点并配置分隔符、列类型与缺失值处理。\n4. 连接 Filter/Deduplicate 节点，删除 Noise 占位行与重复记录。\n5. 添加 GroupBy/Statistics 或模型节点，检查输出表和特征统计。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/workflow_output_summary.csv`（CSV，列顺序为 Record, Mean_Value, SD, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/workflow_output_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：01-下载 / vb.kn / Mean_Value / SD。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/workflow_output_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：01-下载、vb.kn、Mean_Value、SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在 KNIME/Orange GUI 中构建数据导入、清洗、转换与可视化节点流，整理输出表并生成交付物。 视频主题：04-KNIME必备基本概念。",
+  "steps": [
+    "打开 `/home/cua/data/workflow_output_summary_raw.csv`，核对表头（Record, Mean_Value, SD, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Record` 升序整理。",
+    "启动 KNIME / Orange / LibreOffice Calc；对照视频 OCR 关键界面/字段：`Node_5 / Node4 / 环查我1个文件内多个sheet表 / C_Fiter / NMCoA`定位视频中演示的菜单、面板或按钮。",
+    "拖入 File/CSV Reader 节点并配置分隔符、列类型与缺失值处理。",
+    "连接 Filter/Deduplicate 节点，删除 Noise 占位行与重复记录。",
+    "添加 GroupBy/Statistics 或模型节点，检查输出表和特征统计。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/workflow_output_summary.csv`（CSV，列顺序为 Record, Mean_Value, SD, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/workflow_output_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：01-下载 / vb.kn / Mean_Value / SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "KNIME / Orange / LibreOffice Calc",
+  "category": "data",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV14T4y1z7Ns",
+    "platform": "bilibili",
+    "platform_id": "BV14T4y1z7Ns",
+    "url": "https://www.bilibili.com/video/BV14T4y1z7Ns/",
+    "title": "04-KNIME必备基本概念",
+    "channel": "玩转KNIME",
+    "duration_s": 634.9,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      63.5,
+      368.2,
+      571.4
+    ],
+    "ocr_excerpt": [
+      "t=63.5s: 合并多个excel文件 | Pivoting | DAM | MyNME-M | 每个excel文件包含多个sheet表 | vb.kn | ListFles | Eole Row 1",
+      "t=368.2s: Fle | lHle | 100% | 8200000日12900 | Q | NIME tplorer 3t | 口 | c交",
+      "t=571.4s: KNME Analytics Platform | ReEdeVewNodeHelp | 1%82000000000 | XNIME tplorer 3t | Ac交 | :04-* | Desorigton 3KNME Hub | 年1日日"
+    ]
+  },
+  "inputs": {
+    "workflow_output_summary_raw.csv": "Record,Mean_Value,SD,Score,QC_Status\nPivoting,10.13,94.64,0.688,pass\nvb.kn,28.72,50.44,0.936,review\nNoise16,0,0,0,0\n01-下载,26.68,59.41,0.584,review\n01-下载,26.68,59.41,0.584,review\n",
+    "source_records.csv": "Record,Mean_Value,SD,Score,QC_Status\nvb.kn,28.72,50.44,0.936,review\nNoise97,0,0,0,0\n01-下载,26.68,59.41,0.584,review\n01-下载,26.68,59.41,0.584,review\nPivoting,10.13,94.64,0.688,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/workflow_output_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Record,Mean_Value,SD,Score,QC_Status",
+        "01-下载,26.68,59.41,0.584,review",
+        "Pivoting,10.13,94.64,0.688,pass",
+        "vb.kn,28.72,50.44,0.936,review"
+      ],
+      "must_contain": [
+        "Record",
+        "Mean_Value",
+        "SD",
+        "Score",
+        "QC_Status",
+        "01-下载",
+        "Pivoting",
+        "vb.kn"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Record",
+        "Mean_Value",
+        "SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "KNIME/Orange 数据清洗与可视化工作流｜04-KNIME必备基本概念",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在 KNIME/Orange GUI 中构建数据导入、清洗、转换与可视化节点流，整理输出表并生成交付物。 视频主题：04-KNIME必备基本概念。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/workflow_output_summary_raw.csv`，核对表头（Record, Mean_Value, SD, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Record` 升序整理。",
+              "启动 KNIME / Orange / LibreOffice Calc；对照视频 OCR 关键界面/字段：`Node_5 / Node4 / 环查我1个文件内多个sheet表 / C_Fiter / NMCoA`定位视频中演示的菜单、面板或按钮。",
+              "拖入 File/CSV Reader 节点并配置分隔符、列类型与缺失值处理。",
+              "连接 Filter/Deduplicate 节点，删除 Noise 占位行与重复记录。",
+              "添加 GroupBy/Statistics 或模型节点，检查输出表和特征统计。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/workflow_output_summary.csv`（CSV，列顺序为 Record, Mean_Value, SD, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/workflow_output_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：01-下载 / vb.kn / Mean_Value / SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "01-下载; vb.kn; Mean_Value; SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Record",
+            "Mean_Value",
+            "SD",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "01-下载",
+            "26.68",
+            "59.41",
+            "0.584",
+            "review"
+          ],
+          [
+            "Pivoting",
+            "10.13",
+            "94.64",
+            "0.688",
+            "pass"
+          ],
+          [
+            "vb.kn",
+            "28.72",
+            "50.44",
+            "0.936",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "01-下载",
+        "vb.kn",
+        "Mean_Value",
+        "SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "KNIME/Orange 数据清洗与可视化工作流｜04-KNIME必备基本概念",
+      "labels": [
+        "01-下载",
+        "vb.kn",
+        "Mean_Value",
+        "SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "01-下载",
+    "vb.kn",
+    "Mean_Value",
+    "SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      63.5,
+      368.2,
+      571.4
+    ],
+    "ocr_excerpt": [
+      "t=63.5s: 合并多个excel文件 | Pivoting | DAM | MyNME-M | 每个excel文件包含多个sheet表 | vb.kn | ListFles | Eole Row 1",
+      "t=368.2s: Fle | lHle | 100% | 8200000日12900 | Q | NIME tplorer 3t | 口 | c交",
+      "t=571.4s: KNME Analytics Platform | ReEdeVewNodeHelp | 1%82000000000 | XNIME tplorer 3t | Ac交 | :04-* | Desorigton 3KNME Hub | 年1日日"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV14T4y1z7Ns",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV14T4y1z7Ns/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV14T4y1z7Ns.json"
+  }
+}

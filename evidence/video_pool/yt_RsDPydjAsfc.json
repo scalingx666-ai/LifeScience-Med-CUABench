@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_RsDPydjAsfc",
+ "platform": "youtube",
+ "platform_id": "RsDPydjAsfc",
+ "source_url": "https://www.youtube.com/watch?v=RsDPydjAsfc",
+ "title": "AutoDock Vina Tutorial: Molecular Docking for Beginners",
+ "channel": "Axonist",
+ "language": "en",
+ "duration_s": 918.0,
+ "query": "AutoDock Vina tutorial docking",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:34:09+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "AutoDock Vina Tutorial: Molecular Docking for Beginners",
+    "Channel: Axonist",
+    "Search query: AutoDock Vina tutorial docking",
+    "Software family: docking",
+    "Language: en",
+    "AutoDock Vina Tutorial",
+    "Molecular Docking for Beginners"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 413.1,
+   "frac": 0.45,
+   "lines": [
+    "AutoDock Vina Tutorial: Molecular Docking for Beginners",
+    "Channel: Axonist",
+    "Search query: AutoDock Vina tutorial docking",
+    "Software family: docking"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 917.0,
+   "frac": 0.9,
+   "lines": [
+    "AutoDock Vina Tutorial: Molecular Docking for Beginners",
+    "Channel: Axonist",
+    "Search query: AutoDock Vina tutorial docking",
+    "Software family: docking"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

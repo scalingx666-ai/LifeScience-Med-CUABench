@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-077-imagej-bbv1mk4y1t7iz",
+  "title": "ImageJ 图像分割与 ROI 定量测量｜病理学切片开源处理软件QuPath官方教程",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「病理学切片开源处理软件QuPath官方教程 12 - QuPath and ImageJ」（https://www.bilibili.com/video/BV1MK4y1t7iZ/，作者/频道：未知，时长约 155.8s，证据类型：frame_ocr，证据时间点：15.6, 90.3, 140.2s）。\n任务目标：在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：病理学切片开源处理软件QuPath官方教程 12 - QuPath and ImageJ。\n输入位于 /home/cua/data/：\n- `/home/cua/data/imagej_roi_summary_raw.csv`: 表格（5 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（5 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`An_0451_8.791_4.29 / lein9.295_6301_4534 / Process_Aeaye_Puges / 1553674a50414_13g / CMU-1`定位视频中演示的菜单、面板或按钮。\n3. 打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。\n4. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n5. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/imagej_roi_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：01990_yn / etn9295_5a91-4594 / ROI_Count / Area_um2。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/imagej_roi_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：01990_yn、etn9295_5a91-4594、ROI_Count、Area_um2。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：病理学切片开源处理软件QuPath官方教程 12 - QuPath and ImageJ。",
+  "steps": [
+    "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`An_0451_8.791_4.29 / lein9.295_6301_4534 / Process_Aeaye_Puges / 1553674a50414_13g / CMU-1`定位视频中演示的菜单、面板或按钮。",
+    "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/imagej_roi_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：01990_yn / etn9295_5a91-4594 / ROI_Count / Area_um2。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1MK4y1t7iZ",
+    "platform": "bilibili",
+    "platform_id": "BV1MK4y1t7iZ",
+    "url": "https://www.bilibili.com/video/BV1MK4y1t7iZ/",
+    "title": "病理学切片开源处理软件QuPath官方教程 12 - QuPath and ImageJ",
+    "channel": "",
+    "duration_s": 155.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      15.6,
+      90.3,
+      140.2
+    ],
+    "ocr_excerpt": [
+      "t=15.6s: Edtmage | Process Anayze PgirsWindoeHeo | CMp-1 | CsherpeirDeks | 4600 g 2294.00=) | 12954 g* (640409 μ) | 04990 | 090 v",
+      "t=90.3s: DMA1 | 6 PM] | 8-be JAGE) | eot | 32904 gx（604.09) | 4001 gG295400) | 0.4960 m | 0.4990 m",
+      "t=140.2s: fbe PGB) | X4 | 1294 g(604.09) | An 0451 8.791 9.29 | sen 9275 48014554 | 285 295255"
+    ]
+  },
+  "inputs": {
+    "imagej_roi_summary_raw.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\n01990_yn,96,617.0,47.9,pass\nCMp-1,49,470.4,199.8,review\netn9295_5a91-4594,160,345.7,127.1,pass\nNoise60,0,0,0,0\n01990_yn,96,617.0,47.9,pass\n",
+    "image_metadata.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\n01990_yn,96,617.0,47.9,pass\nCMp-1,49,470.4,199.8,review\netn9295_5a91-4594,160,345.7,127.1,pass\nNoise20,0,0,0,0\n01990_yn,96,617.0,47.9,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/imagej_roi_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status",
+        "01990_yn,96,617.0,47.9,pass",
+        "CMp-1,49,470.4,199.8,review",
+        "etn9295_5a91-4594,160,345.7,127.1,pass"
+      ],
+      "must_contain": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2",
+        "Mean_Intensity",
+        "QC_Status",
+        "01990_yn",
+        "CMp-1",
+        "etn9295_5a91-4594"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "ImageJ 图像分割与 ROI 定量测量｜病理学切片开源处理软件QuPath官方教程",
+        "sections": [
+          [
+            "Objective",
+            [
+              "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：病理学切片开源处理软件QuPath官方教程 12 - QuPath and ImageJ。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`An_0451_8.791_4.29 / lein9.295_6301_4534 / Process_Aeaye_Puges / 1553674a50414_13g / CMU-1`定位视频中演示的菜单、面板或按钮。",
+              "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/imagej_roi_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：01990_yn / etn9295_5a91-4594 / ROI_Count / Area_um2。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "01990_yn; etn9295_5a91-4594; ROI_Count; Area_um2"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sample",
+            "ROI_Count",
+            "Area_um2",
+            "Mean_Intensity",
+            "QC_Status"
+          ],
+          [
+            "01990_yn",
+            "96",
+            "617.0",
+            "47.9",
+            "pass"
+          ],
+          [
+            "CMp-1",
+            "49",
+            "470.4",
+            "199.8",
+            "review"
+          ],
+          [
+            "etn9295_5a91-4594",
+            "160",
+            "345.7",
+            "127.1",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "01990_yn",
+        "etn9295_5a91-4594",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "ImageJ 图像分割与 ROI 定量测量｜病理学切片开源处理软件QuPath官方教程",
+      "labels": [
+        "01990_yn",
+        "etn9295_5a91-4594",
+        "ROI_Count",
+        "Area_um2"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "01990_yn",
+    "etn9295_5a91-4594",
+    "ROI_Count",
+    "Area_um2"
+  ],
+  "evidence": {
+    "timestamps": [
+      15.6,
+      90.3,
+      140.2
+    ],
+    "ocr_excerpt": [
+      "t=15.6s: Edtmage | Process Anayze PgirsWindoeHeo | CMp-1 | CsherpeirDeks | 4600 g 2294.00=) | 12954 g* (640409 μ) | 04990 | 090 v",
+      "t=90.3s: DMA1 | 6 PM] | 8-be JAGE) | eot | 32904 gx（604.09) | 4001 gG295400) | 0.4960 m | 0.4990 m",
+      "t=140.2s: fbe PGB) | X4 | 1294 g(604.09) | An 0451 8.791 9.29 | sen 9275 48014554 | 285 295255"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1MK4y1t7iZ",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1MK4y1t7iZ/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1MK4y1t7iZ.json"
+  }
+}

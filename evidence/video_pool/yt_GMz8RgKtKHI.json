@@ -1,0 +1,33 @@
+{
+ "video_id": "yt_GMz8RgKtKHI",
+ "platform": "youtube",
+ "platform_id": "GMz8RgKtKHI",
+ "source_url": "https://www.youtube.com/watch?v=GMz8RgKtKHI",
+ "title": "PyMOL Tutorial | Separate a Ligand from a Protein & Save as PDB",
+ "channel": "BioQuorum",
+ "language": "en",
+ "duration_s": 517.7,
+ "query": "PyMOL tutorial protein structure",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:33:57+08:00",
+ "processed_at": "2026-12-21T03:12:21+0800",
+ "frames": [
+  {
+   "t": 51.8,
+   "frac": 0.1,
+   "lines": [
+    "1"
+   ],
+   "boxes": [
+    [
+     715,
+     166,
+     802,
+     233,
+     0.66
+    ]
+   ]
+  }
+ ],
+ "n_frames": 1
+}

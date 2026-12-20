@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-049-genomics-bbv1kv4y1z7gy",
+  "title": "IGV/UCSC 基因组区间查看与变异整理｜基因(组)序列获取方法——UCSC vs N",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「基因(组)序列获取方法——UCSC vs NCBI」（https://www.bilibili.com/video/BV1Kv4y1z7Gy/，作者/频道：医心一益，时长约 599.3s，证据类型：frame_ocr，证据时间点：47.9, 335.6, 551.3s）。\n任务目标：按视频演示在基因组浏览器中定位坐标、加载轨道/变异并检查基因结构，整理位点信息表并输出 ODS、报告和 PNG 图。 视频主题：基因(组)序列获取方法——UCSC vs NCBI。\n输入位于 /home/cua/data/：\n- `/home/cua/data/genomic_loci_summary_raw.csv`: 表格（5 行数据；列：Locus, Chromosome, Position, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Locus, Chromosome, Position, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/genomic_loci_summary_raw.csv`，核对表头（Locus, Chromosome, Position, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Locus` 升序整理。\n2. 启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`GTPese_4 / sap44_hu / NC_000012_12 / Recest_aoiviay / c-3-2._KRAS`定位视频中演示的菜单、面板或按钮。\n3. 在 IGV/UCSC/Ensembl 中选择参考基因组并导航到目标染色体坐标。\n4. 加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。\n5. 放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/genomic_loci_summary.csv`（CSV，列顺序为 Locus, Chromosome, Position, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/genomic_loci_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：MM / Search_results / Chromosome / Position。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/genomic_loci_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：MM、Search_results、Chromosome、Position。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在基因组浏览器中定位坐标、加载轨道/变异并检查基因结构，整理位点信息表并输出 ODS、报告和 PNG 图。 视频主题：基因(组)序列获取方法——UCSC vs NCBI。",
+  "steps": [
+    "打开 `/home/cua/data/genomic_loci_summary_raw.csv`，核对表头（Locus, Chromosome, Position, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Locus` 升序整理。",
+    "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`GTPese_4 / sap44_hu / NC_000012_12 / Recest_aoiviay / c-3-2._KRAS`定位视频中演示的菜单、面板或按钮。",
+    "在 IGV/UCSC/Ensembl 中选择参考基因组并导航到目标染色体坐标。",
+    "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+    "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/genomic_loci_summary.csv`（CSV，列顺序为 Locus, Chromosome, Position, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/genomic_loci_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：MM / Search_results / Chromosome / Position。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "IGV / UCSC Genome Browser / Ensembl + LibreOffice",
+  "category": "genomics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1Kv4y1z7Gy",
+    "platform": "bilibili",
+    "platform_id": "BV1Kv4y1z7Gy",
+    "url": "https://www.bilibili.com/video/BV1Kv4y1z7Gy/",
+    "title": "基因(组)序列获取方法——UCSC vs NCBI",
+    "channel": "医心一益",
+    "duration_s": 599.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      47.9,
+      335.6,
+      551.3
+    ],
+    "ocr_excerpt": [
+      "t=47.9s: NIH | National Library of Medicine | Login | Gene | Gene | KRAS | CrNte RSS | b",
+      "t=335.6s: Genome Browscr | Tools | Mirrors | Doanloads | MyData | Projects | Help | AboutUs",
+      "t=551.3s: 6238 | Earl | Start (0) | 10dsg | Sapl | BtgZi | CTGCCGT | 120"
+    ]
+  },
+  "inputs": {
+    "genomic_loci_summary_raw.csv": "Locus,Chromosome,Position,Score,QC_Status\nMM,18.53,7.13,0.803,pass\nReSeg_Sequences,38.28,71.3,0.945,pass\nSearch_results,39.68,9.2,0.614,pass\nNoise30,0,0,0,0\nMM,18.53,7.13,0.803,pass\n",
+    "reference_records.csv": "Locus,Chromosome,Position,Score,QC_Status\nMM,18.53,7.13,0.803,pass\nReSeg_Sequences,38.28,71.3,0.945,pass\nSearch_results,39.68,9.2,0.614,pass\nNoise30,0,0,0,0\nMM,18.53,7.13,0.803,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/genomic_loci_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Locus,Chromosome,Position,Score,QC_Status",
+        "MM,18.53,7.13,0.803,pass",
+        "ReSeg_Sequences,38.28,71.3,0.945,pass",
+        "Search_results,39.68,9.2,0.614,pass"
+      ],
+      "must_contain": [
+        "Locus",
+        "Chromosome",
+        "Position",
+        "Score",
+        "QC_Status",
+        "MM",
+        "ReSeg_Sequences",
+        "Search_results"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Locus",
+        "Chromosome",
+        "Position"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "IGV/UCSC 基因组区间查看与变异整理｜基因(组)序列获取方法——UCSC vs N",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在基因组浏览器中定位坐标、加载轨道/变异并检查基因结构，整理位点信息表并输出 ODS、报告和 PNG 图。 视频主题：基因(组)序列获取方法——UCSC vs NCBI。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/genomic_loci_summary_raw.csv`，核对表头（Locus, Chromosome, Position, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Locus` 升序整理。",
+              "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`GTPese_4 / sap44_hu / NC_000012_12 / Recest_aoiviay / c-3-2._KRAS`定位视频中演示的菜单、面板或按钮。",
+              "在 IGV/UCSC/Ensembl 中选择参考基因组并导航到目标染色体坐标。",
+              "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+              "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/genomic_loci_summary.csv`（CSV，列顺序为 Locus, Chromosome, Position, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/genomic_loci_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：MM / Search_results / Chromosome / Position。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "MM; Search_results; Chromosome; Position"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Locus",
+            "Chromosome",
+            "Position",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "MM",
+            "18.53",
+            "7.13",
+            "0.803",
+            "pass"
+          ],
+          [
+            "ReSeg_Sequences",
+            "38.28",
+            "71.3",
+            "0.945",
+            "pass"
+          ],
+          [
+            "Search_results",
+            "39.68",
+            "9.2",
+            "0.614",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "MM",
+        "Search_results",
+        "Chromosome",
+        "Position"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "IGV/UCSC 基因组区间查看与变异整理｜基因(组)序列获取方法——UCSC vs N",
+      "labels": [
+        "MM",
+        "Search_results",
+        "Chromosome",
+        "Position"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "MM",
+    "Search_results",
+    "Chromosome",
+    "Position"
+  ],
+  "evidence": {
+    "timestamps": [
+      47.9,
+      335.6,
+      551.3
+    ],
+    "ocr_excerpt": [
+      "t=47.9s: NIH | National Library of Medicine | Login | Gene | Gene | KRAS | CrNte RSS | b",
+      "t=335.6s: Genome Browscr | Tools | Mirrors | Doanloads | MyData | Projects | Help | AboutUs",
+      "t=551.3s: 6238 | Earl | Start (0) | 10dsg | Sapl | BtgZi | CTGCCGT | 120"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Kv4y1z7Gy",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Kv4y1z7Gy/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Kv4y1z7Gy.json"
+  }
+}

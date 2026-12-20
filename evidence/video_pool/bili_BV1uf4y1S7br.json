@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1uf4y1S7br",
+ "platform": "bilibili",
+ "platform_id": "BV1uf4y1S7br",
+ "source_url": "https://www.bilibili.com/video/BV1uf4y1S7br/",
+ "title": "科研绘图ImageJ/Origin细胞共聚焦断面荧光强度分析拆分细胞通道后分析荧光强度",
+ "channel": "吃着鸡腿播科研绘图",
+ "language": "zh",
+ "duration_s": 571.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "科研绘图ImageJ/Origin细胞共聚焦断面荧光强度分析拆分细胞通道后分析荧光强度",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 256.9,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "科研绘图ImageJ/Origin细胞共聚焦断面荧光强度分析拆分细胞通道后分析荧光强度 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 570.0,
+   "frac": 0.9,
+   "lines": [
+    "科研绘图ImageJ/Origin细胞共聚焦断面荧光强度分析拆分细胞通道后分析荧光强度 操作步骤",
+    "科研绘图ImageJ/Origin细胞共聚焦断面荧光强度分析拆分细胞通道后分析荧光强度 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

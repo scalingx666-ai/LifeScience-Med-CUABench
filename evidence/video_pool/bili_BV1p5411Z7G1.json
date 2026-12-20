@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1p5411Z7G1",
+ "platform": "bilibili",
+ "platform_id": "BV1p5411Z7G1",
+ "source_url": "https://www.bilibili.com/video/BV1p5411Z7G1/",
+ "title": "BLAST的安装与使用",
+ "channel": "青天漫漫覆长路",
+ "language": "zh",
+ "duration_s": 386.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Debian系统本地BLAST的安装与简单使用。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "BLAST的安装与使用",
+    "Debian系统本地BLAST的安装与简单使用"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 173.7,
+   "frac": 0.45,
+   "lines": [
+    "Debian系统本地BLAST的安装与简单使用",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 385.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "BLAST的安装与使用 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

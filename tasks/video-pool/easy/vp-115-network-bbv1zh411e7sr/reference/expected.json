@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-115-network-bbv1zh411e7sr",
+  "title": "Cytoscape/STRING 网络构建与拓扑整理｜蛋白互作",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「蛋白互作」（https://www.bilibili.com/video/BV1Zh411e7SR/，作者/频道：小恒学术，时长约 857.9s，证据类型：frame_ocr，证据时间点：85.8, 497.6, 772.1s）。\n任务目标：按视频演示在 Cytoscape/STRING GUI 中导入节点边表、调整布局与筛选核心节点，整理拓扑指标并导出交付物。 视频主题：蛋白互作。\n输入位于 /home/cua/data/：\n- `/home/cua/data/network_topology_summary_raw.csv`: 表格（5 行数据；列：Node, Degree, Betweenness, Score, QC_Status）\n- `/home/cua/data/edges.csv`: 表格（5 行数据；列：Node, Degree, Betweenness, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/network_topology_summary_raw.csv`，核对表头（Node, Degree, Betweenness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node` 升序整理。\n2. 启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`partner / transcriptional / activationdomain / 1它并非对所有 / 蛋白质适用`定位视频中演示的菜单、面板或按钮。\n3. 启动 Cytoscape/STRING，导入节点与边列表并检查网络节点数与边数。\n4. 应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。\n5. 使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/network_topology_summary.csv`（CSV，列顺序为 Node, Degree, Betweenness, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/network_topology_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：OFREPORTERGENE / reporterprotein / Degree / Betweenness。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/network_topology_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：OFREPORTERGENE、reporterprotein、Degree、Betweenness。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在 Cytoscape/STRING GUI 中导入节点边表、调整布局与筛选核心节点，整理拓扑指标并导出交付物。 视频主题：蛋白互作。",
+  "steps": [
+    "打开 `/home/cua/data/network_topology_summary_raw.csv`，核对表头（Node, Degree, Betweenness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node` 升序整理。",
+    "启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`partner / transcriptional / activationdomain / 1它并非对所有 / 蛋白质适用`定位视频中演示的菜单、面板或按钮。",
+    "启动 Cytoscape/STRING，导入节点与边列表并检查网络节点数与边数。",
+    "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+    "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/network_topology_summary.csv`（CSV，列顺序为 Node, Degree, Betweenness, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/network_topology_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：OFREPORTERGENE / reporterprotein / Degree / Betweenness。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Cytoscape / STRING + LibreOffice",
+  "category": "network",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1Zh411e7SR",
+    "platform": "bilibili",
+    "platform_id": "BV1Zh411e7SR",
+    "url": "https://www.bilibili.com/video/BV1Zh411e7SR/",
+    "title": "蛋白互作",
+    "channel": "小恒学术",
+    "duration_s": 857.9,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      85.8,
+      497.6,
+      772.1
+    ],
+    "ocr_excerpt": [
+      "t=85.8s: 蛋白互作研究方法 | HANBIO汉恒生物 | 免疫共沉淀Co-immunoprecipitation（Co-IP）",
+      "t=497.6s: 三、荧光共振能量转移 | HANBIO汉恒生物 | 原理： | 荧光基团在某波长的激发光刺激下，产生一个更长波长的发射光 | Fluorescenceexcitation | Fluorescenceemission | R | 200",
+      "t=772.1s: 五、GST-pulldown | HANBIO汉恒生物 | 原理 | 细菌表达的谷胱甘肽s一转移酶（GST）融合蛋白作为探针，与溶液中 | 的特异性搭档蛋自结合，根据谷胱甘肽琼脂糖球珠沉淀GST融合蛋自 | 复合物来确定相互作用的蛋白。 | 蛋白X | GST"
+    ]
+  },
+  "inputs": {
+    "network_topology_summary_raw.csv": "Node,Degree,Betweenness,Score,QC_Status\nOFREPORTERGENE,15,0.533,0.827,pass\nRECOMBINANTGENESENCODI,29,0.433,0.559,review\nreporterprotein,21,0.409,0.778,pass\nNoise45,0,0,0,0\nOFREPORTERGENE,15,0.533,0.827,pass\n",
+    "edges.csv": "Node,Degree,Betweenness,Score,QC_Status\nRECOMBINANTGENESENCODI,29,0.433,0.559,review\nreporterprotein,21,0.409,0.778,pass\nNoise91,0,0,0,0\nOFREPORTERGENE,15,0.533,0.827,pass\nOFREPORTERGENE,15,0.533,0.827,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/network_topology_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Node,Degree,Betweenness,Score,QC_Status",
+        "OFREPORTERGENE,15,0.533,0.827,pass",
+        "RECOMBINANTGENESENCODI,29,0.433,0.559,review",
+        "reporterprotein,21,0.409,0.778,pass"
+      ],
+      "must_contain": [
+        "Node",
+        "Degree",
+        "Betweenness",
+        "Score",
+        "QC_Status",
+        "OFREPORTERGENE",
+        "RECOMBINANTGENESENCODI",
+        "reporterprotein"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Node",
+        "Degree",
+        "Betweenness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Cytoscape/STRING 网络构建与拓扑整理｜蛋白互作",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在 Cytoscape/STRING GUI 中导入节点边表、调整布局与筛选核心节点，整理拓扑指标并导出交付物。 视频主题：蛋白互作。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/network_topology_summary_raw.csv`，核对表头（Node, Degree, Betweenness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node` 升序整理。",
+              "启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`partner / transcriptional / activationdomain / 1它并非对所有 / 蛋白质适用`定位视频中演示的菜单、面板或按钮。",
+              "启动 Cytoscape/STRING，导入节点与边列表并检查网络节点数与边数。",
+              "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+              "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/network_topology_summary.csv`（CSV，列顺序为 Node, Degree, Betweenness, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/network_topology_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：OFREPORTERGENE / reporterprotein / Degree / Betweenness。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "OFREPORTERGENE; reporterprotein; Degree; Betweenness"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Node",
+            "Degree",
+            "Betweenness",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "OFREPORTERGENE",
+            "15",
+            "0.533",
+            "0.827",
+            "pass"
+          ],
+          [
+            "RECOMBINANTGENESENCODI",
+            "29",
+            "0.433",
+            "0.559",
+            "review"
+          ],
+          [
+            "reporterprotein",
+            "21",
+            "0.409",
+            "0.778",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "OFREPORTERGENE",
+        "reporterprotein",
+        "Degree",
+        "Betweenness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Cytoscape/STRING 网络构建与拓扑整理｜蛋白互作",
+      "labels": [
+        "OFREPORTERGENE",
+        "reporterprotein",
+        "Degree",
+        "Betweenness"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "OFREPORTERGENE",
+    "reporterprotein",
+    "Degree",
+    "Betweenness"
+  ],
+  "evidence": {
+    "timestamps": [
+      85.8,
+      497.6,
+      772.1
+    ],
+    "ocr_excerpt": [
+      "t=85.8s: 蛋白互作研究方法 | HANBIO汉恒生物 | 免疫共沉淀Co-immunoprecipitation（Co-IP）",
+      "t=497.6s: 三、荧光共振能量转移 | HANBIO汉恒生物 | 原理： | 荧光基团在某波长的激发光刺激下，产生一个更长波长的发射光 | Fluorescenceexcitation | Fluorescenceemission | R | 200",
+      "t=772.1s: 五、GST-pulldown | HANBIO汉恒生物 | 原理 | 细菌表达的谷胱甘肽s一转移酶（GST）融合蛋白作为探针，与溶液中 | 的特异性搭档蛋自结合，根据谷胱甘肽琼脂糖球珠沉淀GST融合蛋自 | 复合物来确定相互作用的蛋白。 | 蛋白X | GST"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Zh411e7SR",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Zh411e7SR/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Zh411e7SR.json"
+  }
+}

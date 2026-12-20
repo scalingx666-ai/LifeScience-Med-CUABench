@@ -1,0 +1,271 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-250-pathology-bbv1b5crbcebm",
+  "title": "数字化病理切片标注、分割与计数｜Cellpose加强版 — Omnipose",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Cellpose加强版 — Omnipose详解」（https://www.bilibili.com/video/BV1b5CRBCEBm/，作者/频道：思语视觉，时长约 1064.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 478.8, 1063.0s）。\n任务目标：按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Cellpose加强版 — Omnipose详解。\n输入位于 /home/cua/data/：\n- `/home/cua/data/cell_segmentation_summary_raw.csv`: 表格（6 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。\n2. 启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频标题/简介元数据关键词：`Omnipose_是一个通用的图像分割工具 / 细菌相位衬差图像 / 细菌荧光图像 / 秀丽隐杆线虫_C._elegans / Cellpose加强版__Omnipose详`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。\n4. 使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。\n5. 运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Cellpose加强版__Omnipose详 / 细菌相位衬差图像 / Cell_Count / Positive_pct / Omnipose_是一个通用的图像分割工具。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/cell_segmentation_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Cellpose加强版__Omnipose详、细菌相位衬差图像、Cell_Count、Positive_pct、Omnipose_是一个通用的图像分割工具。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Cellpose加强版 — Omnipose详解。",
+  "steps": [
+    "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+    "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频标题/简介元数据关键词：`Omnipose_是一个通用的图像分割工具 / 细菌相位衬差图像 / 细菌荧光图像 / 秀丽隐杆线虫_C._elegans / Cellpose加强版__Omnipose详`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+    "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+    "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Cellpose加强版__Omnipose详 / 细菌相位衬差图像 / Cell_Count / Positive_pct / Omnipose_是一个通用的图像分割工具。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "QuPath / CellProfiler / Cellpose / ilastik + LibreOffice",
+  "category": "pathology",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1b5CRBCEBm",
+    "platform": "bilibili",
+    "platform_id": "BV1b5CRBCEBm",
+    "url": "https://www.bilibili.com/video/BV1b5CRBCEBm/",
+    "title": "Cellpose加强版 — Omnipose详解",
+    "channel": "思语视觉",
+    "duration_s": 1064.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      478.8,
+      1063.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Cellpose加强版 — Omnipose详解 | 本视频主要介绍了Omnipose | Omnipose 是一个通用的图像分割工具",
+      "t=478.8s: 基础： 它建立在另一个知名的分割工具 Cellpose 的基础之上，并进行了多方面的扩展 | 适用范围： 它既可以处理 2D 图像，也可以处理 3D 图像 | 通用性： 它可以用于任何成像模式或细胞形状，只要您使用具有代表性的图像来训练它 | 预训练模型： Omnipose 提供了一些预训练模型，可用于特定类型的图像，包括：",
+      "t=1063.0s: 细菌相位衬差图像 | 细菌荧光图像 | 秀丽隐杆线虫 (C. elegans) | cyto2（这是一个基于 Cellpose 用户提交的非常多样化的数据训练的模型，可以作为训练自己数据集的良好起点）"
+    ]
+  },
+  "inputs": {
+    "cell_segmentation_summary_raw.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nCellpose加强版__Omnipose详,70,58.1,9.3,review\nOmnipose_是一个通用的图像分割工具,150,35.1,39.15,pass\n秀丽隐杆线虫_C._elegans,89,45.8,5.67,pass\n细菌相位衬差图像,112,30.9,88.01,pass\nNoise94,0,0,0,0\nCellpose加强版__Omnipose详,70,58.1,9.3,review\n",
+    "image_metadata.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\n秀丽隐杆线虫_C._elegans,89,45.8,5.67,pass\n细菌相位衬差图像,112,30.9,88.01,pass\nNoise78,0,0,0,0\nCellpose加强版__Omnipose详,70,58.1,9.3,review\nCellpose加强版__Omnipose详,70,58.1,9.3,review\nOmnipose_是一个通用的图像分割工具,150,35.1,39.15,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/cell_segmentation_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status",
+        "Cellpose加强版__Omnipose详,70,58.1,9.3,review",
+        "Omnipose_是一个通用的图像分割工具,150,35.1,39.15,pass",
+        "秀丽隐杆线虫_C._elegans,89,45.8,5.67,pass",
+        "细菌相位衬差图像,112,30.9,88.01,pass"
+      ],
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "Cellpose加强版__Omnipose详",
+        "Omnipose_是一个通用的图像分割工具",
+        "秀丽隐杆线虫_C._elegans"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "CellQuant": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "Cellpose加强版__Omnipose详",
+            "70",
+            "58.1",
+            "9.3",
+            "review"
+          ],
+          [
+            "Omnipose_是一个通用的图像分割工具",
+            "150",
+            "35.1",
+            "39.15",
+            "pass"
+          ],
+          [
+            "秀丽隐杆线虫_C._elegans",
+            "89",
+            "45.8",
+            "5.67",
+            "pass"
+          ],
+          [
+            "细菌相位衬差图像",
+            "112",
+            "30.9",
+            "88.01",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "CellQuant",
+      "chart": false,
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "Cellpose加强版__Omnipose详",
+        "Omnipose_是一个通用的图像分割工具",
+        "秀丽隐杆线虫_C._elegans"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "数字化病理切片标注、分割与计数｜Cellpose加强版 — Omnipose",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：Cellpose加强版 — Omnipose详解。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+              "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频标题/简介元数据关键词：`Omnipose_是一个通用的图像分割工具 / 细菌相位衬差图像 / 细菌荧光图像 / 秀丽隐杆线虫_C._elegans / Cellpose加强版__Omnipose详`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+              "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+              "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Cellpose加强版__Omnipose详 / 细菌相位衬差图像 / Cell_Count / Positive_pct / Omnipose_是一个通用的图像分割工具。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Cellpose加强版__Omnipose详; 细菌相位衬差图像; Cell_Count; Positive_pct; Omnipose_是一个通用的图像分割工具"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "Cellpose加强版__Omnipose详",
+            "70",
+            "58.1",
+            "9.3",
+            "review"
+          ],
+          [
+            "Omnipose_是一个通用的图像分割工具",
+            "150",
+            "35.1",
+            "39.15",
+            "pass"
+          ],
+          [
+            "秀丽隐杆线虫_C._elegans",
+            "89",
+            "45.8",
+            "5.67",
+            "pass"
+          ],
+          [
+            "细菌相位衬差图像",
+            "112",
+            "30.9",
+            "88.01",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Cellpose加强版__Omnipose详",
+        "细菌相位衬差图像",
+        "Cell_Count",
+        "Positive_pct",
+        "Omnipose_是一个通用的图像分割工具"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "数字化病理切片标注、分割与计数｜Cellpose加强版 — Omnipose",
+      "labels": [
+        "Cellpose加强版__Omnipose详",
+        "细菌相位衬差图像",
+        "Cell_Count",
+        "Positive_pct",
+        "Omnipose_是一个通用的图像分割工具"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Cellpose加强版__Omnipose详",
+    "细菌相位衬差图像",
+    "Cell_Count",
+    "Positive_pct",
+    "Omnipose_是一个通用的图像分割工具"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      478.8,
+      1063.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Cellpose加强版 — Omnipose详解 | 本视频主要介绍了Omnipose | Omnipose 是一个通用的图像分割工具",
+      "t=478.8s: 基础： 它建立在另一个知名的分割工具 Cellpose 的基础之上，并进行了多方面的扩展 | 适用范围： 它既可以处理 2D 图像，也可以处理 3D 图像 | 通用性： 它可以用于任何成像模式或细胞形状，只要您使用具有代表性的图像来训练它 | 预训练模型： Omnipose 提供了一些预训练模型，可用于特定类型的图像，包括：",
+      "t=1063.0s: 细菌相位衬差图像 | 细菌荧光图像 | 秀丽隐杆线虫 (C. elegans) | cyto2（这是一个基于 Cellpose 用户提交的非常多样化的数据训练的模型，可以作为训练自己数据集的良好起点）"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1b5CRBCEBm",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1b5CRBCEBm/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1b5CRBCEBm.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1PzePeYEve",
+ "platform": "bilibili",
+ "platform_id": "BV1PzePeYEve",
+ "source_url": "https://www.bilibili.com/video/BV1PzePeYEve/",
+ "title": "自动化细胞核分割与特征分析",
+ "channel": "不要呢称22222",
+ "language": "zh",
+ "duration_s": 274.0,
+ "query": "Cellpose 细胞分割 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:39+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "细胞核分割和分类在医学研究和临床诊断中具有重要意义。精准的细胞核分割能够帮助医生更好地识别和分析细胞核的形态学特征，从而辅助疾病诊断、癌症检测以及药物研发。HoverNet是一种基于深度学习的先进网络模型，能够同时执行细胞核分割与分类任务。除了分割和分类，提取细胞核的特征，如面积、半径和形状等，可以进一步分析细胞核的特性，这在肿瘤研究、病理分析等领域具有现实意义。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "自动化细胞核分割与特征分析",
+    "细胞核分割和分类在医学研究和临床诊断中具有重要意义"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 123.3,
+   "frac": 0.45,
+   "lines": [
+    "细胞核分割和分类在医学研究和临床诊断中具有重要意义",
+    "精准的细胞核分割能够帮助医生更好地识别和分析细胞核的形态学特征，从而辅助疾病诊断、癌症检测以及药物研发"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 273.0,
+   "frac": 0.9,
+   "lines": [
+    "精准的细胞核分割能够帮助医生更好地识别和分析细胞核的形态学特征，从而辅助疾病诊断、癌症检测以及药物研发",
+    "HoverNet是一种基于深度学习的先进网络模型，能够同时执行细胞核分割与分类任务"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

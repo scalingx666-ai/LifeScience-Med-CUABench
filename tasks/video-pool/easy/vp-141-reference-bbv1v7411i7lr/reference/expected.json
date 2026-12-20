@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-141-reference-bbv1v7411i7lr",
+  "title": "题录去重、字段补全与导出清单｜Zotero | 04-如何在Zotero中",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Zotero | 04-如何在Zotero中添加条目」（https://www.bilibili.com/video/BV1V7411i7LR/，作者/频道：Struggle_with_me，时长约 517.7s，证据类型：frame_ocr，证据时间点：41.4, 289.9, 476.3s）。\n任务目标：复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero | 04-如何在Zotero中添加条目。\n输入位于 /home/cua/data/：\n- `/home/cua/data/citation_screening_raw.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`标题 / 创建者年 / 期期刊 / 添加日期 / Aoun_和_A`定位视频中演示的菜单、面板或按钮。\n3. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n4. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n5. 在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Broekhuis / 条目类型手楼 / Journal / Year。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/citation_screening.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Broekhuis、条目类型手楼、Journal、Year。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero | 04-如何在Zotero中添加条目。",
+  "steps": [
+    "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`标题 / 创建者年 / 期期刊 / 添加日期 / Aoun_和_A`定位视频中演示的菜单、面板或按钮。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Broekhuis / 条目类型手楼 / Journal / Year。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1V7411i7LR",
+    "platform": "bilibili",
+    "platform_id": "BV1V7411i7LR",
+    "url": "https://www.bilibili.com/video/BV1V7411i7LR/",
+    "title": "Zotero | 04-如何在Zotero中添加条目",
+    "channel": "Struggle_with_me",
+    "duration_s": 517.7,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      41.4,
+      289.9,
+      476.3
+    ],
+    "ocr_excerpt": [
+      "t=41.4s: Collectwitha click. | Zotero is the only software that automatically senses | research on the web. Need an article from JSTOR or a | preprint from arXiv.org? A news story from the New | York Times or a book from a library? Zotero has you | covered, everywhere.",
+      "t=289.9s: Finder | FleEdtVewGoWindow | Helo | 56%[）MonJan2020.53Q | Zotero | Q所有域&标签 | 我的文库 | 标题",
+      "t=476.3s: O- | Q所有域&标签 | C | 我的文库 | 创建者 | 年页 | 期刊 | 添加日期"
+    ]
+  },
+  "inputs": {
+    "citation_screening_raw.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nNoise78,0,0,0,0\nBroekhuis,53.68,2015,0.766,review\nBroekhuis,53.68,2015,0.766,review\nFoundatio...2018,30.05,2023,0.869,pass\n条目类型手楼,31.19,2015,0.706,review\n",
+    "reference_records.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nFoundatio...2018,30.05,2023,0.869,pass\n条目类型手楼,31.19,2015,0.706,review\nNoise76,0,0,0,0\nBroekhuis,53.68,2015,0.766,review\nBroekhuis,53.68,2015,0.766,review\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/citation_screening.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Citation_Key,Journal,Year,Relevance,QC_Status",
+        "Broekhuis,53.68,2015,0.766,review",
+        "Foundatio...2018,30.05,2023,0.869,pass",
+        "条目类型手楼,31.19,2015,0.706,review"
+      ],
+      "must_contain": [
+        "Citation_Key",
+        "Journal",
+        "Year",
+        "Relevance",
+        "QC_Status",
+        "Broekhuis",
+        "Foundatio...2018",
+        "条目类型手楼"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Citation_Key",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "题录去重、字段补全与导出清单｜Zotero | 04-如何在Zotero中",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero | 04-如何在Zotero中添加条目。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`标题 / 创建者年 / 期期刊 / 添加日期 / Aoun_和_A`定位视频中演示的菜单、面板或按钮。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Broekhuis / 条目类型手楼 / Journal / Year。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Broekhuis; 条目类型手楼; Journal; Year"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Citation_Key",
+            "Journal",
+            "Year",
+            "Relevance",
+            "QC_Status"
+          ],
+          [
+            "Broekhuis",
+            "53.68",
+            "2015",
+            "0.766",
+            "review"
+          ],
+          [
+            "Foundatio...2018",
+            "30.05",
+            "2023",
+            "0.869",
+            "pass"
+          ],
+          [
+            "条目类型手楼",
+            "31.19",
+            "2015",
+            "0.706",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Broekhuis",
+        "条目类型手楼",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "题录去重、字段补全与导出清单｜Zotero | 04-如何在Zotero中",
+      "labels": [
+        "Broekhuis",
+        "条目类型手楼",
+        "Journal",
+        "Year"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Broekhuis",
+    "条目类型手楼",
+    "Journal",
+    "Year"
+  ],
+  "evidence": {
+    "timestamps": [
+      41.4,
+      289.9,
+      476.3
+    ],
+    "ocr_excerpt": [
+      "t=41.4s: Collectwitha click. | Zotero is the only software that automatically senses | research on the web. Need an article from JSTOR or a | preprint from arXiv.org? A news story from the New | York Times or a book from a library? Zotero has you | covered, everywhere.",
+      "t=289.9s: Finder | FleEdtVewGoWindow | Helo | 56%[）MonJan2020.53Q | Zotero | Q所有域&标签 | 我的文库 | 标题",
+      "t=476.3s: O- | Q所有域&标签 | C | 我的文库 | 创建者 | 年页 | 期刊 | 添加日期"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1V7411i7LR",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1V7411i7LR/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1V7411i7LR.json"
+  }
+}

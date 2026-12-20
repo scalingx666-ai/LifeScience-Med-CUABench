@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_vD_ITe2ek90",
+ "platform": "youtube",
+ "platform_id": "vD_ITe2ek90",
+ "source_url": "https://www.youtube.com/watch?v=vD_ITe2ek90",
+ "title": "BioRad CFX96 Touch Real Time PCR",
+ "channel": "The Lab World Group",
+ "language": "en",
+ "duration_s": 275.0,
+ "query": "Bio-Rad CFX Maestro qPCR tutorial",
+ "software": "qpcr",
+ "harvested_at": "2026-12-21T00:37:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "BioRad CFX96 Touch Real Time PCR",
+    "Channel: The Lab World Group",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 123.8,
+   "frac": 0.45,
+   "lines": [
+    "BioRad CFX96 Touch Real Time PCR",
+    "Channel: The Lab World Group",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 274.0,
+   "frac": 0.9,
+   "lines": [
+    "BioRad CFX96 Touch Real Time PCR",
+    "Channel: The Lab World Group",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

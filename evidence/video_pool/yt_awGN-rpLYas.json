@@ -1,0 +1,56 @@
+{
+ "video_id": "yt_awGN-rpLYas",
+ "platform": "youtube",
+ "platform_id": "awGN-rpLYas",
+ "source_url": "https://www.youtube.com/watch?v=awGN-rpLYas",
+ "title": "IGV | RNA-Seq Data Basics | Splice Junction Track, Downsampling",
+ "channel": "IGV",
+ "language": "en",
+ "duration_s": 343.0,
+ "query": "IGV tutorial variant visualization",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:34+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "IGV | RNA-Seq Data Basics | Splice Junction Track, Downsampling",
+    "Channel: IGV",
+    "Search query: IGV tutorial variant visualization",
+    "Software family: genomics",
+    "Language: en",
+    "IGV",
+    "RNA",
+    "Seq Data Basics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 154.3,
+   "frac": 0.45,
+   "lines": [
+    "Splice Junction Track",
+    "Downsampling"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 342.0,
+   "frac": 0.9,
+   "lines": [
+    "IGV | RNA-Seq Data Basics | Splice Junction Track, Downsampling",
+    "Channel: IGV",
+    "Search query: IGV tutorial variant visualization",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

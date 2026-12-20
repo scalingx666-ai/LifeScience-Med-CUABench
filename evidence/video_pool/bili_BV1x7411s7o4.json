@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1x7411s7o4",
+ "platform": "bilibili",
+ "platform_id": "BV1x7411s7o4",
+ "source_url": "https://www.bilibili.com/video/BV1x7411s7o4/",
+ "title": "[autodock vina]redocking 教程part1",
+ "channel": "稻香夫",
+ "language": "zh",
+ "duration_s": 601.0,
+ "query": "AutoDock Vina 教程",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:47:00+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://youtu.be/MxPWaLU8yPI\n本视频在油管上就没有声音，大家将就一下，看一下怎么具体操作的吧。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "[autodock vina]redocking 教程part1",
+    "https://youtu.be/MxPWaLU8yPI"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 270.4,
+   "frac": 0.45,
+   "lines": [
+    "https://youtu.be/MxPWaLU8yPI",
+    "本视频在油管上就没有声音，大家将就一下，看一下怎么具体操作的吧"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 600.0,
+   "frac": 0.9,
+   "lines": [
+    "本视频在油管上就没有声音，大家将就一下，看一下怎么具体操作的吧",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,53 @@
+{
+ "video_id": "bili_BV1dg411e7e2",
+ "platform": "bilibili",
+ "platform_id": "BV1dg411e7e2",
+ "source_url": "https://www.bilibili.com/video/BV1dg411e7e2/",
+ "title": "细胞流式术|流式抗体稀释比例优化|实验技术|biolengend|流式结果解读|荧光强度|流式直方图",
+ "channel": "西分测小师妹",
+ "language": "zh",
+ "duration_s": 161.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "流式检测的抗体优化，可以节约抗体；另外，实际试验过程中，抗体的使用也不是越多越好，尤其是在同一个样品需要染很多抗体的时候。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "细胞流式术|流式抗体稀释比例优化|实验技术|biolengend|流式结果解读|荧光强度|流式直方图",
+    "流式检测的抗体优化，可以节约抗体",
+    "另外，实际试验过程中，抗体的使用也不是越多越好，尤其是在同一个样品需要染很多抗体的时候"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 72.5,
+   "frac": 0.45,
+   "lines": [
+    "细胞流式术",
+    "流式抗体稀释比例优化",
+    "实验技术"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 160.0,
+   "frac": 0.9,
+   "lines": [
+    "biolengend",
+    "流式结果解读",
+    "荧光强度",
+    "流式直方图"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1ZAkrBSEWC",
+ "platform": "bilibili",
+ "platform_id": "BV1ZAkrBSEWC",
+ "source_url": "https://www.bilibili.com/video/BV1ZAkrBSEWC/",
+ "title": "生物学小白不容错过~FIJI Image J软件分析免疫荧光共定位！",
+ "channel": "奇迹柳儿",
+ "language": "zh",
+ "duration_s": 1126.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "这是一期关于使用 FIJI Image J软件分析免疫荧光共定位的视频！~\n内含保姆级步骤讲解~超详细~\n共有两种方法，大家可以根据自己情况选择~\n助力每一个生物学小白！\n\n如果帮到你，也请三连支持欧~",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "生物学小白不容错过~FIJI Image J软件分析免疫荧光共定位！",
+    "这是一期关于使用 FIJI Image J软件分析免疫荧光共定位的视频！~"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 506.7,
+   "frac": 0.45,
+   "lines": [
+    "内含保姆级步骤讲解~超详细~",
+    "共有两种方法，大家可以根据自己情况选择~"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1125.0,
+   "frac": 0.9,
+   "lines": [
+    "助力每一个生物学小白！",
+    "如果帮到你，也请三连支持欧~"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

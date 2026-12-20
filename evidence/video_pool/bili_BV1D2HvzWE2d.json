@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1D2HvzWE2d",
+ "platform": "bilibili",
+ "platform_id": "BV1D2HvzWE2d",
+ "source_url": "https://www.bilibili.com/video/BV1D2HvzWE2d/",
+ "title": "借助PLIP和pymol进行分子对接可视化",
+ "channel": "迪迦奥秃秃曼",
+ "language": "zh",
+ "duration_s": 420.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "autodock不显示氢键的时候可以选择借助plip处理，再导入pymol。pymol版本是3.0，对如何调出操作台以及大蛋白调节透明度后斑驳问题有疑问的可以参考。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "借助PLIP和pymol进行分子对接可视化",
+    "autodock不显示氢键的时候可以选择借助plip处理，再导入pymol"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 189.0,
+   "frac": 0.45,
+   "lines": [
+    "autodock不显示氢键的时候可以选择借助plip处理，再导入pymol",
+    "pymol版本是3.0，对如何调出操作台以及大蛋白调节透明度后斑驳问题有疑问的可以参考"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 419.0,
+   "frac": 0.9,
+   "lines": [
+    "pymol版本是3.0，对如何调出操作台以及大蛋白调节透明度后斑驳问题有疑问的可以参考",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

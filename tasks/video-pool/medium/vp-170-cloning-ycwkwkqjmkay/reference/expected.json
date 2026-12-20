@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-170-cloning-ycwkwkqjmkay",
+  "title": "NCBI/BLAST+MEGA 序列检查与导出｜How to do mutiple sequ",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「How to do mutiple sequence alignment using ClustalW.」（https://www.youtube.com/watch?v=CWkWKQJMKaY，作者/频道：ScholarTech，时长约 166.6s，证据类型：frame_ocr，证据时间点：16.7, 96.6, 149.9s）。\n任务目标：复现视频中的序列导入、比对与进化树/载体查看操作，汇总序列长度、GC 与评分结果。 视频主题：How to do mutiple sequence alignment using ClustalW.。\n输入位于 /home/cua/data/：\n- `/home/cua/data/alignment_metrics_raw.csv`: 表格（6 行数据；列：Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）\n- `/home/cua/data/sequences.fasta`: FASTA 序列文件（2 条序列）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/alignment_metrics_raw.csv`，核对表头（Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sequence` 升序整理。\n2. 启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频 OCR 关键界面/字段：`Books / News / Imeges / National / Centerfor`定位视频中演示的菜单、面板或按钮。\n3. 执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。\n4. 在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。\n5. 构建或显示系统发育树/比对视图，调整分支/标签并记录 bootstrap 或相似度。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/alignment_metrics.csv`（CSV，列顺序为 Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Sequences`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：alif / PRRN / Alignment_Score / Length_bp。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/alignment_metrics.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：alif、PRRN、Alignment_Score、Length_bp。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的序列导入、比对与进化树/载体查看操作，汇总序列长度、GC 与评分结果。 视频主题：How to do mutiple sequence alignment using ClustalW.。",
+  "steps": [
+    "打开 `/home/cua/data/alignment_metrics_raw.csv`，核对表头（Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sequence` 升序整理。",
+    "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频 OCR 关键界面/字段：`Books / News / Imeges / National / Centerfor`定位视频中演示的菜单、面板或按钮。",
+    "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+    "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+    "构建或显示系统发育树/比对视图，调整分支/标签并记录 bootstrap 或相似度。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/alignment_metrics.csv`（CSV，列顺序为 Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Sequences`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：alif / PRRN / Alignment_Score / Length_bp。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice",
+  "category": "cloning",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "yt_CWkWKQJMKaY",
+    "platform": "youtube",
+    "platform_id": "CWkWKQJMKaY",
+    "url": "https://www.youtube.com/watch?v=CWkWKQJMKaY",
+    "title": "How to do mutiple sequence alignment using ClustalW.",
+    "channel": "ScholarTech",
+    "duration_s": 166.6,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      16.7,
+      96.6,
+      149.9
+    ],
+    "ocr_excerpt": [
+      "t=16.7s: MultipleSequenceAlignmentbyCLuSTALW | ETED | MATT | CLUSTALW | PRRN | General Setting Parameterst | OApuRtFormat:CLuStAL | Pairwise Algrmeet:",
+      "t=96.6s: MSTO | 口 | C | Aopi | nload VLC Med. | G | cokd breeze wis bRo. | Tisarius",
+      "t=149.9s: DrarAS - UPSC On. | etTree | irput.fa.final_tree.fa | Phylogram (mi | SON | PNG"
+    ]
+  },
+  "inputs": {
+    "alignment_metrics_raw.csv": "Sequence,Alignment_Score,Length_bp,GC_pct,QC_Status\nNoise26,0,0,0,0\nalif,0.975,1201,39.2,pass\nalif,0.975,1201,39.2,pass\nGap_Penaty3,0.846,281,45.5,pass\nK-buplemord_sibe1,0.939,953,47.7,pass\nPRRN,0.588,1312,37.7,pass\n",
+    "sequences.fasta": ">seq_305 target_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDA\n>seq_306 reference_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDG\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/alignment_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sequence,Alignment_Score,Length_bp,GC_pct,QC_Status",
+        "alif,0.975,1201,39.2,pass",
+        "Gap_Penaty3,0.846,281,45.5,pass",
+        "K-buplemord_sibe1,0.939,953,47.7,pass",
+        "PRRN,0.588,1312,37.7,pass"
+      ],
+      "must_contain": [
+        "Sequence",
+        "Alignment_Score",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "alif",
+        "Gap_Penaty3",
+        "K-buplemord_sibe1"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Sequence",
+        "Alignment_Score",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Sequences": [
+          [
+            "Sequence",
+            "Alignment_Score",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "alif",
+            "0.975",
+            "1201",
+            "39.2",
+            "pass"
+          ],
+          [
+            "Gap_Penaty3",
+            "0.846",
+            "281",
+            "45.5",
+            "pass"
+          ],
+          [
+            "K-buplemord_sibe1",
+            "0.939",
+            "953",
+            "47.7",
+            "pass"
+          ],
+          [
+            "PRRN",
+            "0.588",
+            "1312",
+            "37.7",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Sequences",
+      "chart": false,
+      "must_contain": [
+        "Sequence",
+        "Alignment_Score",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "alif",
+        "Gap_Penaty3",
+        "K-buplemord_sibe1"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "NCBI/BLAST+MEGA 序列检查与导出｜How to do mutiple sequ",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的序列导入、比对与进化树/载体查看操作，汇总序列长度、GC 与评分结果。 视频主题：How to do mutiple sequence alignment using ClustalW.。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/alignment_metrics_raw.csv`，核对表头（Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sequence` 升序整理。",
+              "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频 OCR 关键界面/字段：`Books / News / Imeges / National / Centerfor`定位视频中演示的菜单、面板或按钮。",
+              "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+              "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+              "构建或显示系统发育树/比对视图，调整分支/标签并记录 bootstrap 或相似度。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/alignment_metrics.csv`（CSV，列顺序为 Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Sequences`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：alif / PRRN / Alignment_Score / Length_bp。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "alif; PRRN; Alignment_Score; Length_bp"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sequence",
+            "Alignment_Score",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "alif",
+            "0.975",
+            "1201",
+            "39.2",
+            "pass"
+          ],
+          [
+            "Gap_Penaty3",
+            "0.846",
+            "281",
+            "45.5",
+            "pass"
+          ],
+          [
+            "K-buplemord_sibe1",
+            "0.939",
+            "953",
+            "47.7",
+            "pass"
+          ],
+          [
+            "PRRN",
+            "0.588",
+            "1312",
+            "37.7",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "alif",
+        "PRRN",
+        "Alignment_Score",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "NCBI/BLAST+MEGA 序列检查与导出｜How to do mutiple sequ",
+      "labels": [
+        "alif",
+        "PRRN",
+        "Alignment_Score",
+        "Length_bp"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "alif",
+    "PRRN",
+    "Alignment_Score",
+    "Length_bp"
+  ],
+  "evidence": {
+    "timestamps": [
+      16.7,
+      96.6,
+      149.9
+    ],
+    "ocr_excerpt": [
+      "t=16.7s: MultipleSequenceAlignmentbyCLuSTALW | ETED | MATT | CLUSTALW | PRRN | General Setting Parameterst | OApuRtFormat:CLuStAL | Pairwise Algrmeet:",
+      "t=96.6s: MSTO | 口 | C | Aopi | nload VLC Med. | G | cokd breeze wis bRo. | Tisarius",
+      "t=149.9s: DrarAS - UPSC On. | etTree | irput.fa.final_tree.fa | Phylogram (mi | SON | PNG"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_CWkWKQJMKaY",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=CWkWKQJMKaY",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_CWkWKQJMKaY.json"
+  }
+}

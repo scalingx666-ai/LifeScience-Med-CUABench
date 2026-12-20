@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_8-IPJqXYQ3Q",
+ "platform": "youtube",
+ "platform_id": "8-IPJqXYQ3Q",
+ "source_url": "https://www.youtube.com/watch?v=8-IPJqXYQ3Q",
+ "title": "STRING: protein-protein interactions overview",
+ "channel": "JSU Bioinformatics",
+ "language": "en",
+ "duration_s": 571.0,
+ "query": "STRING database tutorial protein interaction",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:34:57+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "STRING: protein-protein interactions overview",
+    "Channel: JSU Bioinformatics",
+    "Search query: STRING database tutorial protein interaction",
+    "Software family: network",
+    "Language: en",
+    "STRING",
+    "protein",
+    "protein interactions overview"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 256.9,
+   "frac": 0.45,
+   "lines": [
+    "STRING: protein-protein interactions overview",
+    "Channel: JSU Bioinformatics",
+    "Search query: STRING database tutorial protein interaction",
+    "Software family: network"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 570.0,
+   "frac": 0.9,
+   "lines": [
+    "STRING: protein-protein interactions overview",
+    "Channel: JSU Bioinformatics",
+    "Search query: STRING database tutorial protein interaction",
+    "Software family: network"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-21T03:21:33+0800",
+  "n_authored_specs": 500,
+  "n_compiled_tasks": 500,
+  "n_failures": 0,
+  "difficulty": {
+    "easy": 166,
+    "medium": 168,
+    "hard": 166
+  },
+  "platform": {
+    "bilibili": 440,
+    "youtube": 60
+  },
+  "category": {
+    "cloning": 49,
+    "data": 2,
+    "database": 7,
+    "figure": 9,
+    "flow": 26,
+    "genomics": 22,
+    "imagej": 98,
+    "network": 26,
+    "qpcr": 8,
+    "reference": 23,
+    "statistics": 66,
+    "imaging": 12,
+    "pathology": 27,
+    "structural": 59,
+    "docking": 25,
+    "omics": 41
+  },
+  "n_unique_source_videos": 500,
+  "n_videos_in_evidence_dir": 701,
+  "failures": []
+}

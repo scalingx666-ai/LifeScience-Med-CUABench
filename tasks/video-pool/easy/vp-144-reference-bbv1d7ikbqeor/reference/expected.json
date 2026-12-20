@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-144-reference-bbv1d7ikbqeor",
+  "title": "题录去重、字段补全与导出清单｜Zotero文献管理教程",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Zotero文献管理教程」（https://www.bilibili.com/video/BV1d7ikBqEoR/，作者/频道：天边的离人，时长约 1122.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 504.9, 1121.0s）。\n任务目标：复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero文献管理教程。\n输入位于 /home/cua/data/：\n- `/home/cua/data/citation_screening_raw.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`主要内容 / 引言为什么选择_Zotero / 关键词Zotero免费开源中文友好文献管理 / 安装与基础设置 / 文献导入网页抓取与_PDF_关联`定位视频中演示的菜单、面板或按钮。\n3. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n4. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n5. 在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：主要内容 / 高效组织文献分类去重与字段管理 / Journal / Year。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/citation_screening.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：主要内容、高效组织文献分类去重与字段管理、Journal、Year。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero文献管理教程。",
+  "steps": [
+    "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`主要内容 / 引言为什么选择_Zotero / 关键词Zotero免费开源中文友好文献管理 / 安装与基础设置 / 文献导入网页抓取与_PDF_关联`定位视频中演示的菜单、面板或按钮。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：主要内容 / 高效组织文献分类去重与字段管理 / Journal / Year。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1d7ikBqEoR",
+    "platform": "bilibili",
+    "platform_id": "BV1d7ikBqEoR",
+    "url": "https://www.bilibili.com/video/BV1d7ikBqEoR/",
+    "title": "Zotero文献管理教程",
+    "channel": "天边的离人",
+    "duration_s": 1122.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      504.9,
+      1121.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Zotero文献管理教程 | 各位B站的小伙伴大家好，我是天边的离人 | 本期视频向大家分享一下如何使用 Zotero 对参考文献进行高效管理，并在论文中一键插入引用和参考文献列表 | 我之所以选择 Zotero，是因为它免费、开源、功能强大 | 那我们就开始吧！ | 主要内容： | 引言：为什么选择 Zotero？ | 关键词：Zotero、免费开源、中文友好、文献管理",
+      "t=504.9s: 关键词：安装 Zotero、Zotero Connector、浏览器插件、界面介绍 | 文献导入：网页抓取与 PDF 关联 | 关键词：网页抓取、Zotero 图标识别、自动导入、PDF 下载、手动关联 | 在 Word 中插入引用与参考文献 | 关键词：Word 插件、插入引文、参考文献列表、多重引用、经典视图 | 引文格式管理（含中文国标 GB/T 7714） | 关键词：引用样式、GB/T 7714、中文期刊、样式安装、格式切换 | Translator 脚本更新（中英文支持）",
+      "t=1121.0s: 高效组织文献：分类、去重与字段管理 | 关键词：分类文件夹、重复检测、手动添加、作者格式、列显示设置 | 特殊格式处理（斜体、下标等） | 关键词：HTML 标签、斜体、下标、标题格式、自动渲染 | 智能语言识别：“et al.” vs “等” | 关键词：语言字段、自动切换、批量脚本、JavaScript、en/zh | 软件和插件下载地址：https://www.zotero.org/download | Zotero translator：https://github.com/zotero/translato"
+    ]
+  },
+  "inputs": {
+    "citation_screening_raw.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\n关键词引用样式GB,62.7,2017,0.882,pass\n高效组织文献分类去重与字段管理,19.76,2025,0.885,pass\nNoise96,0,0,0,0\n主要内容,7.18,2022,0.871,pass\n主要内容,7.18,2022,0.871,pass\n",
+    "reference_records.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\n高效组织文献分类去重与字段管理,19.76,2025,0.885,pass\nNoise22,0,0,0,0\n主要内容,7.18,2022,0.871,pass\n主要内容,7.18,2022,0.871,pass\n关键词引用样式GB,62.7,2017,0.882,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/citation_screening.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Citation_Key,Journal,Year,Relevance,QC_Status",
+        "主要内容,7.18,2022,0.871,pass",
+        "关键词引用样式GB,62.7,2017,0.882,pass",
+        "高效组织文献分类去重与字段管理,19.76,2025,0.885,pass"
+      ],
+      "must_contain": [
+        "Citation_Key",
+        "Journal",
+        "Year",
+        "Relevance",
+        "QC_Status",
+        "主要内容",
+        "关键词引用样式GB",
+        "高效组织文献分类去重与字段管理"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Citation_Key",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "题录去重、字段补全与导出清单｜Zotero文献管理教程",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero文献管理教程。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`主要内容 / 引言为什么选择_Zotero / 关键词Zotero免费开源中文友好文献管理 / 安装与基础设置 / 文献导入网页抓取与_PDF_关联`定位视频中演示的菜单、面板或按钮。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：主要内容 / 高效组织文献分类去重与字段管理 / Journal / Year。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "主要内容; 高效组织文献分类去重与字段管理; Journal; Year"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Citation_Key",
+            "Journal",
+            "Year",
+            "Relevance",
+            "QC_Status"
+          ],
+          [
+            "主要内容",
+            "7.18",
+            "2022",
+            "0.871",
+            "pass"
+          ],
+          [
+            "关键词引用样式GB",
+            "62.7",
+            "2017",
+            "0.882",
+            "pass"
+          ],
+          [
+            "高效组织文献分类去重与字段管理",
+            "19.76",
+            "2025",
+            "0.885",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "主要内容",
+        "高效组织文献分类去重与字段管理",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "题录去重、字段补全与导出清单｜Zotero文献管理教程",
+      "labels": [
+        "主要内容",
+        "高效组织文献分类去重与字段管理",
+        "Journal",
+        "Year"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "主要内容",
+    "高效组织文献分类去重与字段管理",
+    "Journal",
+    "Year"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      504.9,
+      1121.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Zotero文献管理教程 | 各位B站的小伙伴大家好，我是天边的离人 | 本期视频向大家分享一下如何使用 Zotero 对参考文献进行高效管理，并在论文中一键插入引用和参考文献列表 | 我之所以选择 Zotero，是因为它免费、开源、功能强大 | 那我们就开始吧！ | 主要内容： | 引言：为什么选择 Zotero？ | 关键词：Zotero、免费开源、中文友好、文献管理",
+      "t=504.9s: 关键词：安装 Zotero、Zotero Connector、浏览器插件、界面介绍 | 文献导入：网页抓取与 PDF 关联 | 关键词：网页抓取、Zotero 图标识别、自动导入、PDF 下载、手动关联 | 在 Word 中插入引用与参考文献 | 关键词：Word 插件、插入引文、参考文献列表、多重引用、经典视图 | 引文格式管理（含中文国标 GB/T 7714） | 关键词：引用样式、GB/T 7714、中文期刊、样式安装、格式切换 | Translator 脚本更新（中英文支持）",
+      "t=1121.0s: 高效组织文献：分类、去重与字段管理 | 关键词：分类文件夹、重复检测、手动添加、作者格式、列显示设置 | 特殊格式处理（斜体、下标等） | 关键词：HTML 标签、斜体、下标、标题格式、自动渲染 | 智能语言识别：“et al.” vs “等” | 关键词：语言字段、自动切换、批量脚本、JavaScript、en/zh | 软件和插件下载地址：https://www.zotero.org/download | Zotero translator：https://github.com/zotero/translato"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1d7ikBqEoR",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1d7ikBqEoR/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1d7ikBqEoR.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1st4y1u7qP",
+ "platform": "bilibili",
+ "platform_id": "BV1st4y1u7qP",
+ "source_url": "https://www.bilibili.com/video/BV1st4y1u7qP/",
+ "title": "沉浸式演示向NCBI提交ITS序列",
+ "channel": "新农人-自然资源",
+ "language": "zh",
+ "duration_s": 787.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "演示如何向NCBI提交ITS序列，其他序列提交可以参考。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "沉浸式演示向NCBI提交ITS序列",
+    "演示如何向NCBI提交ITS序列，其他序列提交可以参考"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 354.2,
+   "frac": 0.45,
+   "lines": [
+    "演示如何向NCBI提交ITS序列，其他序列提交可以参考",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 786.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "沉浸式演示向NCBI提交ITS序列 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-018-database-bbv1ts411e7mb",
+  "title": "UniProt/NCBI/PDB 数据库检索与条目核对｜蛋白数据库uniprot intro",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「蛋白数据库uniprot intro」（https://www.bilibili.com/video/BV1ts411E7MB/，作者/频道：未知，时长约 100.6s，证据类型：frame_ocr，证据时间点：12.1, 64.4, 88.6s）。\n任务目标：按视频演示在数据库网页或客户端检索目标条目、筛选字段并核对 accession，整理记录表并输出 ODS、报告和 PNG 图。 视频主题：蛋白数据库uniprot intro。\n输入位于 /home/cua/data/：\n- `/home/cua/data/database_records_raw.csv`: 表格（5 行数据；列：Accession, Entry_Name, Organism, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Accession, Entry_Name, Organism, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/database_records_raw.csv`，核对表头（Accession, Entry_Name, Organism, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Accession` 升序整理。\n2. 启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`News_archive / Gettingstarted / UniProtdata / Proteinspotlight / UniProt`定位视频中演示的菜单、面板或按钮。\n3. 打开 UniProt/NCBI/Ensembl/PDB，输入视频演示的检索关键词并查看结果列表。\n4. 使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。\n5. 进入目标条目详情页，记录推荐名称、基因、物种与关键字段。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/database_records.csv`（CSV，列顺序为 Accession, Entry_Name, Organism, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/database_records_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FEED / UniProtKB / Entry_Name / Organism。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/database_records.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：FEED、UniProtKB、Entry_Name、Organism。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在数据库网页或客户端检索目标条目、筛选字段并核对 accession，整理记录表并输出 ODS、报告和 PNG 图。 视频主题：蛋白数据库uniprot intro。",
+  "steps": [
+    "打开 `/home/cua/data/database_records_raw.csv`，核对表头（Accession, Entry_Name, Organism, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Accession` 升序整理。",
+    "启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`News_archive / Gettingstarted / UniProtdata / Proteinspotlight / UniProt`定位视频中演示的菜单、面板或按钮。",
+    "打开 UniProt/NCBI/Ensembl/PDB，输入视频演示的检索关键词并查看结果列表。",
+    "使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。",
+    "进入目标条目详情页，记录推荐名称、基因、物种与关键字段。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/database_records.csv`（CSV，列顺序为 Accession, Entry_Name, Organism, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/database_records_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FEED / UniProtKB / Entry_Name / Organism。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "UniProt / NCBI / Ensembl / PDB + LibreOffice",
+  "category": "database",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1ts411E7MB",
+    "platform": "bilibili",
+    "platform_id": "BV1ts411E7MB",
+    "url": "https://www.bilibili.com/video/BV1ts411E7MB/",
+    "title": "蛋白数据库uniprot intro",
+    "channel": "",
+    "duration_s": 100.6,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      12.1,
+      64.4,
+      88.6
+    ],
+    "ocr_excerpt": [
+      "t=12.1s: UniProt | ApowerREA | UniPro | BLAST Align Upload lists | Help Contact | The mission of UniProt is to provide the scientific community with a comprehensive,high-quality and freely accessible resource of protein | sequence and functional information. | FEED",
+      "t=64.4s: ApowerREC | BETA | UniProt | UniRef | BLAST | Align | Upload lists | Findregionsoflocal similaritybetween",
+      "t=88.6s: News | ApowerREC | UniParc | Proteomes | f | Anoldunwantedguestbeingshownthe | usters | Sequence archive"
+    ]
+  },
+  "inputs": {
+    "database_records_raw.csv": "Accession,Entry_Name,Organism,Score,QC_Status\nUniProtKB,3.75,19.03,0.886,review\nNoise72,0,0,0,0\nFEED,55.82,71.85,0.655,pass\nFEED,55.82,71.85,0.655,pass\nUniProtdata,88.38,11.41,0.934,pass\n",
+    "reference_records.csv": "Accession,Entry_Name,Organism,Score,QC_Status\nFEED,55.82,71.85,0.655,pass\nUniProtdata,88.38,11.41,0.934,pass\nUniProtKB,3.75,19.03,0.886,review\nNoise30,0,0,0,0\nFEED,55.82,71.85,0.655,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/database_records.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Accession,Entry_Name,Organism,Score,QC_Status",
+        "FEED,55.82,71.85,0.655,pass",
+        "UniProtdata,88.38,11.41,0.934,pass",
+        "UniProtKB,3.75,19.03,0.886,review"
+      ],
+      "must_contain": [
+        "Accession",
+        "Entry_Name",
+        "Organism",
+        "Score",
+        "QC_Status",
+        "FEED",
+        "UniProtdata",
+        "UniProtKB"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Accession",
+        "Entry_Name",
+        "Organism"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "UniProt/NCBI/PDB 数据库检索与条目核对｜蛋白数据库uniprot intro",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在数据库网页或客户端检索目标条目、筛选字段并核对 accession，整理记录表并输出 ODS、报告和 PNG 图。 视频主题：蛋白数据库uniprot intro。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/database_records_raw.csv`，核对表头（Accession, Entry_Name, Organism, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Accession` 升序整理。",
+              "启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`News_archive / Gettingstarted / UniProtdata / Proteinspotlight / UniProt`定位视频中演示的菜单、面板或按钮。",
+              "打开 UniProt/NCBI/Ensembl/PDB，输入视频演示的检索关键词并查看结果列表。",
+              "使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。",
+              "进入目标条目详情页，记录推荐名称、基因、物种与关键字段。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/database_records.csv`（CSV，列顺序为 Accession, Entry_Name, Organism, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/database_records_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FEED / UniProtKB / Entry_Name / Organism。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "FEED; UniProtKB; Entry_Name; Organism"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Accession",
+            "Entry_Name",
+            "Organism",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "FEED",
+            "55.82",
+            "71.85",
+            "0.655",
+            "pass"
+          ],
+          [
+            "UniProtdata",
+            "88.38",
+            "11.41",
+            "0.934",
+            "pass"
+          ],
+          [
+            "UniProtKB",
+            "3.75",
+            "19.03",
+            "0.886",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "FEED",
+        "UniProtKB",
+        "Entry_Name",
+        "Organism"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "UniProt/NCBI/PDB 数据库检索与条目核对｜蛋白数据库uniprot intro",
+      "labels": [
+        "FEED",
+        "UniProtKB",
+        "Entry_Name",
+        "Organism"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "FEED",
+    "UniProtKB",
+    "Entry_Name",
+    "Organism"
+  ],
+  "evidence": {
+    "timestamps": [
+      12.1,
+      64.4,
+      88.6
+    ],
+    "ocr_excerpt": [
+      "t=12.1s: UniProt | ApowerREA | UniPro | BLAST Align Upload lists | Help Contact | The mission of UniProt is to provide the scientific community with a comprehensive,high-quality and freely accessible resource of protein | sequence and functional information. | FEED",
+      "t=64.4s: ApowerREC | BETA | UniProt | UniRef | BLAST | Align | Upload lists | Findregionsoflocal similaritybetween",
+      "t=88.6s: News | ApowerREC | UniParc | Proteomes | f | Anoldunwantedguestbeingshownthe | usters | Sequence archive"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1ts411E7MB",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1ts411E7MB/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1ts411E7MB.json"
+  }
+}

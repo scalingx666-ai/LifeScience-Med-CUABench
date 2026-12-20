@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV14Lf8YHEQ4",
+ "platform": "bilibili",
+ "platform_id": "BV14Lf8YHEQ4",
+ "source_url": "https://www.bilibili.com/video/BV14Lf8YHEQ4/",
+ "title": "Autodock分子对接—Mac版—Meeko和ADFR工具包安装",
+ "channel": "小熊不吃呆头鹅",
+ "language": "zh",
+ "duration_s": 557.0,
+ "query": "AutoDock Vina 教程",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:47:00+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Autodock分子对接—Mac版—Meeko和ADFR工具包安装",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 250.7,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "Autodock分子对接—Mac版—Meeko和ADFR工具包安装 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 556.0,
+   "frac": 0.9,
+   "lines": [
+    "Autodock分子对接—Mac版—Meeko和ADFR工具包安装 操作步骤",
+    "Autodock分子对接—Mac版—Meeko和ADFR工具包安装 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

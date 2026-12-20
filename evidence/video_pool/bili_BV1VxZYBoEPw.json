@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1VxZYBoEPw",
+ "platform": "bilibili",
+ "platform_id": "BV1VxZYBoEPw",
+ "source_url": "https://www.bilibili.com/video/BV1VxZYBoEPw/",
+ "title": "网络药理学——4.“药物-疾病-靶点”网络的构建",
+ "channel": "鸭胗呀",
+ "language": "zh",
+ "duration_s": 990.0,
+ "query": "Cytoscape 教程 网络",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:47:20+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "使用Cytoscape软件构建“药对-单病-靶点”网络",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "网络药理学——4.“药物-疾病-靶点”网络的构建",
+    "使用Cytoscape软件构建“药对-单病-靶点”网络"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 445.5,
+   "frac": 0.45,
+   "lines": [
+    "使用Cytoscape软件构建“药对-单病-靶点”网络",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 989.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "网络药理学——4.“药物-疾病-靶点”网络的构建 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

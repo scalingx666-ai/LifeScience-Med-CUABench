@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_XXDksmBWl5A",
+ "platform": "youtube",
+ "platform_id": "XXDksmBWl5A",
+ "source_url": "https://www.youtube.com/watch?v=XXDksmBWl5A",
+ "title": "Measuring Intensity on ImageJ",
+ "channel": "Ruby Perez",
+ "language": "en",
+ "duration_s": 186.0,
+ "query": "ImageJ tutorial fluorescence intensity analysis",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:32:34+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Measuring Intensity on ImageJ",
+    "Channel: Ruby Perez",
+    "Search query: ImageJ tutorial fluorescence intensity analysis",
+    "Software family: imagej",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 83.7,
+   "frac": 0.45,
+   "lines": [
+    "Measuring Intensity on ImageJ",
+    "Channel: Ruby Perez",
+    "Search query: ImageJ tutorial fluorescence intensity analysis",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 185.0,
+   "frac": 0.9,
+   "lines": [
+    "Measuring Intensity on ImageJ",
+    "Channel: Ruby Perez",
+    "Search query: ImageJ tutorial fluorescence intensity analysis",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

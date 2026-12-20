@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1x7411s7H7",
+ "platform": "bilibili",
+ "platform_id": "BV1x7411s7H7",
+ "source_url": "https://www.bilibili.com/video/BV1x7411s7H7/",
+ "title": "[autodock vina]redocking 教程part2",
+ "channel": "稻香夫",
+ "language": "zh",
+ "duration_s": 294.0,
+ "query": "AutoDock Vina 教程",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:47:00+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://youtu.be/3bAqxl1MEiI\n欢迎学习该软件的同学们相互交流",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "[autodock vina]redocking 教程part2",
+    "https://youtu.be/3bAqxl1MEiI"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 132.3,
+   "frac": 0.45,
+   "lines": [
+    "https://youtu.be/3bAqxl1MEiI",
+    "欢迎学习该软件的同学们相互交流"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 293.0,
+   "frac": 0.9,
+   "lines": [
+    "欢迎学习该软件的同学们相互交流",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

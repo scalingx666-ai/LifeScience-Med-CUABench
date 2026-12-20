@@ -1,0 +1,54 @@
+{
+ "video_id": "bili_BV1q9QABeEh5",
+ "platform": "bilibili",
+ "platform_id": "BV1q9QABeEh5",
+ "source_url": "https://www.bilibili.com/video/BV1q9QABeEh5/",
+ "title": "79（附代码）基于普通转录组bulk的转录因子活性预测分析，零基础可学，带你零基础学生信~",
+ "channel": "不太会生信哥",
+ "language": "zh",
+ "duration_s": 908.0,
+ "query": "RStudio 转录组 分析",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:48:05+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "本视频教程教大家如何对普通转录组bulk数据进行转录因子活性预测分析\n该分析能够帮助大家基于表达矩阵和分组文件，探讨哪些转录因子的活性最大，以及实验组或者说疾病组，相对于对照组来说，哪些转录因子被激活了，哪些转录因子被抑制了。也能够帮助大家探讨某个转录因子跟靶基因之间的调控关系如何等等。相信大家看完之后会对大家有新的帮助，谢谢大家\n全程干货，0基础可学，如果有用，欢迎大家在评论区留个言点个赞~~\n获取代码方式可看up主页介绍或者视频开头ppt介绍噢~~~",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "79（附代码）基于普通转录组bulk的转录因子活性预测分析，零基础可学，带你零基础学生信~",
+    "本视频教程教大家如何对普通转录组bulk数据进行转录因子活性预测分析",
+    "也能够帮助大家探讨某个转录因子跟靶基因之间的调控关系如何等等"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 408.6,
+   "frac": 0.45,
+   "lines": [
+    "相信大家看完之后会对大家有新的帮助，谢谢大家",
+    "全程干货，0基础可学，如果有用，欢迎大家在评论区留个言点个赞~~",
+    "获取代码方式可看up主页介绍或者视频开头ppt介绍噢~~~",
+    "79"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 907.0,
+   "frac": 0.9,
+   "lines": [
+    "附代码",
+    "基于普通转录组bulk的转录因子活性预测分析",
+    "零基础可学",
+    "带你零基础学生信~"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

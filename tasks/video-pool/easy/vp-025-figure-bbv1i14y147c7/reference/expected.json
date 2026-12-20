@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-025-figure-bbv1i14y147c7",
+  "title": "GIMP/Inkscape 图件清理与面板组合｜研途指南:科研绘图 SCI绘图不过如此",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「研途指南:科研绘图 SCI绘图不过如此」（https://www.bilibili.com/video/BV1i14y147c7/，作者/频道：stupidman1，时长约 841.2s，证据类型：frame_ocr，证据时间点：67.3, 471.1, 773.9s）。\n任务目标：复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：研途指南:科研绘图 SCI绘图不过如此。\n输入位于 /home/cua/data/：\n- `/home/cua/data/export_checks_raw.csv`: 表格（5 行数据；列：Figure, Layers, Width_px, DPI, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Figure, Layers, Width_px, DPI, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。\n2. 启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`查找功能文档内容 / 未同步分享 / 手型 / 划词翻译 / 申AQ`定位视频中演示的菜单、面板或按钮。\n3. 建立图层/分组，调整缩放、对齐与面板间距。\n4. 添加文字标签、箭头/比例尺与统一字体颜色。\n5. 在导出对话框中设置 DPI、尺寸与背景，检查预览。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 视频画面中出现的文件名/标识：`缺血再灌注2.png`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：accumulation / Stress_Protein / Layers / Width_px。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/export_checks.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：accumulation、Stress_Protein、Layers、Width_px。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：研途指南:科研绘图 SCI绘图不过如此。",
+  "steps": [
+    "打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。",
+    "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`查找功能文档内容 / 未同步分享 / 手型 / 划词翻译 / 申AQ`定位视频中演示的菜单、面板或按钮。",
+    "建立图层/分组，调整缩放、对齐与面板间距。",
+    "添加文字标签、箭头/比例尺与统一字体颜色。",
+    "在导出对话框中设置 DPI、尺寸与背景，检查预览。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 视频画面中出现的文件名/标识：`缺血再灌注2.png`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：accumulation / Stress_Protein / Layers / Width_px。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GIMP / Inkscape + LibreOffice",
+  "category": "figure",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1i14y147c7",
+    "platform": "bilibili",
+    "platform_id": "BV1i14y147c7",
+    "url": "https://www.bilibili.com/video/BV1i14y147c7/",
+    "title": "研途指南:科研绘图 SCI绘图不过如此",
+    "channel": "stupidman1",
+    "duration_s": 841.2,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      67.3,
+      471.1,
+      773.9
+    ],
+    "ocr_excerpt": [
+      "t=67.3s: 首页 | 2 | 科 | 2 | 2 | + | 回品 | 一",
+      "t=471.1s: 口 | MedPeer- | 我的插图-X | 我的插图- | X | 缺血再灌注X | 心肌缺血用X | 我的插图禾",
+      "t=773.9s: 51用 | 审阅 | 图 | 草节 | 开发工具 | 会员专 | Q直找命令、搜索模板 | 来同步协作分享"
+    ]
+  },
+  "inputs": {
+    "export_checks_raw.csv": "Figure,Layers,Width_px,DPI,QC_Status\naccumulation,48.47,852,600,pass\naccumulation,48.47,852,600,pass\nMAPK,40.57,640,600,pass\nStress_Protein,69.56,852,600,pass\nNoise59,0,0,0,0\n",
+    "source_records.csv": "Figure,Layers,Width_px,DPI,QC_Status\nMAPK,40.57,640,600,pass\nStress_Protein,69.56,852,600,pass\nNoise66,0,0,0,0\naccumulation,48.47,852,600,pass\naccumulation,48.47,852,600,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/export_checks.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Figure,Layers,Width_px,DPI,QC_Status",
+        "accumulation,48.47,852,600,pass",
+        "MAPK,40.57,640,600,pass",
+        "Stress_Protein,69.56,852,600,pass"
+      ],
+      "must_contain": [
+        "Figure",
+        "Layers",
+        "Width_px",
+        "DPI",
+        "QC_Status",
+        "accumulation",
+        "MAPK",
+        "Stress_Protein"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Figure",
+        "Layers",
+        "Width_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "GIMP/Inkscape 图件清理与面板组合｜研途指南:科研绘图 SCI绘图不过如此",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：研途指南:科研绘图 SCI绘图不过如此。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。",
+              "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`查找功能文档内容 / 未同步分享 / 手型 / 划词翻译 / 申AQ`定位视频中演示的菜单、面板或按钮。",
+              "建立图层/分组，调整缩放、对齐与面板间距。",
+              "添加文字标签、箭头/比例尺与统一字体颜色。",
+              "在导出对话框中设置 DPI、尺寸与背景，检查预览。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 视频画面中出现的文件名/标识：`缺血再灌注2.png`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：accumulation / Stress_Protein / Layers / Width_px。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "accumulation; Stress_Protein; Layers; Width_px"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Figure",
+            "Layers",
+            "Width_px",
+            "DPI",
+            "QC_Status"
+          ],
+          [
+            "accumulation",
+            "48.47",
+            "852",
+            "600",
+            "pass"
+          ],
+          [
+            "MAPK",
+            "40.57",
+            "640",
+            "600",
+            "pass"
+          ],
+          [
+            "Stress_Protein",
+            "69.56",
+            "852",
+            "600",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "accumulation",
+        "Stress_Protein",
+        "Layers",
+        "Width_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "GIMP/Inkscape 图件清理与面板组合｜研途指南:科研绘图 SCI绘图不过如此",
+      "labels": [
+        "accumulation",
+        "Stress_Protein",
+        "Layers",
+        "Width_px"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "accumulation",
+    "Stress_Protein",
+    "Layers",
+    "Width_px"
+  ],
+  "evidence": {
+    "timestamps": [
+      67.3,
+      471.1,
+      773.9
+    ],
+    "ocr_excerpt": [
+      "t=67.3s: 首页 | 2 | 科 | 2 | 2 | + | 回品 | 一",
+      "t=471.1s: 口 | MedPeer- | 我的插图-X | 我的插图- | X | 缺血再灌注X | 心肌缺血用X | 我的插图禾",
+      "t=773.9s: 51用 | 审阅 | 图 | 草节 | 开发工具 | 会员专 | Q直找命令、搜索模板 | 来同步协作分享"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1i14y147c7",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1i14y147c7/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1i14y147c7.json"
+  }
+}

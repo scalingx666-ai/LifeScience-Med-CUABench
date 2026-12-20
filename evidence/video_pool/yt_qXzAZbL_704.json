@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_qXzAZbL_704",
+ "platform": "youtube",
+ "platform_id": "qXzAZbL_704",
+ "source_url": "https://www.youtube.com/watch?v=qXzAZbL_704",
+ "title": "Quantitative analysis of Wound Healing, Cell Migration or Scratch Assay using ImageJ Software",
+ "channel": "nrtTAYE",
+ "language": "en",
+ "duration_s": 496.0,
+ "query": "ImageJ wound healing assay analysis",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:32:54+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Quantitative analysis of Wound Healing, Cell Migration or Scratch Assay using ImageJ Software",
+    "Channel: nrtTAYE",
+    "Search query: ImageJ wound healing assay analysis",
+    "Software family: imagej",
+    "Language: en",
+    "Quantitative analysis of Wound Healing",
+    "Cell Migration or Scratch Assay using ImageJ Software"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 223.2,
+   "frac": 0.45,
+   "lines": [
+    "Quantitative analysis of Wound Healing, Cell Migration or Scratch Assay using ImageJ Software",
+    "Channel: nrtTAYE",
+    "Search query: ImageJ wound healing assay analysis",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 495.0,
+   "frac": 0.9,
+   "lines": [
+    "Quantitative analysis of Wound Healing, Cell Migration or Scratch Assay using ImageJ Software",
+    "Channel: nrtTAYE",
+    "Search query: ImageJ wound healing assay analysis",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1xJsH6KEUH",
+ "platform": "bilibili",
+ "platform_id": "BV1xJsH6KEUH",
+ "source_url": "https://www.bilibili.com/video/BV1xJsH6KEUH/",
+ "title": "审稿人让我把全篇的wb都做灰度分析，出个详细版的视频教程",
+ "channel": "下辈子不读书做只猪",
+ "language": "zh",
+ "duration_s": 145.0,
+ "query": "ImageJ WB 灰度分析",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:30+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "审稿人让我把全篇的wb都做灰度分析，出个详细版的视频教程",
+    "审稿人让我把全篇的wb都做灰度分析"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 65.2,
+   "frac": 0.45,
+   "lines": [
+    "审稿人让我把全篇的wb都做灰度分析",
+    "出个详细版的视频教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 144.0,
+   "frac": 0.9,
+   "lines": [
+    "出个详细版的视频教程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

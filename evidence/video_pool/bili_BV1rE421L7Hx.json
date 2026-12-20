@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1rE421L7Hx",
+ "platform": "bilibili",
+ "platform_id": "BV1rE421L7Hx",
+ "source_url": "https://www.bilibili.com/video/BV1rE421L7Hx/",
+ "title": "通过SPSS软件，进行计算描述统计量的操作",
+ "channel": "苏格拉底zhou",
+ "language": "zh",
+ "duration_s": 179.0,
+ "query": "SPSS 医学统计 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:29+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "通过SPSS软件，进行计算描述统计量的操作",
+    "通过SPSS软件"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 80.5,
+   "frac": 0.45,
+   "lines": [
+    "通过SPSS软件",
+    "进行计算描述统计量的操作"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 178.0,
+   "frac": 0.9,
+   "lines": [
+    "进行计算描述统计量的操作",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

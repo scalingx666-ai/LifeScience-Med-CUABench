@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Td4y1Q7Fb",
+ "platform": "bilibili",
+ "platform_id": "BV1Td4y1Q7Fb",
+ "source_url": "https://www.bilibili.com/video/BV1Td4y1Q7Fb/",
+ "title": "Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程",
+ "channel": "科研鹿",
+ "language": "zh",
+ "duration_s": 162.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "下载链接：https://mp.weixin.qq.com/s/fATo6TXGK6E3j-aDvU4qeQ",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Snapgene6.0.2 | Win | 分子生物学软件 | 安装教程",
+    "下载链接：https://mp.weixin.qq.com/s/fATo6TXGK6E3j-aDvU4qeQ"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 72.9,
+   "frac": 0.45,
+   "lines": [
+    "Snapgene6.0.2",
+    "Win"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 161.0,
+   "frac": 0.9,
+   "lines": [
+    "分子生物学软件",
+    "安装教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

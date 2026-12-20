@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-070-imagej-bbv1c34y1l7rr",
+  "title": "Fiji 显微图像批处理与结果导出｜Avizo及ImageJ中如何进行数据位数转",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type」（https://www.bilibili.com/video/BV1C34y1L7Rr/，作者/频道：万炳宏，时长约 1024.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 460.8, 1023.0s）。\n任务目标：按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type。\n输入位于 /home/cua/data/：\n- `/home/cua/data/fiji_particle_metrics_raw.csv`: 表格（5 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（5 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`科研软件教程`定位视频中演示的菜单、面板或按钮。\n3. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n4. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n5. 用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/fiji_particle_metrics_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：IMAG_L7Rr_2 / 科研软件教程 / Particles / Mean_Area。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/fiji_particle_metrics.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：IMAG_L7Rr_2、科研软件教程、Particles、Mean_Area。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type。",
+  "steps": [
+    "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`科研软件教程`定位视频中演示的菜单、面板或按钮。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/fiji_particle_metrics_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：IMAG_L7Rr_2 / 科研软件教程 / Particles / Mean_Area。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1C34y1L7Rr",
+    "platform": "bilibili",
+    "platform_id": "BV1C34y1L7Rr",
+    "url": "https://www.bilibili.com/video/BV1C34y1L7Rr/",
+    "title": "Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type",
+    "channel": "万炳宏",
+    "duration_s": 1024.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      460.8,
+      1023.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type | 科研软件教程",
+      "t=460.8s: 科研软件教程 | Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 操作步骤",
+      "t=1023.0s: Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 操作步骤 | Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 结果导出"
+    ]
+  },
+  "inputs": {
+    "fiji_particle_metrics_raw.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\nIMAG_L7Rr_2,25.79,9.33,0.617,pass\nIMAG_L7Rr_3,57.07,16.76,0.603,pass\n科研软件教程,17.22,9.05,0.977,pass\nNoise25,0,0,0,0\nIMAG_L7Rr_2,25.79,9.33,0.617,pass\n",
+    "image_metadata.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\nIMAG_L7Rr_2,25.79,9.33,0.617,pass\nIMAG_L7Rr_3,57.07,16.76,0.603,pass\n科研软件教程,17.22,9.05,0.977,pass\nNoise60,0,0,0,0\nIMAG_L7Rr_2,25.79,9.33,0.617,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/fiji_particle_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status",
+        "IMAG_L7Rr_2,25.79,9.33,0.617,pass",
+        "IMAG_L7Rr_3,57.07,16.76,0.603,pass",
+        "科研软件教程,17.22,9.05,0.977,pass"
+      ],
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "IMAG_L7Rr_2",
+        "IMAG_L7Rr_3",
+        "科研软件教程"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Fiji 显微图像批处理与结果导出｜Avizo及ImageJ中如何进行数据位数转",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`科研软件教程`定位视频中演示的菜单、面板或按钮。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/fiji_particle_metrics_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：IMAG_L7Rr_2 / 科研软件教程 / Particles / Mean_Area。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "IMAG_L7Rr_2; 科研软件教程; Particles; Mean_Area"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "IMAG_L7Rr_2",
+            "25.79",
+            "9.33",
+            "0.617",
+            "pass"
+          ],
+          [
+            "IMAG_L7Rr_3",
+            "57.07",
+            "16.76",
+            "0.603",
+            "pass"
+          ],
+          [
+            "科研软件教程",
+            "17.22",
+            "9.05",
+            "0.977",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "IMAG_L7Rr_2",
+        "科研软件教程",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Fiji 显微图像批处理与结果导出｜Avizo及ImageJ中如何进行数据位数转",
+      "labels": [
+        "IMAG_L7Rr_2",
+        "科研软件教程",
+        "Particles",
+        "Mean_Area"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "IMAG_L7Rr_2",
+    "科研软件教程",
+    "Particles",
+    "Mean_Area"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      460.8,
+      1023.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type | 科研软件教程",
+      "t=460.8s: 科研软件教程 | Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 操作步骤",
+      "t=1023.0s: Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 操作步骤 | Avizo及ImageJ中如何进行数据位数转换及对比度调整-Convert Image Type 结果导出"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1C34y1L7Rr",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1C34y1L7Rr/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1C34y1L7Rr.json"
+  }
+}

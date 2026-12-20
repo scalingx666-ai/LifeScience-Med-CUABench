@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_H17WUe7Vlbg",
+ "platform": "youtube",
+ "platform_id": "H17WUe7Vlbg",
+ "source_url": "https://www.youtube.com/watch?v=H17WUe7Vlbg",
+ "title": "Traditional Compensation in FlowJo",
+ "channel": "FlowJo Media",
+ "language": "en",
+ "duration_s": 566.0,
+ "query": "FlowJo tutorial flow cytometry gating",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:35:13+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Traditional Compensation in FlowJo",
+    "Channel: FlowJo Media",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 254.7,
+   "frac": 0.45,
+   "lines": [
+    "Traditional Compensation in FlowJo",
+    "Channel: FlowJo Media",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 565.0,
+   "frac": 0.9,
+   "lines": [
+    "Traditional Compensation in FlowJo",
+    "Channel: FlowJo Media",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

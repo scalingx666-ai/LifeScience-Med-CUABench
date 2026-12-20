@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-112-network-bbv1upbu6jekm",
+  "title": "Cytoscape/STRING 网络构建与拓扑整理｜05.ASV/OTU网络图绘制（microe",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「05.ASV/OTU网络图绘制（microeco+Gephi）」（https://www.bilibili.com/video/BV1Upbu6JEkM/，作者/频道：地上飞猪，时长约 1173.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 527.9, 1172.0s）。\n任务目标：按视频演示在 Cytoscape/STRING GUI 中导入节点边表、调整布局与筛选核心节点，整理拓扑指标并导出交付物。 视频主题：05.ASV/OTU网络图绘制（microeco+Gephi）。\n输入位于 /home/cua/data/：\n- `/home/cua/data/network_topology_summary_raw.csv`: 表格（5 行数据；列：Node, Degree, Betweenness, Score, QC_Status）\n- `/home/cua/data/edges.csv`: 表格（5 行数据；列：Node, Degree, Betweenness, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/network_topology_summary_raw.csv`，核对表头（Node, Degree, Betweenness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node` 升序整理。\n2. 启动 Cytoscape / STRING + LibreOffice；对照视频标题/简介元数据关键词：`microecoGephi / 05.ASV / OTU网络图绘制microecoGephi / 工具链接https / www.biodatatools.cn`定位视频中演示的菜单、面板或按钮。\n3. 启动 Cytoscape/STRING，导入节点与边列表并检查网络节点数与边数。\n4. 应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。\n5. 使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/network_topology_summary.csv`（CSV，列顺序为 Node, Degree, Betweenness, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/network_topology_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：www.biodatatools.cn / 工具链接https / Degree / Betweenness。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/network_topology_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：www.biodatatools.cn、工具链接https、Degree、Betweenness。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在 Cytoscape/STRING GUI 中导入节点边表、调整布局与筛选核心节点，整理拓扑指标并导出交付物。 视频主题：05.ASV/OTU网络图绘制（microeco+Gephi）。",
+  "steps": [
+    "打开 `/home/cua/data/network_topology_summary_raw.csv`，核对表头（Node, Degree, Betweenness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node` 升序整理。",
+    "启动 Cytoscape / STRING + LibreOffice；对照视频标题/简介元数据关键词：`microecoGephi / 05.ASV / OTU网络图绘制microecoGephi / 工具链接https / www.biodatatools.cn`定位视频中演示的菜单、面板或按钮。",
+    "启动 Cytoscape/STRING，导入节点与边列表并检查网络节点数与边数。",
+    "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+    "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/network_topology_summary.csv`（CSV，列顺序为 Node, Degree, Betweenness, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/network_topology_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：www.biodatatools.cn / 工具链接https / Degree / Betweenness。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Cytoscape / STRING + LibreOffice",
+  "category": "network",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1Upbu6JEkM",
+    "platform": "bilibili",
+    "platform_id": "BV1Upbu6JEkM",
+    "url": "https://www.bilibili.com/video/BV1Upbu6JEkM/",
+    "title": "05.ASV/OTU网络图绘制（microeco+Gephi）",
+    "channel": "地上飞猪",
+    "duration_s": 1173.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      527.9,
+      1172.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 05.ASV/OTU网络图绘制（microeco+Gephi） | 感谢大家观看本期视频，图文版本教程可以在知乎、CSDN与视频标题同名的文章中查看，可能用到的网页：",
+      "t=527.9s: 工具链接：https://www.biodatatools.cn | Gephi下载链接：https://gephi.org | Adobe Illustrator常用操作：BV1ut4y197xg",
+      "t=1172.0s: 后续会有更多关于生物信息学分析的逐步教程或代码的分享 | 05.ASV/OTU网络图绘制 | microeco+Gephi"
+    ]
+  },
+  "inputs": {
+    "network_topology_summary_raw.csv": "Node,Degree,Betweenness,Score,QC_Status\n工具链接https,44,0.329,0.922,review\nNoise42,0,0,0,0\nwww.biodatatools.cn,37,0.099,0.889,pass\nwww.biodatatools.cn,37,0.099,0.889,pass\n后续会有更多关于生物信息学分析的逐步教程或代,20,0.706,0.589,pass\n",
+    "edges.csv": "Node,Degree,Betweenness,Score,QC_Status\nwww.biodatatools.cn,37,0.099,0.889,pass\nwww.biodatatools.cn,37,0.099,0.889,pass\n后续会有更多关于生物信息学分析的逐步教程或代,20,0.706,0.589,pass\n工具链接https,44,0.329,0.922,review\nNoise44,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/network_topology_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Node,Degree,Betweenness,Score,QC_Status",
+        "www.biodatatools.cn,37,0.099,0.889,pass",
+        "后续会有更多关于生物信息学分析的逐步教程或代,20,0.706,0.589,pass",
+        "工具链接https,44,0.329,0.922,review"
+      ],
+      "must_contain": [
+        "Node",
+        "Degree",
+        "Betweenness",
+        "Score",
+        "QC_Status",
+        "www.biodatatools.cn",
+        "后续会有更多关于生物信息学分析的逐步教程或代",
+        "工具链接https"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Node",
+        "Degree",
+        "Betweenness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Cytoscape/STRING 网络构建与拓扑整理｜05.ASV/OTU网络图绘制（microe",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在 Cytoscape/STRING GUI 中导入节点边表、调整布局与筛选核心节点，整理拓扑指标并导出交付物。 视频主题：05.ASV/OTU网络图绘制（microeco+Gephi）。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/network_topology_summary_raw.csv`，核对表头（Node, Degree, Betweenness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node` 升序整理。",
+              "启动 Cytoscape / STRING + LibreOffice；对照视频标题/简介元数据关键词：`microecoGephi / 05.ASV / OTU网络图绘制microecoGephi / 工具链接https / www.biodatatools.cn`定位视频中演示的菜单、面板或按钮。",
+              "启动 Cytoscape/STRING，导入节点与边列表并检查网络节点数与边数。",
+              "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+              "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/network_topology_summary.csv`（CSV，列顺序为 Node, Degree, Betweenness, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/network_topology_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：www.biodatatools.cn / 工具链接https / Degree / Betweenness。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "www.biodatatools.cn; 工具链接https; Degree; Betweenness"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Node",
+            "Degree",
+            "Betweenness",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "www.biodatatools.cn",
+            "37",
+            "0.099",
+            "0.889",
+            "pass"
+          ],
+          [
+            "后续会有更多关于生物信息学分析的逐步教程或代",
+            "20",
+            "0.706",
+            "0.589",
+            "pass"
+          ],
+          [
+            "工具链接https",
+            "44",
+            "0.329",
+            "0.922",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "www.biodatatools.cn",
+        "工具链接https",
+        "Degree",
+        "Betweenness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Cytoscape/STRING 网络构建与拓扑整理｜05.ASV/OTU网络图绘制（microe",
+      "labels": [
+        "www.biodatatools.cn",
+        "工具链接https",
+        "Degree",
+        "Betweenness"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "www.biodatatools.cn",
+    "工具链接https",
+    "Degree",
+    "Betweenness"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      527.9,
+      1172.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 05.ASV/OTU网络图绘制（microeco+Gephi） | 感谢大家观看本期视频，图文版本教程可以在知乎、CSDN与视频标题同名的文章中查看，可能用到的网页：",
+      "t=527.9s: 工具链接：https://www.biodatatools.cn | Gephi下载链接：https://gephi.org | Adobe Illustrator常用操作：BV1ut4y197xg",
+      "t=1172.0s: 后续会有更多关于生物信息学分析的逐步教程或代码的分享 | 05.ASV/OTU网络图绘制 | microeco+Gephi"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Upbu6JEkM",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Upbu6JEkM/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1Upbu6JEkM.json"
+  }
+}

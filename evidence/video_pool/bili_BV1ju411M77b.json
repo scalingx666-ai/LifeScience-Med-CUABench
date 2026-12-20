@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1ju411M77b",
+ "platform": "bilibili",
+ "platform_id": "BV1ju411M77b",
+ "source_url": "https://www.bilibili.com/video/BV1ju411M77b/",
+ "title": "流式细胞实验之调电压",
+ "channel": "流式细胞马老师",
+ "language": "zh",
+ "duration_s": 319.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "流式细胞实验之调电压",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 143.6,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "流式细胞实验之调电压 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 318.0,
+   "frac": 0.9,
+   "lines": [
+    "流式细胞实验之调电压 操作步骤",
+    "流式细胞实验之调电压 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

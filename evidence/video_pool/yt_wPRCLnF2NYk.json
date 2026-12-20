@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_wPRCLnF2NYk",
+ "platform": "youtube",
+ "platform_id": "wPRCLnF2NYk",
+ "source_url": "https://www.youtube.com/watch?v=wPRCLnF2NYk",
+ "title": "Creating Phylogenetic Trees Using NCBI & MEGA",
+ "channel": "Lisa Sorlie",
+ "language": "en",
+ "duration_s": 623.0,
+ "query": "MEGA software phylogenetic tree tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:26+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Creating Phylogenetic Trees Using NCBI & MEGA",
+    "Channel: Lisa Sorlie",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 280.4,
+   "frac": 0.45,
+   "lines": [
+    "Creating Phylogenetic Trees Using NCBI & MEGA",
+    "Channel: Lisa Sorlie",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 622.0,
+   "frac": 0.9,
+   "lines": [
+    "Creating Phylogenetic Trees Using NCBI & MEGA",
+    "Channel: Lisa Sorlie",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

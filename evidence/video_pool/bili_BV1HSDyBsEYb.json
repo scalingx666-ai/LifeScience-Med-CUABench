@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1HSDyBsEYb",
+ "platform": "bilibili",
+ "platform_id": "BV1HSDyBsEYb",
+ "source_url": "https://www.bilibili.com/video/BV1HSDyBsEYb/",
+ "title": "别手动整理文献了！查完直接进 Zotero + 自动写笔记",
+ "channel": "Angus_AI_Lab",
+ "language": "zh",
+ "duration_s": 227.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "开题前最爽的 workflow：PubMed 检索完直接变 Zotero 知识库\nZotero 真正的高级用法：不是存文献，是自动长出笔记",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "别手动整理文献了！查完直接进 Zotero + 自动写笔记",
+    "开题前最爽的 workflow：PubMed 检索完直接变 Zotero 知识库"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 102.2,
+   "frac": 0.45,
+   "lines": [
+    "开题前最爽的 workflow：PubMed 检索完直接变 Zotero 知识库",
+    "Zotero 真正的高级用法：不是存文献，是自动长出笔记"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 226.0,
+   "frac": 0.9,
+   "lines": [
+    "Zotero 真正的高级用法：不是存文献，是自动长出笔记",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

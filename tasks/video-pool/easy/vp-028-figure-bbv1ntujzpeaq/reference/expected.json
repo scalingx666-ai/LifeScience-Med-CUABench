@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-028-figure-bbv1ntujzpeaq",
+  "title": "GIMP/Inkscape 图件清理与面板组合｜OneSHAP 操作指南｜从导入数据、训练模",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「OneSHAP 操作指南｜从导入数据、训练模型到 SHAP 科研绘图」（https://www.bilibili.com/video/BV1nTUjzpEaQ/，作者/频道：我没什么啊，时长约 294.8s，证据类型：frame_ocr，证据时间点：23.6, 165.1, 271.3s）。\n任务目标：复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：OneSHAP 操作指南｜从导入数据、训练模型到 SHAP 科研绘图。\n输入位于 /home/cua/data/：\n- `/home/cua/data/export_checks_raw.csv`: 表格（5 行数据；列：Figure, Layers, Width_px, DPI, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Figure, Layers, Width_px, DPI, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。\n2. 启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`已接入的模型遗过级一任务服务执行 / 盗通过生严许可检宜数监支持息文 / 件训练售教立到试集 / CSV / 便捷分析`定位视频中演示的菜单、面板或按钮。\n3. 建立图层/分组，调整缩放、对齐与面板间距。\n4. 添加文字标签、箭头/比例尺与统一字体颜色。\n5. 在导出对话框中设置 DPI、尺寸与背景，检查预览。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 视频画面中出现的文件名/标识：`PDP与直方图组合图_PdpHistogramCi.png`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：CSV / 步判断请检查并在变量表中师改 / Layers / Width_px。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/export_checks.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：CSV、步判断请检查并在变量表中师改、Layers、Width_px。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：OneSHAP 操作指南｜从导入数据、训练模型到 SHAP 科研绘图。",
+  "steps": [
+    "打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。",
+    "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`已接入的模型遗过级一任务服务执行 / 盗通过生严许可检宜数监支持息文 / 件训练售教立到试集 / CSV / 便捷分析`定位视频中演示的菜单、面板或按钮。",
+    "建立图层/分组，调整缩放、对齐与面板间距。",
+    "添加文字标签、箭头/比例尺与统一字体颜色。",
+    "在导出对话框中设置 DPI、尺寸与背景，检查预览。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 视频画面中出现的文件名/标识：`PDP与直方图组合图_PdpHistogramCi.png`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：CSV / 步判断请检查并在变量表中师改 / Layers / Width_px。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GIMP / Inkscape + LibreOffice",
+  "category": "figure",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1nTUjzpEaQ",
+    "platform": "bilibili",
+    "platform_id": "BV1nTUjzpEaQ",
+    "url": "https://www.bilibili.com/video/BV1nTUjzpEaQ/",
+    "title": "OneSHAP 操作指南｜从导入数据、训练模型到 SHAP 科研绘图",
+    "channel": "我没什么啊",
+    "duration_s": 294.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      23.6,
+      165.1,
+      271.3
+    ],
+    "ocr_excerpt": [
+      "t=23.6s: 便捷分析 | OneSHAP | 未保存项目 | 重命名 | 保存当前项目 | 完成分新说程的必 | 多模型·SP航释·科图 | 已载入数据",
+      "t=165.1s: 模型设置与训练 | OneSHAP | 淮凝土强度 | 重命名 | 保存当前项目 | 配置，缺失处理与 | 多模型·SP能释·科经图 | 模型评价",
+      "t=271.3s: 科研绘图 | OneSHAP | 淮凝土强度 | 重命名 | 保存当前项目 | 注科图表的法 | 多模型·SP能释·科围 | 择与参数编转"
+    ]
+  },
+  "inputs": {
+    "export_checks_raw.csv": "Figure,Layers,Width_px,DPI,QC_Status\nCSV,32.94,640,300,pass\nCSV,32.94,640,300,pass\n图表配色与样式,20.14,640,300,pass\n步判断请检查并在变量表中师改,9.42,1280,600,pass\nNoise54,0,0,0,0\n",
+    "source_records.csv": "Figure,Layers,Width_px,DPI,QC_Status\n步判断请检查并在变量表中师改,9.42,1280,600,pass\nNoise22,0,0,0,0\nCSV,32.94,640,300,pass\nCSV,32.94,640,300,pass\n图表配色与样式,20.14,640,300,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/export_checks.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Figure,Layers,Width_px,DPI,QC_Status",
+        "CSV,32.94,640,300,pass",
+        "图表配色与样式,20.14,640,300,pass",
+        "步判断请检查并在变量表中师改,9.42,1280,600,pass"
+      ],
+      "must_contain": [
+        "Figure",
+        "Layers",
+        "Width_px",
+        "DPI",
+        "QC_Status",
+        "CSV",
+        "图表配色与样式",
+        "步判断请检查并在变量表中师改"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Figure",
+        "Layers",
+        "Width_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "GIMP/Inkscape 图件清理与面板组合｜OneSHAP 操作指南｜从导入数据、训练模",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的图层、文字标注与导出设置，生成可复核的图表清单与报告。 视频主题：OneSHAP 操作指南｜从导入数据、训练模型到 SHAP 科研绘图。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/export_checks_raw.csv`，核对表头（Figure, Layers, Width_px, DPI, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Figure` 升序整理。",
+              "启动 GIMP / Inkscape + LibreOffice；对照视频 OCR 关键界面/字段：`已接入的模型遗过级一任务服务执行 / 盗通过生严许可检宜数监支持息文 / 件训练售教立到试集 / CSV / 便捷分析`定位视频中演示的菜单、面板或按钮。",
+              "建立图层/分组，调整缩放、对齐与面板间距。",
+              "添加文字标签、箭头/比例尺与统一字体颜色。",
+              "在导出对话框中设置 DPI、尺寸与背景，检查预览。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/export_checks.csv`（CSV，列顺序为 Figure, Layers, Width_px, DPI, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 视频画面中出现的文件名/标识：`PDP与直方图组合图_PdpHistogramCi.png`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：CSV / 步判断请检查并在变量表中师改 / Layers / Width_px。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "CSV; 步判断请检查并在变量表中师改; Layers; Width_px"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Figure",
+            "Layers",
+            "Width_px",
+            "DPI",
+            "QC_Status"
+          ],
+          [
+            "CSV",
+            "32.94",
+            "640",
+            "300",
+            "pass"
+          ],
+          [
+            "图表配色与样式",
+            "20.14",
+            "640",
+            "300",
+            "pass"
+          ],
+          [
+            "步判断请检查并在变量表中师改",
+            "9.42",
+            "1280",
+            "600",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "CSV",
+        "步判断请检查并在变量表中师改",
+        "Layers",
+        "Width_px"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "GIMP/Inkscape 图件清理与面板组合｜OneSHAP 操作指南｜从导入数据、训练模",
+      "labels": [
+        "CSV",
+        "步判断请检查并在变量表中师改",
+        "Layers",
+        "Width_px"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "CSV",
+    "步判断请检查并在变量表中师改",
+    "Layers",
+    "Width_px"
+  ],
+  "evidence": {
+    "timestamps": [
+      23.6,
+      165.1,
+      271.3
+    ],
+    "ocr_excerpt": [
+      "t=23.6s: 便捷分析 | OneSHAP | 未保存项目 | 重命名 | 保存当前项目 | 完成分新说程的必 | 多模型·SP航释·科图 | 已载入数据",
+      "t=165.1s: 模型设置与训练 | OneSHAP | 淮凝土强度 | 重命名 | 保存当前项目 | 配置，缺失处理与 | 多模型·SP能释·科经图 | 模型评价",
+      "t=271.3s: 科研绘图 | OneSHAP | 淮凝土强度 | 重命名 | 保存当前项目 | 注科图表的法 | 多模型·SP能释·科围 | 择与参数编转"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1nTUjzpEaQ",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1nTUjzpEaQ/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1nTUjzpEaQ.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1QHydBDEEM",
+ "platform": "bilibili",
+ "platform_id": "BV1QHydBDEEM",
+ "source_url": "https://www.bilibili.com/video/BV1QHydBDEEM/",
+ "title": "稳妥少年--PyMOL相互作用力分析",
+ "channel": "稳妥少年_0815",
+ "language": "zh",
+ "duration_s": 623.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "在分子对接研究中，精准评估这些非共价相互作用是预测小分子配体与蛋白质靶点结合模式（Pose）和亲和力（Affinity）的核心。分子对接的核心算法，包括评分函数，其本质就是对上述多种相互作用进行数学量化与加权求和。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "稳妥少年--PyMOL相互作用力分析",
+    "分子对接的核心算法，包括评分函数，其本质就是对上述多种相互作用进行数学量化与加权求和"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 280.4,
+   "frac": 0.45,
+   "lines": [
+    "分子对接的核心算法，包括评分函数，其本质就是对上述多种相互作用进行数学量化与加权求和",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 622.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "稳妥少年--PyMOL相互作用力分析 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

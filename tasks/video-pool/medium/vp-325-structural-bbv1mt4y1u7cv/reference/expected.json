@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-325-structural-bbv1mt4y1u7cv",
+  "title": "分子可视化软件结构检查与导出｜Pymol-蛋白位点突变",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Pymol-蛋白位点突变」（https://www.bilibili.com/video/BV1MT4y1u7cV/，作者/频道：未知，时长约 306.1s，证据类型：frame_ocr，证据时间点：24.5, 171.4, 281.6s）。\n任务目标：复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：Pymol-蛋白位点突变。\n输入位于 /home/cua/data/：\n- `/home/cua/data/pymol_inspection_raw.csv`: 表格（6 行数据；列：Selection, Chain, Residues, Contact_Score, QC_Status）\n- `/home/cua/data/protein.pdb`: PDB 结构文件（含蛋白 ATOM 与 HETATM 记录）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。\n2. 启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`Dez550014 / 11_str3is32.99 / Mrai3.11 / De2_560015 / ketemer2`定位视频中演示的菜单、面板或按钮。\n3. 使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。\n4. 执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。\n5. 在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：11._strais-32.3 / Ta / Chain / Residues。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/pymol_inspection.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：11._strais-32.3、Ta、Chain、Residues。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：Pymol-蛋白位点突变。",
+  "steps": [
+    "打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。",
+    "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`Dez550014 / 11_str3is32.99 / Mrai3.11 / De2_560015 / ketemer2`定位视频中演示的菜单、面板或按钮。",
+    "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+    "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+    "在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：11._strais-32.3 / Ta / Chain / Residues。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "PyMOL / ChimeraX / VMD / Avogadro + LibreOffice",
+  "category": "structural",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1MT4y1u7cV",
+    "platform": "bilibili",
+    "platform_id": "BV1MT4y1u7cV",
+    "url": "https://www.bilibili.com/video/BV1MT4y1u7cV/",
+    "title": "Pymol-蛋白位点突变",
+    "channel": "",
+    "duration_s": 306.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      24.5,
+      171.4,
+      281.6
+    ],
+    "ocr_excerpt": [
+      "t=24.5s: Pymol Mutagenesis | 蛋白氨基酸位点突变 | 旋转异构体（rotamer）： | IUPAC对旋转异构体的定义是由于绕单键旋转受阻碍而不能轻易互 | 相转换的一组构象异构体” | 绕单键旋转受阻碍，通常是由于旋转的基团与别的基团之间有排厅力 | 导致转动过程中分子势能升高。当能垒足够高的时候，构象异构体 | 之间就不能轻易互相转换，而是可以被分离。这种构象异构体就被称",
+      "t=171.4s: 0z1500:13 | PyMOL | telected! | aeer 2/11, strain27.31 | 用",
+      "t=281.6s: De2 5600:15 | PyMOL | ketemer2/11, strsin-13.11 | 1/11,rais-33.09 | 2/11, stnsis17.11 | 用"
+    ]
+  },
+  "inputs": {
+    "pymol_inspection_raw.csv": "Selection,Chain,Residues,Contact_Score,QC_Status\nTa,A,460,0.873,pass\nNoise55,0,0,0,0\n11._strais-32.3,A,242,0.916,pass\n11._strais-32.3,A,242,0.916,pass\n11_strain27.31,C,231,0.606,pass\nDe2_560015,A,203,0.671,pass\n",
+    "protein.pdb": "HEADER    SYNTHETIC MODEL FROM VIDEO WORKFLOW\nATOM      1  N   ALA A   1      11.104  13.207   2.099  1.00 20.00           N\nATOM      2  CA  ALA A   1      12.560  13.540   2.120  1.00 20.00           C\nATOM      3  C   ALA A   1      13.010  14.980   2.000  1.00 20.00           C\nATOM      4  N   GLY A   2      14.000  15.300   1.800  1.00 20.00           N\nATOM      5  CA  GLY A   2      15.300  15.900   2.000  1.00 20.00           C\nHETATM    6  O   HOH A 101      18.200  19.100   3.200  1.00 30.00           O\nEND\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/pymol_inspection.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Selection,Chain,Residues,Contact_Score,QC_Status",
+        "11._strais-32.3,A,242,0.916,pass",
+        "11_strain27.31,C,231,0.606,pass",
+        "De2_560015,A,203,0.671,pass",
+        "Ta,A,460,0.873,pass"
+      ],
+      "must_contain": [
+        "Selection",
+        "Chain",
+        "Residues",
+        "Contact_Score",
+        "QC_Status",
+        "11._strais-32.3",
+        "11_strain27.31",
+        "De2_560015"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Selection",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Structure": [
+          [
+            "Selection",
+            "Chain",
+            "Residues",
+            "Contact_Score",
+            "QC_Status"
+          ],
+          [
+            "11._strais-32.3",
+            "A",
+            "242",
+            "0.916",
+            "pass"
+          ],
+          [
+            "11_strain27.31",
+            "C",
+            "231",
+            "0.606",
+            "pass"
+          ],
+          [
+            "De2_560015",
+            "A",
+            "203",
+            "0.671",
+            "pass"
+          ],
+          [
+            "Ta",
+            "A",
+            "460",
+            "0.873",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Structure",
+      "chart": false,
+      "must_contain": [
+        "Selection",
+        "Chain",
+        "Residues",
+        "Contact_Score",
+        "QC_Status",
+        "11._strais-32.3",
+        "11_strain27.31",
+        "De2_560015"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "分子可视化软件结构检查与导出｜Pymol-蛋白位点突变",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：Pymol-蛋白位点突变。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。",
+              "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`Dez550014 / 11_str3is32.99 / Mrai3.11 / De2_560015 / ketemer2`定位视频中演示的菜单、面板或按钮。",
+              "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+              "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+              "在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：11._strais-32.3 / Ta / Chain / Residues。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "11._strais-32.3; Ta; Chain; Residues"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Selection",
+            "Chain",
+            "Residues",
+            "Contact_Score",
+            "QC_Status"
+          ],
+          [
+            "11._strais-32.3",
+            "A",
+            "242",
+            "0.916",
+            "pass"
+          ],
+          [
+            "11_strain27.31",
+            "C",
+            "231",
+            "0.606",
+            "pass"
+          ],
+          [
+            "De2_560015",
+            "A",
+            "203",
+            "0.671",
+            "pass"
+          ],
+          [
+            "Ta",
+            "A",
+            "460",
+            "0.873",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "11._strais-32.3",
+        "Ta",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "分子可视化软件结构检查与导出｜Pymol-蛋白位点突变",
+      "labels": [
+        "11._strais-32.3",
+        "Ta",
+        "Chain",
+        "Residues"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "11._strais-32.3",
+    "Ta",
+    "Chain",
+    "Residues"
+  ],
+  "evidence": {
+    "timestamps": [
+      24.5,
+      171.4,
+      281.6
+    ],
+    "ocr_excerpt": [
+      "t=24.5s: Pymol Mutagenesis | 蛋白氨基酸位点突变 | 旋转异构体（rotamer）： | IUPAC对旋转异构体的定义是由于绕单键旋转受阻碍而不能轻易互 | 相转换的一组构象异构体” | 绕单键旋转受阻碍，通常是由于旋转的基团与别的基团之间有排厅力 | 导致转动过程中分子势能升高。当能垒足够高的时候，构象异构体 | 之间就不能轻易互相转换，而是可以被分离。这种构象异构体就被称",
+      "t=171.4s: 0z1500:13 | PyMOL | telected! | aeer 2/11, strain27.31 | 用",
+      "t=281.6s: De2 5600:15 | PyMOL | ketemer2/11, strsin-13.11 | 1/11,rais-33.09 | 2/11, stnsis17.11 | 用"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1MT4y1u7cV",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1MT4y1u7cV/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1MT4y1u7cV.json"
+  }
+}

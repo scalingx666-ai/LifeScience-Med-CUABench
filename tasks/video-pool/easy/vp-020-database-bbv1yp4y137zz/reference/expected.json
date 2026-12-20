@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-020-database-bbv1yp4y137zz",
+  "title": "生物数据库记录筛选与导出清单｜蛋白序列分析只需要uniprot就够了",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「蛋白序列分析只需要uniprot就够了」（https://www.bilibili.com/video/BV1yp4y137ZZ/，作者/频道：科研小博士，时长约 260.3s，证据类型：frame_ocr，证据时间点：20.8, 145.8, 239.5s）。\n任务目标：复现视频中的检索式、过滤条件与条目详情查看流程，导出可追溯的数据库结果。 视频主题：蛋白序列分析只需要uniprot就够了。\n输入位于 /home/cua/data/：\n- `/home/cua/data/search_hits_summary_raw.csv`: 表格（5 行数据；列：Query_ID, Database, Hits, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Query_ID, Database, Hits, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/search_hits_summary_raw.csv`，核对表头（Query_ID, Database, Hits, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Query_ID` 升序整理。\n2. 启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`Name / Similar_Protelns / IL7-Gd_suaAooulg / AdS / Length290`定位视频中演示的菜单、面板或按钮。\n3. 使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。\n4. 进入目标条目详情页，记录推荐名称、基因、物种与关键字段。\n5. 将筛选结果加入集合/下载表格或复制到 LibreOffice Calc。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/search_hits_summary.csv`（CSV，列顺序为 Query_ID, Database, Hits, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/search_hits_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：ADYKRITVKV / processing / Database / Hits。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/search_hits_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：ADYKRITVKV、processing、Database、Hits。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的检索式、过滤条件与条目详情查看流程，导出可追溯的数据库结果。 视频主题：蛋白序列分析只需要uniprot就够了。",
+  "steps": [
+    "打开 `/home/cua/data/search_hits_summary_raw.csv`，核对表头（Query_ID, Database, Hits, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Query_ID` 升序整理。",
+    "启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`Name / Similar_Protelns / IL7-Gd_suaAooulg / AdS / Length290`定位视频中演示的菜单、面板或按钮。",
+    "使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。",
+    "进入目标条目详情页，记录推荐名称、基因、物种与关键字段。",
+    "将筛选结果加入集合/下载表格或复制到 LibreOffice Calc。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/search_hits_summary.csv`（CSV，列顺序为 Query_ID, Database, Hits, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/search_hits_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：ADYKRITVKV / processing / Database / Hits。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "UniProt / NCBI / Ensembl / PDB + LibreOffice",
+  "category": "database",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1yp4y137ZZ",
+    "platform": "bilibili",
+    "platform_id": "BV1yp4y137ZZ",
+    "url": "https://www.bilibili.com/video/BV1yp4y137ZZ/",
+    "title": "蛋白序列分析只需要uniprot就够了",
+    "channel": "科研小博士",
+    "duration_s": 260.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      20.8,
+      145.8,
+      239.5
+    ],
+    "ocr_excerpt": [
+      "t=20.8s: 科研 | 口 | UniProt | BLAST Align | Peptide search IDmapping | SPARQL | Helo | Function",
+      "t=145.8s: C0274 - | 科研 | Ingtructions are avallablie | Enter a UniProtKB protein identfer, ID (e.g. ALBU_HUMAN), or acoession number, AC (e.g. PO4406),. or &n amino acid sequtnce (e.g. SELVEGVIV: you may specily post-ranslational | modifications,butPLEASEread his docume",
+      "t=239.5s: 科研 | UniProt | BLAST AI | Peptide search IDmappl | SPAROL | Function | Entry | External links"
+    ]
+  },
+  "inputs": {
+    "search_hits_summary_raw.csv": "Query_ID,Database,Hits,Score,QC_Status\nADYKRITVKV,64.03,22,0.787,review\nADYKRITVKV,64.03,22,0.787,review\nNRIPAVTIFH,33.44,10,0.84,review\nprocessing,46.94,18,0.9,review\nNoise99,0,0,0,0\n",
+    "reference_records.csv": "Query_ID,Database,Hits,Score,QC_Status\nNRIPAVTIFH,33.44,10,0.84,review\nprocessing,46.94,18,0.9,review\nNoise31,0,0,0,0\nADYKRITVKV,64.03,22,0.787,review\nADYKRITVKV,64.03,22,0.787,review\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/search_hits_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Query_ID,Database,Hits,Score,QC_Status",
+        "ADYKRITVKV,64.03,22,0.787,review",
+        "NRIPAVTIFH,33.44,10,0.84,review",
+        "processing,46.94,18,0.9,review"
+      ],
+      "must_contain": [
+        "Query_ID",
+        "Database",
+        "Hits",
+        "Score",
+        "QC_Status",
+        "ADYKRITVKV",
+        "NRIPAVTIFH",
+        "processing"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Query_ID",
+        "Database",
+        "Hits"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物数据库记录筛选与导出清单｜蛋白序列分析只需要uniprot就够了",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的检索式、过滤条件与条目详情查看流程，导出可追溯的数据库结果。 视频主题：蛋白序列分析只需要uniprot就够了。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/search_hits_summary_raw.csv`，核对表头（Query_ID, Database, Hits, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Query_ID` 升序整理。",
+              "启动 UniProt / NCBI / Ensembl / PDB + LibreOffice；对照视频 OCR 关键界面/字段：`Name / Similar_Protelns / IL7-Gd_suaAooulg / AdS / Length290`定位视频中演示的菜单、面板或按钮。",
+              "使用物种/长度/复核状态等过滤器缩小结果，核对 accession 与条目名称。",
+              "进入目标条目详情页，记录推荐名称、基因、物种与关键字段。",
+              "将筛选结果加入集合/下载表格或复制到 LibreOffice Calc。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/search_hits_summary.csv`（CSV，列顺序为 Query_ID, Database, Hits, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/search_hits_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：ADYKRITVKV / processing / Database / Hits。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "ADYKRITVKV; processing; Database; Hits"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Query_ID",
+            "Database",
+            "Hits",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "ADYKRITVKV",
+            "64.03",
+            "22",
+            "0.787",
+            "review"
+          ],
+          [
+            "NRIPAVTIFH",
+            "33.44",
+            "10",
+            "0.84",
+            "review"
+          ],
+          [
+            "processing",
+            "46.94",
+            "18",
+            "0.9",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "ADYKRITVKV",
+        "processing",
+        "Database",
+        "Hits"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物数据库记录筛选与导出清单｜蛋白序列分析只需要uniprot就够了",
+      "labels": [
+        "ADYKRITVKV",
+        "processing",
+        "Database",
+        "Hits"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "ADYKRITVKV",
+    "processing",
+    "Database",
+    "Hits"
+  ],
+  "evidence": {
+    "timestamps": [
+      20.8,
+      145.8,
+      239.5
+    ],
+    "ocr_excerpt": [
+      "t=20.8s: 科研 | 口 | UniProt | BLAST Align | Peptide search IDmapping | SPARQL | Helo | Function",
+      "t=145.8s: C0274 - | 科研 | Ingtructions are avallablie | Enter a UniProtKB protein identfer, ID (e.g. ALBU_HUMAN), or acoession number, AC (e.g. PO4406),. or &n amino acid sequtnce (e.g. SELVEGVIV: you may specily post-ranslational | modifications,butPLEASEread his docume",
+      "t=239.5s: 科研 | UniProt | BLAST AI | Peptide search IDmappl | SPAROL | Function | Entry | External links"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1yp4y137ZZ",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1yp4y137ZZ/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1yp4y137ZZ.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1sJS4YUEeD",
+ "platform": "bilibili",
+ "platform_id": "BV1sJS4YUEeD",
+ "source_url": "https://www.bilibili.com/video/BV1sJS4YUEeD/",
+ "title": "超棒流式细胞课程：FlowJo软件tSNE",
+ "channel": "NKCEGC",
+ "language": "zh",
+ "duration_s": 827.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "超棒流式细胞课程：FlowJo软件tSNE",
+    "超棒流式细胞课程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 372.2,
+   "frac": 0.45,
+   "lines": [
+    "超棒流式细胞课程",
+    "FlowJo软件tSNE"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 826.0,
+   "frac": 0.9,
+   "lines": [
+    "FlowJo软件tSNE",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

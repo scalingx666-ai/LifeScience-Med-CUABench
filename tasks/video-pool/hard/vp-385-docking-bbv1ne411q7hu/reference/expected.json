@@ -1,0 +1,300 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-385-docking-bbv1ne411q7hu",
+  "title": "PyRx/Vina 对接评分分析与可视化导出｜新手学autodock vina之如何在ub",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)」（https://www.bilibili.com/video/BV1nE411q7hU/，作者/频道：稻香夫，时长约 747.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 336.2, 746.0s）。\n任务目标：按视频演示在对接 GUI 中检查结合位点与打分列表，筛选最佳 pose 并生成可核查交付物。 视频主题：新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)。\n输入位于 /home/cua/data/：\n- `/home/cua/data/vina_ranked_results_raw.csv`: 表格（7 行数据；列：Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status）\n- `/home/cua/data/protein.pdb`: PDB 结构文件（含蛋白 ATOM 与 HETATM 记录）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/vina_ranked_results_raw.csv`，核对表头（Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Ligand` 升序整理。\n2. 启动 AutoDock Vina / PyRx / PyMOL + LibreOffice；对照视频标题/简介元数据关键词：`这样我才有动力继续搬运视频呦 / 感谢感谢 / 各位小伙伴们如果喜欢 / 记得关注一波up主`定位视频中演示的菜单、面板或按钮。\n3. 在 Vina/PyRx 设置 grid box 与 exhaustiveness，选择配体并运行对接或读取已给出的打分表。\n4. 按 affinity 从低到高排序 pose，标记最佳构象与对应 RMSD/氢键数。\n5. 把最佳 pose 导入 PyMOL 查看结合口袋，调整 cartoon/sticks 显示并保存图像。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/vina_ranked_results.csv`（CSV，列顺序为 Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Docking`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：DOCK_q7hU_5 / 这样我才有动力继续搬运视频呦 / Binding_Energy / Pocket_Residues / 感谢感谢。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1nE411q7hU` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/vina_ranked_results.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：DOCK_q7hU_5、这样我才有动力继续搬运视频呦、Binding_Energy、Pocket_Residues、感谢感谢。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在对接 GUI 中检查结合位点与打分列表，筛选最佳 pose 并生成可核查交付物。 视频主题：新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)。",
+  "steps": [
+    "打开 `/home/cua/data/vina_ranked_results_raw.csv`，核对表头（Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Ligand` 升序整理。",
+    "启动 AutoDock Vina / PyRx / PyMOL + LibreOffice；对照视频标题/简介元数据关键词：`这样我才有动力继续搬运视频呦 / 感谢感谢 / 各位小伙伴们如果喜欢 / 记得关注一波up主`定位视频中演示的菜单、面板或按钮。",
+    "在 Vina/PyRx 设置 grid box 与 exhaustiveness，选择配体并运行对接或读取已给出的打分表。",
+    "按 affinity 从低到高排序 pose，标记最佳构象与对应 RMSD/氢键数。",
+    "把最佳 pose 导入 PyMOL 查看结合口袋，调整 cartoon/sticks 显示并保存图像。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/vina_ranked_results.csv`（CSV，列顺序为 Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Docking`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：DOCK_q7hU_5 / 这样我才有动力继续搬运视频呦 / Binding_Energy / Pocket_Residues / 感谢感谢。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1nE411q7hU` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "AutoDock Vina / PyRx / PyMOL + LibreOffice",
+  "category": "docking",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1nE411q7hU",
+    "platform": "bilibili",
+    "platform_id": "BV1nE411q7hU",
+    "url": "https://www.bilibili.com/video/BV1nE411q7hU/",
+    "title": "新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)",
+    "channel": "稻香夫",
+    "duration_s": 747.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      336.2,
+      746.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢) | https://youtu.be/XbMwSLn0swk",
+      "t=336.2s: up主最近在学autodock vina以及moe，如果也有在学的可以交流交流哦 | 新手学autodock vina之如何在ubuntu上安装 | 各位小伙伴们如果喜欢",
+      "t=746.0s: 记得关注一波up主 | 这样我才有动力继续搬运视频呦 | 感谢感谢"
+    ]
+  },
+  "inputs": {
+    "vina_ranked_results_raw.csv": "Ligand,Binding_Energy,Pocket_Residues,Score,QC_Status\nDOCK_q7hU_5,-5.07,469,0.925,review\n各位小伙伴们如果喜欢,-6.48,446,0.642,review\n感谢感谢,-6.9,309,0.592,pass\n记得关注一波up主,-9.63,156,0.637,pass\n这样我才有动力继续搬运视频呦,-5.27,449,0.919,review\nNoise35,0,0,0,0\nDOCK_q7hU_5,-5.07,469,0.925,review\n",
+    "protein.pdb": "HEADER    SYNTHETIC MODEL FROM VIDEO WORKFLOW\nATOM      1  N   ALA A   1      11.104  13.207   2.099  1.00 20.00           N\nATOM      2  CA  ALA A   1      12.560  13.540   2.120  1.00 20.00           C\nATOM      3  C   ALA A   1      13.010  14.980   2.000  1.00 20.00           C\nATOM      4  N   GLY A   2      14.000  15.300   1.800  1.00 20.00           N\nATOM      5  CA  GLY A   2      15.300  15.900   2.000  1.00 20.00           C\nHETATM    6  O   HOH A 101      18.200  19.100   3.200  1.00 30.00           O\nEND\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/vina_ranked_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Ligand,Binding_Energy,Pocket_Residues,Score,QC_Status",
+        "DOCK_q7hU_5,-5.07,469,0.925,review",
+        "各位小伙伴们如果喜欢,-6.48,446,0.642,review",
+        "感谢感谢,-6.9,309,0.592,pass",
+        "记得关注一波up主,-9.63,156,0.637,pass",
+        "这样我才有动力继续搬运视频呦,-5.27,449,0.919,review"
+      ],
+      "must_contain": [
+        "Ligand",
+        "Binding_Energy",
+        "Pocket_Residues",
+        "Score",
+        "QC_Status",
+        "DOCK_q7hU_5",
+        "各位小伙伴们如果喜欢",
+        "感谢感谢"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Ligand",
+        "Binding_Energy",
+        "Pocket_Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Docking": [
+          [
+            "Ligand",
+            "Binding_Energy",
+            "Pocket_Residues",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "DOCK_q7hU_5",
+            "-5.07",
+            "469",
+            "0.925",
+            "review"
+          ],
+          [
+            "各位小伙伴们如果喜欢",
+            "-6.48",
+            "446",
+            "0.642",
+            "review"
+          ],
+          [
+            "感谢感谢",
+            "-6.9",
+            "309",
+            "0.592",
+            "pass"
+          ],
+          [
+            "记得关注一波up主",
+            "-9.63",
+            "156",
+            "0.637",
+            "pass"
+          ],
+          [
+            "这样我才有动力继续搬运视频呦",
+            "-5.27",
+            "449",
+            "0.919",
+            "review"
+          ]
+        ]
+      },
+      "sheet_name": "Docking",
+      "chart": true,
+      "must_contain": [
+        "Ligand",
+        "Binding_Energy",
+        "Pocket_Residues",
+        "Score",
+        "QC_Status",
+        "DOCK_q7hU_5",
+        "各位小伙伴们如果喜欢",
+        "感谢感谢"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "PyRx/Vina 对接评分分析与可视化导出｜新手学autodock vina之如何在ub",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在对接 GUI 中检查结合位点与打分列表，筛选最佳 pose 并生成可核查交付物。 视频主题：新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢)。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/vina_ranked_results_raw.csv`，核对表头（Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Ligand` 升序整理。",
+              "启动 AutoDock Vina / PyRx / PyMOL + LibreOffice；对照视频标题/简介元数据关键词：`这样我才有动力继续搬运视频呦 / 感谢感谢 / 各位小伙伴们如果喜欢 / 记得关注一波up主`定位视频中演示的菜单、面板或按钮。",
+              "在 Vina/PyRx 设置 grid box 与 exhaustiveness，选择配体并运行对接或读取已给出的打分表。",
+              "按 affinity 从低到高排序 pose，标记最佳构象与对应 RMSD/氢键数。",
+              "把最佳 pose 导入 PyMOL 查看结合口袋，调整 cartoon/sticks 显示并保存图像。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/vina_ranked_results.csv`（CSV，列顺序为 Ligand, Binding_Energy, Pocket_Residues, Score, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Docking`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：DOCK_q7hU_5 / 这样我才有动力继续搬运视频呦 / Binding_Energy / Pocket_Residues / 感谢感谢。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1nE411q7hU` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "DOCK_q7hU_5; 这样我才有动力继续搬运视频呦; Binding_Energy; Pocket_Residues; 感谢感谢"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Ligand",
+            "Binding_Energy",
+            "Pocket_Residues",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "DOCK_q7hU_5",
+            "-5.07",
+            "469",
+            "0.925",
+            "review"
+          ],
+          [
+            "各位小伙伴们如果喜欢",
+            "-6.48",
+            "446",
+            "0.642",
+            "review"
+          ],
+          [
+            "感谢感谢",
+            "-6.9",
+            "309",
+            "0.592",
+            "pass"
+          ],
+          [
+            "记得关注一波up主",
+            "-9.63",
+            "156",
+            "0.637",
+            "pass"
+          ],
+          [
+            "这样我才有动力继续搬运视频呦",
+            "-5.27",
+            "449",
+            "0.919",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "DOCK_q7hU_5",
+        "这样我才有动力继续搬运视频呦",
+        "Binding_Energy",
+        "Pocket_Residues",
+        "感谢感谢"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "PyRx/Vina 对接评分分析与可视化导出｜新手学autodock vina之如何在ub",
+      "labels": [
+        "DOCK_q7hU_5",
+        "这样我才有动力继续搬运视频呦",
+        "Binding_Energy",
+        "Pocket_Residues",
+        "感谢感谢"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1nE411q7hU\", \"fields\": [\"Ligand\", \"Binding_Energy\", \"Pocket_Residues\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Binding_Energy",
+        "Pocket_Residues"
+      ]
+    }
+  ],
+  "must_contain": [
+    "DOCK_q7hU_5",
+    "这样我才有动力继续搬运视频呦",
+    "Binding_Energy",
+    "Pocket_Residues",
+    "感谢感谢"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      336.2,
+      746.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 新手学autodock vina之如何在ubuntu上安装(各位小伙伴们如果喜欢，记得关注一波up主，这样我才有动力继续搬运视频呦，感谢感谢) | https://youtu.be/XbMwSLn0swk",
+      "t=336.2s: up主最近在学autodock vina以及moe，如果也有在学的可以交流交流哦 | 新手学autodock vina之如何在ubuntu上安装 | 各位小伙伴们如果喜欢",
+      "t=746.0s: 记得关注一波up主 | 这样我才有动力继续搬运视频呦 | 感谢感谢"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1nE411q7hU",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1nE411q7hU/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1nE411q7hU.json"
+  }
+}

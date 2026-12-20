@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV15f5pzGEnK",
+ "platform": "bilibili",
+ "platform_id": "BV15f5pzGEnK",
+ "source_url": "https://www.bilibili.com/video/BV15f5pzGEnK/",
+ "title": "3. AutoDock分子对接全流程-分子对接盒子设置方法 运行分子对接实践操作过程  AutoDockTools",
+ "channel": "飞羽一击",
+ "language": "zh",
+ "duration_s": 449.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "AutoDock分子对接全流程-分子对接盒子设置方法及运行分子对接实践操作过程 AutoDockTools AutoGrid",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "3. AutoDock分子对接全流程-分子对接盒子设置方法 运行分子对接实践操作过程  AutoDockTools",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 202.1,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "3. AutoDock分子对接全流程-分子对接盒子设置方法 运行分子对接实践操作过程  AutoDockTools 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 448.0,
+   "frac": 0.9,
+   "lines": [
+    "3. AutoDock分子对接全流程-分子对接盒子设置方法 运行分子对接实践操作过程  AutoDockTools 操作步骤",
+    "3. AutoDock分子对接全流程-分子对接盒子设置方法 运行分子对接实践操作过程  AutoDockTools 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

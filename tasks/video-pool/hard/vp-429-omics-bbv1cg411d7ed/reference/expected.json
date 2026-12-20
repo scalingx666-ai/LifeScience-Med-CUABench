@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-429-omics-bbv1cg411d7ed",
+  "title": "转录组/单细胞数据筛选与富集分析｜6. 成分基因与疾病基因Venn图（Venn",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「6. 成分基因与疾病基因Venn图（Venny2.1，微生信）」（https://www.bilibili.com/video/BV1cg411d7Ed/，作者/频道：药学生阿程，时长约 527.9s，证据类型：frame_ocr，证据时间点：42.2, 295.6, 485.6s）。\n任务目标：按视频演示完成表达矩阵/单细胞对象的过滤、差异筛选或富集分析，整理基因指标表并输出 ODS、报告和图件。 视频主题：6. 成分基因与疾病基因Venn图（Venny2.1，微生信）。\n输入位于 /home/cua/data/：\n- `/home/cua/data/differential_genes_summary_raw.csv`: 表格（7 行数据；列：Gene, Log2FC, Adjusted_P, Pathway, Regulation）\n- `/home/cua/data/expression_matrix.csv`: 表格（7 行数据；列：Gene, Log2FC, Adjusted_P, Pathway, Regulation）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/differential_genes_summary_raw.csv`，核对表头（Gene, Log2FC, Adjusted_P, Pathway, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。\n2. 启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`在ret中将共同交集基 / 基因导入List2 / 因复制粘贴保存到excel / 3.点击图片右 / 健保存命名`定位视频中演示的菜单、面板或按钮。\n3. 在 RStudio/Seurat/GEO2R/Galaxy 中载入表达数据，检查样本名、分组与缺失值。\n4. 按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。\n5. 对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/differential_genes_summary.csv`（CSV，列顺序为 Gene, Log2FC, Adjusted_P, Pathway, Regulation，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：nR / 重大小 / Log2FC / Adjusted_P。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1cg411d7Ed` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/differential_genes_summary.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：nR、重大小、Log2FC、Adjusted_P。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示完成表达矩阵/单细胞对象的过滤、差异筛选或富集分析，整理基因指标表并输出 ODS、报告和图件。 视频主题：6. 成分基因与疾病基因Venn图（Venny2.1，微生信）。",
+  "steps": [
+    "打开 `/home/cua/data/differential_genes_summary_raw.csv`，核对表头（Gene, Log2FC, Adjusted_P, Pathway, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+    "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`在ret中将共同交集基 / 基因导入List2 / 因复制粘贴保存到excel / 3.点击图片右 / 健保存命名`定位视频中演示的菜单、面板或按钮。",
+    "在 RStudio/Seurat/GEO2R/Galaxy 中载入表达数据，检查样本名、分组与缺失值。",
+    "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+    "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/differential_genes_summary.csv`（CSV，列顺序为 Gene, Log2FC, Adjusted_P, Pathway, Regulation，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：nR / 重大小 / Log2FC / Adjusted_P。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1cg411d7Ed` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice",
+  "category": "omics",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1cg411d7Ed",
+    "platform": "bilibili",
+    "platform_id": "BV1cg411d7Ed",
+    "url": "https://www.bilibili.com/video/BV1cg411d7Ed/",
+    "title": "6. 成分基因与疾病基因Venn图（Venny2.1，微生信）",
+    "channel": "药学生阿程",
+    "duration_s": 527.9,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      42.2,
+      295.6,
+      485.6
+    ],
+    "ocr_excerpt": [
+      "t=42.2s: D | 送于些设间锁理学换作少爱 | 文 | 开始 | 周入 | Rt | 开X工具 | 会员专享",
+      "t=295.6s: D | 理学换作少验 | 加上H8区吧4716个 | 国 | 国工作 | 三文月 | 始 | 公式",
+      "t=485.6s: 口 | ve·投R | 生免在线文氏（×十 | X | 个 | C | https://on.bing.com/s | earch2q=venn@Bkqs=SC&pqvverrbu+&sc=8-T6icvid"
+    ]
+  },
+  "inputs": {
+    "differential_genes_summary_raw.csv": "Gene,Log2FC,Adjusted_P,Pathway,Regulation\nnR,0.5,0.0001,Apoptosis,Up\nveey2.1.0,2.97,0.0461,Signal_transduction,Up\n健保存命名,-1.09,0.0032,Signal_transduction,Up\n送于些设间锁理学换作少爱,0.81,0.021,Apoptosis,Down\n重大小,0.59,0.0072,Metabolism,Down\nNoise78,0,0,0,0\nnR,0.5,0.0001,Apoptosis,Up\n",
+    "expression_matrix.csv": "Gene,Log2FC,Adjusted_P,Pathway,Regulation\n送于些设间锁理学换作少爱,0.81,0.021,Apoptosis,Down\n重大小,0.59,0.0072,Metabolism,Down\nNoise84,0,0,0,0\nnR,0.5,0.0001,Apoptosis,Up\nnR,0.5,0.0001,Apoptosis,Up\nveey2.1.0,2.97,0.0461,Signal_transduction,Up\n健保存命名,-1.09,0.0032,Signal_transduction,Up\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/differential_genes_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Gene,Log2FC,Adjusted_P,Pathway,Regulation",
+        "nR,0.5,0.0001,Apoptosis,Up",
+        "veey2.1.0,2.97,0.0461,Signal_transduction,Up",
+        "健保存命名,-1.09,0.0032,Signal_transduction,Up",
+        "送于些设间锁理学换作少爱,0.81,0.021,Apoptosis,Down",
+        "重大小,0.59,0.0072,Metabolism,Down"
+      ],
+      "must_contain": [
+        "Gene",
+        "Log2FC",
+        "Adjusted_P",
+        "Pathway",
+        "Regulation",
+        "nR",
+        "veey2.1.0",
+        "健保存命名"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Gene",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Omics": [
+          [
+            "Gene",
+            "Log2FC",
+            "Adjusted_P",
+            "Pathway",
+            "Regulation"
+          ],
+          [
+            "nR",
+            "0.5",
+            "0.0001",
+            "Apoptosis",
+            "Up"
+          ],
+          [
+            "veey2.1.0",
+            "2.97",
+            "0.0461",
+            "Signal_transduction",
+            "Up"
+          ],
+          [
+            "健保存命名",
+            "-1.09",
+            "0.0032",
+            "Signal_transduction",
+            "Up"
+          ],
+          [
+            "送于些设间锁理学换作少爱",
+            "0.81",
+            "0.021",
+            "Apoptosis",
+            "Down"
+          ],
+          [
+            "重大小",
+            "0.59",
+            "0.0072",
+            "Metabolism",
+            "Down"
+          ]
+        ]
+      },
+      "sheet_name": "Omics",
+      "chart": true,
+      "must_contain": [
+        "Gene",
+        "Log2FC",
+        "Adjusted_P",
+        "Pathway",
+        "Regulation",
+        "nR",
+        "veey2.1.0",
+        "健保存命名"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "转录组/单细胞数据筛选与富集分析｜6. 成分基因与疾病基因Venn图（Venn",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示完成表达矩阵/单细胞对象的过滤、差异筛选或富集分析，整理基因指标表并输出 ODS、报告和图件。 视频主题：6. 成分基因与疾病基因Venn图（Venny2.1，微生信）。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/differential_genes_summary_raw.csv`，核对表头（Gene, Log2FC, Adjusted_P, Pathway, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+              "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`在ret中将共同交集基 / 基因导入List2 / 因复制粘贴保存到excel / 3.点击图片右 / 健保存命名`定位视频中演示的菜单、面板或按钮。",
+              "在 RStudio/Seurat/GEO2R/Galaxy 中载入表达数据，检查样本名、分组与缺失值。",
+              "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+              "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/differential_genes_summary.csv`（CSV，列顺序为 Gene, Log2FC, Adjusted_P, Pathway, Regulation，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：nR / 重大小 / Log2FC / Adjusted_P。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1cg411d7Ed` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "nR; 重大小; Log2FC; Adjusted_P"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Gene",
+            "Log2FC",
+            "Adjusted_P",
+            "Pathway",
+            "Regulation"
+          ],
+          [
+            "nR",
+            "0.5",
+            "0.0001",
+            "Apoptosis",
+            "Up"
+          ],
+          [
+            "veey2.1.0",
+            "2.97",
+            "0.0461",
+            "Signal_transduction",
+            "Up"
+          ],
+          [
+            "健保存命名",
+            "-1.09",
+            "0.0032",
+            "Signal_transduction",
+            "Up"
+          ],
+          [
+            "送于些设间锁理学换作少爱",
+            "0.81",
+            "0.021",
+            "Apoptosis",
+            "Down"
+          ],
+          [
+            "重大小",
+            "0.59",
+            "0.0072",
+            "Metabolism",
+            "Down"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "nR",
+        "重大小",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "转录组/单细胞数据筛选与富集分析｜6. 成分基因与疾病基因Venn图（Venn",
+      "labels": [
+        "nR",
+        "重大小",
+        "Log2FC",
+        "Adjusted_P"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1cg411d7Ed\", \"fields\": [\"Gene\", \"Log2FC\", \"Adjusted_P\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    }
+  ],
+  "must_contain": [
+    "nR",
+    "重大小",
+    "Log2FC",
+    "Adjusted_P"
+  ],
+  "evidence": {
+    "timestamps": [
+      42.2,
+      295.6,
+      485.6
+    ],
+    "ocr_excerpt": [
+      "t=42.2s: D | 送于些设间锁理学换作少爱 | 文 | 开始 | 周入 | Rt | 开X工具 | 会员专享",
+      "t=295.6s: D | 理学换作少验 | 加上H8区吧4716个 | 国 | 国工作 | 三文月 | 始 | 公式",
+      "t=485.6s: 口 | ve·投R | 生免在线文氏（×十 | X | 个 | C | https://on.bing.com/s | earch2q=venn@Bkqs=SC&pqvverrbu+&sc=8-T6icvid"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1cg411d7Ed",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1cg411d7Ed/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1cg411d7Ed.json"
+  }
+}

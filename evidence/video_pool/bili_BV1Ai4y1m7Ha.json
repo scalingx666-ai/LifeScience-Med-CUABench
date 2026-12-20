@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Ai4y1m7Ha",
+ "platform": "bilibili",
+ "platform_id": "BV1Ai4y1m7Ha",
+ "source_url": "https://www.bilibili.com/video/BV1Ai4y1m7Ha/",
+ "title": "自噬流荧光数据处理方法",
+ "channel": "小恒学术",
+ "language": "zh",
+ "duration_s": 369.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "PDF资料:\n\n链接：https://pan.baidu.com/s/12Jr9Atpa7nWohXh07o_8Mw \n提取码：gmq2",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "自噬流荧光数据处理方法",
+    "PDF资料:"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 166.1,
+   "frac": 0.45,
+   "lines": [
+    "PDF资料:",
+    "链接：https://pan.baidu.com/s/12Jr9Atpa7nWohXh07o_8Mw"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 368.0,
+   "frac": 0.9,
+   "lines": [
+    "链接：https://pan.baidu.com/s/12Jr9Atpa7nWohXh07o_8Mw",
+    "提取码：gmq2"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

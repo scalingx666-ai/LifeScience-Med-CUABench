@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-318-structural-bbv15tau6yeip",
+  "title": "PyMOL 蛋白结构选择、着色与测量｜科研技能系列教程之ChimeraX（1）：认",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「科研技能系列教程之ChimeraX（1）：认识 ChimeraX」（https://www.bilibili.com/video/BV15TaU6yEip/，作者/频道：未知，时长约 230.4s，证据类型：frame_ocr，证据时间点：23.0, 133.6, 207.4s）。\n任务目标：按视频演示在结构可视化 GUI 中加载 PDB、执行选择/着色/测量与视图设置，整理结构统计表并生成 ODS、报告和 PNG 图。 视频主题：科研技能系列教程之ChimeraX（1）：认识 ChimeraX。\n输入位于 /home/cua/data/：\n- `/home/cua/data/structure_selection_summary_raw.csv`: 表格（6 行数据；列：Structure, Chain, Residues, Score, QC_Status）\n- `/home/cua/data/protein.pdb`: PDB 结构文件（含蛋白 ATOM 与 HETATM 记录）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/structure_selection_summary_raw.csv`，核对表头（Structure, Chain, Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Structure` 升序整理。\n2. 启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`SetosIochFe / SOLDA / tneohdSE.SE1E14DKoS8Ll / boec-Cl-gyorobjoodio / 269_sa3`定位视频中演示的菜单、面板或按钮。\n3. 加载 /home/cua/data/protein.pdb，在对象面板检查链 A/B 与 HETATM 配体记录。\n4. 使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。\n5. 执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/structure_selection_summary.csv`（CSV，列顺序为 Structure, Chain, Residues, Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：andkoxel / 认识ChimeraX / Chain / Residues。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/structure_selection_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：andkoxel、认识ChimeraX、Chain、Residues。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在结构可视化 GUI 中加载 PDB、执行选择/着色/测量与视图设置，整理结构统计表并生成 ODS、报告和 PNG 图。 视频主题：科研技能系列教程之ChimeraX（1）：认识 ChimeraX。",
+  "steps": [
+    "打开 `/home/cua/data/structure_selection_summary_raw.csv`，核对表头（Structure, Chain, Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Structure` 升序整理。",
+    "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`SetosIochFe / SOLDA / tneohdSE.SE1E14DKoS8Ll / boec-Cl-gyorobjoodio / 269_sa3`定位视频中演示的菜单、面板或按钮。",
+    "加载 /home/cua/data/protein.pdb，在对象面板检查链 A/B 与 HETATM 配体记录。",
+    "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+    "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/structure_selection_summary.csv`（CSV，列顺序为 Structure, Chain, Residues, Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：andkoxel / 认识ChimeraX / Chain / Residues。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "PyMOL / ChimeraX / VMD / Avogadro + LibreOffice",
+  "category": "structural",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV15TaU6yEip",
+    "platform": "bilibili",
+    "platform_id": "BV15TaU6yEip",
+    "url": "https://www.bilibili.com/video/BV15TaU6yEip/",
+    "title": "科研技能系列教程之ChimeraX（1）：认识 ChimeraX",
+    "channel": "",
+    "duration_s": 230.4,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      23.0,
+      133.6,
+      207.4
+    ],
+    "ocr_excerpt": [
+      "t=23.0s: 本节视频你将学到什么？ | 01 | 认识ChimeraX | 了解它在冷冻电镜与结构生物学中的主要用途 | 02 | 理解结构数据 | 区分atomicmodel与cryo-EMdensitymap | 经常看到的原子模型和密度图",
+      "t=133.6s: Se!tosIochFe | SOLDA | 88 | 日 | S | tneohdSE.SE1E14DKoS8Lldn | 2-kladoyb-1-lewy-So-gymol-3 | nasymndenLott(pbopaygyot:1-po",
+      "t=207.4s: 5.我们的目标：复现NatureFig.2c | CIV | CIV | 这张图包含了很多我们后面要学习的chimerax的基础操作"
+    ]
+  },
+  "inputs": {
+    "structure_selection_summary_raw.csv": "Structure,Chain,Residues,Score,QC_Status\nandkoxel,B,465,0.799,pass\nE检当然组90eDg91Fg24_42225,C,386,0.563,pass\nRO,B,160,0.576,pass\n认识ChimeraX,A,207,0.555,review\nNoise76,0,0,0,0\nandkoxel,B,465,0.799,pass\n",
+    "protein.pdb": "HEADER    SYNTHETIC MODEL FROM VIDEO WORKFLOW\nATOM      1  N   ALA A   1      11.104  13.207   2.099  1.00 20.00           N\nATOM      2  CA  ALA A   1      12.560  13.540   2.120  1.00 20.00           C\nATOM      3  C   ALA A   1      13.010  14.980   2.000  1.00 20.00           C\nATOM      4  N   GLY A   2      14.000  15.300   1.800  1.00 20.00           N\nATOM      5  CA  GLY A   2      15.300  15.900   2.000  1.00 20.00           C\nHETATM    6  O   HOH A 101      18.200  19.100   3.200  1.00 30.00           O\nEND\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/structure_selection_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Structure,Chain,Residues,Score,QC_Status",
+        "andkoxel,B,465,0.799,pass",
+        "E检当然组90eDg91Fg24_42225,C,386,0.563,pass",
+        "RO,B,160,0.576,pass",
+        "认识ChimeraX,A,207,0.555,review"
+      ],
+      "must_contain": [
+        "Structure",
+        "Chain",
+        "Residues",
+        "Score",
+        "QC_Status",
+        "andkoxel",
+        "E检当然组90eDg91Fg24_42225",
+        "RO"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Structure",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Structure": [
+          [
+            "Structure",
+            "Chain",
+            "Residues",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "andkoxel",
+            "B",
+            "465",
+            "0.799",
+            "pass"
+          ],
+          [
+            "E检当然组90eDg91Fg24_42225",
+            "C",
+            "386",
+            "0.563",
+            "pass"
+          ],
+          [
+            "RO",
+            "B",
+            "160",
+            "0.576",
+            "pass"
+          ],
+          [
+            "认识ChimeraX",
+            "A",
+            "207",
+            "0.555",
+            "review"
+          ]
+        ]
+      },
+      "sheet_name": "Structure",
+      "chart": false,
+      "must_contain": [
+        "Structure",
+        "Chain",
+        "Residues",
+        "Score",
+        "QC_Status",
+        "andkoxel",
+        "E检当然组90eDg91Fg24_42225",
+        "RO"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "PyMOL 蛋白结构选择、着色与测量｜科研技能系列教程之ChimeraX（1）：认",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在结构可视化 GUI 中加载 PDB、执行选择/着色/测量与视图设置，整理结构统计表并生成 ODS、报告和 PNG 图。 视频主题：科研技能系列教程之ChimeraX（1）：认识 ChimeraX。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/structure_selection_summary_raw.csv`，核对表头（Structure, Chain, Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Structure` 升序整理。",
+              "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`SetosIochFe / SOLDA / tneohdSE.SE1E14DKoS8Ll / boec-Cl-gyorobjoodio / 269_sa3`定位视频中演示的菜单、面板或按钮。",
+              "加载 /home/cua/data/protein.pdb，在对象面板检查链 A/B 与 HETATM 配体记录。",
+              "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+              "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/structure_selection_summary.csv`（CSV，列顺序为 Structure, Chain, Residues, Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：andkoxel / 认识ChimeraX / Chain / Residues。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "andkoxel; 认识ChimeraX; Chain; Residues"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Structure",
+            "Chain",
+            "Residues",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "andkoxel",
+            "B",
+            "465",
+            "0.799",
+            "pass"
+          ],
+          [
+            "E检当然组90eDg91Fg24_42225",
+            "C",
+            "386",
+            "0.563",
+            "pass"
+          ],
+          [
+            "RO",
+            "B",
+            "160",
+            "0.576",
+            "pass"
+          ],
+          [
+            "认识ChimeraX",
+            "A",
+            "207",
+            "0.555",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "andkoxel",
+        "认识ChimeraX",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "PyMOL 蛋白结构选择、着色与测量｜科研技能系列教程之ChimeraX（1）：认",
+      "labels": [
+        "andkoxel",
+        "认识ChimeraX",
+        "Chain",
+        "Residues"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "andkoxel",
+    "认识ChimeraX",
+    "Chain",
+    "Residues"
+  ],
+  "evidence": {
+    "timestamps": [
+      23.0,
+      133.6,
+      207.4
+    ],
+    "ocr_excerpt": [
+      "t=23.0s: 本节视频你将学到什么？ | 01 | 认识ChimeraX | 了解它在冷冻电镜与结构生物学中的主要用途 | 02 | 理解结构数据 | 区分atomicmodel与cryo-EMdensitymap | 经常看到的原子模型和密度图",
+      "t=133.6s: Se!tosIochFe | SOLDA | 88 | 日 | S | tneohdSE.SE1E14DKoS8Lldn | 2-kladoyb-1-lewy-So-gymol-3 | nasymndenLott(pbopaygyot:1-po",
+      "t=207.4s: 5.我们的目标：复现NatureFig.2c | CIV | CIV | 这张图包含了很多我们后面要学习的chimerax的基础操作"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV15TaU6yEip",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV15TaU6yEip/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV15TaU6yEip.json"
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_ICttppqSDxU",
+ "platform": "youtube",
+ "platform_id": "ICttppqSDxU",
+ "source_url": "https://www.youtube.com/watch?v=ICttppqSDxU",
+ "title": "Graphpad Prism - one way ANOVA",
+ "channel": "Dory Video",
+ "language": "en",
+ "duration_s": 363.0,
+ "query": "GraphPad Prism one-way ANOVA tutorial",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:35:05+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Graphpad Prism - one way ANOVA",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism one-way ANOVA tutorial",
+    "Software family: statistics",
+    "Language: en",
+    "Graphpad Prism",
+    "one way ANOVA"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 163.3,
+   "frac": 0.45,
+   "lines": [
+    "Graphpad Prism - one way ANOVA",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism one-way ANOVA tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 362.0,
+   "frac": 0.9,
+   "lines": [
+    "Graphpad Prism - one way ANOVA",
+    "Channel: Dory Video",
+    "Search query: GraphPad Prism one-way ANOVA tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

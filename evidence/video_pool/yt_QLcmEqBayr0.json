@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_QLcmEqBayr0",
+ "platform": "youtube",
+ "platform_id": "QLcmEqBayr0",
+ "source_url": "https://www.youtube.com/watch?v=QLcmEqBayr0",
+ "title": "How to Use the NCBI’s Bioinformatics Tools and Databases",
+ "channel": "Science Buddies",
+ "language": "en",
+ "duration_s": 683.0,
+ "query": "NCBI BLAST tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:31+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to Use the NCBI’s Bioinformatics Tools and Databases",
+    "Channel: Science Buddies",
+    "Search query: NCBI BLAST tutorial",
+    "Software family: cloning",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 307.4,
+   "frac": 0.45,
+   "lines": [
+    "How to Use the NCBI’s Bioinformatics Tools and Databases",
+    "Channel: Science Buddies",
+    "Search query: NCBI BLAST tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 682.0,
+   "frac": 0.9,
+   "lines": [
+    "How to Use the NCBI’s Bioinformatics Tools and Databases",
+    "Channel: Science Buddies",
+    "Search query: NCBI BLAST tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

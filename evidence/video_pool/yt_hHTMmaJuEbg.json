@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_hHTMmaJuEbg",
+ "platform": "youtube",
+ "platform_id": "hHTMmaJuEbg",
+ "source_url": "https://www.youtube.com/watch?v=hHTMmaJuEbg",
+ "title": "How to Construct a Phylogenetic Tree in MEGA 11: A Step-by-Step Guide",
+ "channel": "Learn-at-ease",
+ "language": "en",
+ "duration_s": 828.0,
+ "query": "MEGA software phylogenetic tree tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:26+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to Construct a Phylogenetic Tree in MEGA 11: A Step-by-Step Guide",
+    "Channel: Learn-at-ease",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning",
+    "Language: en",
+    "How to Construct a Phylogenetic Tree in MEGA 11",
+    "A Step",
+    "Step Guide"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 372.6,
+   "frac": 0.45,
+   "lines": [
+    "How to Construct a Phylogenetic Tree in MEGA 11: A Step-by-Step Guide",
+    "Channel: Learn-at-ease",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 827.0,
+   "frac": 0.9,
+   "lines": [
+    "How to Construct a Phylogenetic Tree in MEGA 11: A Step-by-Step Guide",
+    "Channel: Learn-at-ease",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

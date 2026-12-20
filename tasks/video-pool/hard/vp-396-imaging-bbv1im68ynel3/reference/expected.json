@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-396-imaging-bbv1im68ynel3",
+  "title": "3D Slicer/ITK-SNAP 影像分割与体积统计｜《医学影像信息学》期末考试模拟试卷+答案",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「《医学影像信息学》期末考试模拟试卷+答案」（https://www.bilibili.com/video/BV1iM68YnEL3/，作者/频道：Perfect海小小，时长约 199.1s，证据类型：frame_ocr，证据时间点：19.9, 115.5, 179.1s）。\n任务目标：复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：《医学影像信息学》期末考试模拟试卷+答案。\n输入位于 /home/cua/data/：\n- `/home/cua/data/segmentation_metrics_raw.csv`: 表格（7 行数据；列：Series, Slice_Count, ROI_Volume, Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Series, Slice_Count, ROI_Volume, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。\n2. 启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`7.容积重建 / 8.均方根误差等答案不唯一 / 9.相似 / 10.加密 / 11.精准`定位视频中演示的菜单、面板或按钮。\n3. 调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。\n4. 编辑分割掩膜，检查边界并计算感兴趣区体积/面积。\n5. 切换多平面重建/3D 视图，设置透明度与颜色映射。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：10.加密 / 弧临的挑战 / Slice_Count / ROI_Volume。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1iM68YnEL3` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/segmentation_metrics.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：10.加密、弧临的挑战、Slice_Count、ROI_Volume。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：《医学影像信息学》期末考试模拟试卷+答案。",
+  "steps": [
+    "打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。",
+    "启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`7.容积重建 / 8.均方根误差等答案不唯一 / 9.相似 / 10.加密 / 11.精准`定位视频中演示的菜单、面板或按钮。",
+    "调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。",
+    "编辑分割掩膜，检查边界并计算感兴趣区体积/面积。",
+    "切换多平面重建/3D 视图，设置透明度与颜色映射。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：10.加密 / 弧临的挑战 / Slice_Count / ROI_Volume。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1iM68YnEL3` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice",
+  "category": "imaging",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1iM68YnEL3",
+    "platform": "bilibili",
+    "platform_id": "BV1iM68YnEL3",
+    "url": "https://www.bilibili.com/video/BV1iM68YnEL3/",
+    "title": "《医学影像信息学》期末考试模拟试卷+答案",
+    "channel": "Perfect海小小",
+    "duration_s": 199.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      19.9,
+      115.5,
+      179.1
+    ],
+    "ocr_excerpt": [
+      "t=19.9s: 5.在医学影像中，提高空间分辨率会导致（） | A.图像对比度增加B.图像噪声降低C.图像细节更清账D.扫猫时间缩短 | 6.医学影像数据库管理系统的主要作用是（） | A.存储影像数据B.管理影像数据的存储、检索和更新C.显示影像数据D.传输影像数据 | 7.以下关于医学影像信息学中的密像后处理技术，错误的是（） | A.可以对图像进行三维重建B.能进行函像滤波增强C.可改变密像的原始采集数据D.有助于提高诊断准确性 | 8.对于DICOM标准，以下说法正确的是（） | A.只适用于CT影像B.规定了医学影像的传",
+      "t=115.5s: 12.医学影像信息系统（PACS）的工作流程如下： | 影像采集：通过各种影像设备（如X光机、CT、MRI等）获取患者的医学影像数据。 | 影像传输：将采集到的影像数据通过网络传输到影像存储服务器。 | 影像存储：存健服务器对影像数据进行分类存储，以便后续检索和调用。 | 影像检索与调用：医生在需要时，通过影像显示工作站从存健服务器中检索并调用患者的影像数据， | 影像显示与处理：在工作站上对影像进行显示、调整对比度、放大小等处理，以便进行诊断分析。 | 诊断报告：医生根据影像分析结果措写诊断报告，并可将报告与影像",
+      "t=179.1s: 源的合理利用。 | 临床决策支持系统：结合患者的影像数据、临床症状、病史等信息，为医生提供诊断和治疗决策的参考。 | 例在骨科手术中，根据患者的骨終影像数据和身体状况，系统可以推荐合适的手术方案、植入物规格 | 等，提高手术的成功率和效果。 | 总之，医学影像信息学在现代医学中发挥着极为重要的作用，随着技术的不断发展，将持续推动医学诊断和治疗 | 水平向更高层次迈进。 | 更多复习资料关注公众号【苏枫资料圈】 | 获取更多电子版：关注公众号【苏枫资料圈】"
+    ]
+  },
+  "inputs": {
+    "segmentation_metrics_raw.csv": "Series,Slice_Count,ROI_Volume,Score,QC_Status\n6.医学数字成像和通信标准,4,48.0,0.726,pass\n二填空题,37,177.5,0.829,pass\n弧临的挑战,228,361.1,0.687,pass\nNoise97,0,0,0,0\n10.加密,36,91.7,0.888,pass\n10.加密,36,91.7,0.888,pass\n2.图像的数字化包括采样和两个步器,41,345.4,0.706,pass\n",
+    "image_metadata.csv": "Series,Slice_Count,ROI_Volume,Score,QC_Status\n二填空题,37,177.5,0.829,pass\n弧临的挑战,228,361.1,0.687,pass\nNoise29,0,0,0,0\n10.加密,36,91.7,0.888,pass\n10.加密,36,91.7,0.888,pass\n2.图像的数字化包括采样和两个步器,41,345.4,0.706,pass\n6.医学数字成像和通信标准,4,48.0,0.726,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/segmentation_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Series,Slice_Count,ROI_Volume,Score,QC_Status",
+        "10.加密,36,91.7,0.888,pass",
+        "2.图像的数字化包括采样和两个步器,41,345.4,0.706,pass",
+        "6.医学数字成像和通信标准,4,48.0,0.726,pass",
+        "二填空题,37,177.5,0.829,pass",
+        "弧临的挑战,228,361.1,0.687,pass"
+      ],
+      "must_contain": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume",
+        "Score",
+        "QC_Status",
+        "10.加密",
+        "2.图像的数字化包括采样和两个步器",
+        "6.医学数字成像和通信标准"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Imaging": [
+          [
+            "Series",
+            "Slice_Count",
+            "ROI_Volume",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "10.加密",
+            "36",
+            "91.7",
+            "0.888",
+            "pass"
+          ],
+          [
+            "2.图像的数字化包括采样和两个步器",
+            "41",
+            "345.4",
+            "0.706",
+            "pass"
+          ],
+          [
+            "6.医学数字成像和通信标准",
+            "4",
+            "48.0",
+            "0.726",
+            "pass"
+          ],
+          [
+            "二填空题",
+            "37",
+            "177.5",
+            "0.829",
+            "pass"
+          ],
+          [
+            "弧临的挑战",
+            "228",
+            "361.1",
+            "0.687",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Imaging",
+      "chart": true,
+      "must_contain": [
+        "Series",
+        "Slice_Count",
+        "ROI_Volume",
+        "Score",
+        "QC_Status",
+        "10.加密",
+        "2.图像的数字化包括采样和两个步器",
+        "6.医学数字成像和通信标准"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "3D Slicer/ITK-SNAP 影像分割与体积统计｜《医学影像信息学》期末考试模拟试卷+答案",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的影像浏览、ROI/分割编辑与三维视图设置，核对测量结果。 视频主题：《医学影像信息学》期末考试模拟试卷+答案。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/segmentation_metrics_raw.csv`，核对表头（Series, Slice_Count, ROI_Volume, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Series` 升序整理。",
+              "启动 3D Slicer / ITK-SNAP / Horos / OHIF + LibreOffice；对照视频 OCR 关键界面/字段：`7.容积重建 / 8.均方根误差等答案不唯一 / 9.相似 / 10.加密 / 11.精准`定位视频中演示的菜单、面板或按钮。",
+              "调整窗宽窗位/阈值，使用 Threshold/Segment Editor 或区域生长创建分割。",
+              "编辑分割掩膜，检查边界并计算感兴趣区体积/面积。",
+              "切换多平面重建/3D 视图，设置透明度与颜色映射。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/segmentation_metrics.csv`（CSV，列顺序为 Series, Slice_Count, ROI_Volume, Score, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Imaging`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：10.加密 / 弧临的挑战 / Slice_Count / ROI_Volume。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1iM68YnEL3` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "10.加密; 弧临的挑战; Slice_Count; ROI_Volume"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Series",
+            "Slice_Count",
+            "ROI_Volume",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "10.加密",
+            "36",
+            "91.7",
+            "0.888",
+            "pass"
+          ],
+          [
+            "2.图像的数字化包括采样和两个步器",
+            "41",
+            "345.4",
+            "0.706",
+            "pass"
+          ],
+          [
+            "6.医学数字成像和通信标准",
+            "4",
+            "48.0",
+            "0.726",
+            "pass"
+          ],
+          [
+            "二填空题",
+            "37",
+            "177.5",
+            "0.829",
+            "pass"
+          ],
+          [
+            "弧临的挑战",
+            "228",
+            "361.1",
+            "0.687",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "10.加密",
+        "弧临的挑战",
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "3D Slicer/ITK-SNAP 影像分割与体积统计｜《医学影像信息学》期末考试模拟试卷+答案",
+      "labels": [
+        "10.加密",
+        "弧临的挑战",
+        "Slice_Count",
+        "ROI_Volume"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1iM68YnEL3\", \"fields\": [\"Series\", \"Slice_Count\", \"ROI_Volume\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Slice_Count",
+        "ROI_Volume"
+      ]
+    }
+  ],
+  "must_contain": [
+    "10.加密",
+    "弧临的挑战",
+    "Slice_Count",
+    "ROI_Volume"
+  ],
+  "evidence": {
+    "timestamps": [
+      19.9,
+      115.5,
+      179.1
+    ],
+    "ocr_excerpt": [
+      "t=19.9s: 5.在医学影像中，提高空间分辨率会导致（） | A.图像对比度增加B.图像噪声降低C.图像细节更清账D.扫猫时间缩短 | 6.医学影像数据库管理系统的主要作用是（） | A.存储影像数据B.管理影像数据的存储、检索和更新C.显示影像数据D.传输影像数据 | 7.以下关于医学影像信息学中的密像后处理技术，错误的是（） | A.可以对图像进行三维重建B.能进行函像滤波增强C.可改变密像的原始采集数据D.有助于提高诊断准确性 | 8.对于DICOM标准，以下说法正确的是（） | A.只适用于CT影像B.规定了医学影像的传",
+      "t=115.5s: 12.医学影像信息系统（PACS）的工作流程如下： | 影像采集：通过各种影像设备（如X光机、CT、MRI等）获取患者的医学影像数据。 | 影像传输：将采集到的影像数据通过网络传输到影像存储服务器。 | 影像存储：存健服务器对影像数据进行分类存储，以便后续检索和调用。 | 影像检索与调用：医生在需要时，通过影像显示工作站从存健服务器中检索并调用患者的影像数据， | 影像显示与处理：在工作站上对影像进行显示、调整对比度、放大小等处理，以便进行诊断分析。 | 诊断报告：医生根据影像分析结果措写诊断报告，并可将报告与影像",
+      "t=179.1s: 源的合理利用。 | 临床决策支持系统：结合患者的影像数据、临床症状、病史等信息，为医生提供诊断和治疗决策的参考。 | 例在骨科手术中，根据患者的骨終影像数据和身体状况，系统可以推荐合适的手术方案、植入物规格 | 等，提高手术的成功率和效果。 | 总之，医学影像信息学在现代医学中发挥着极为重要的作用，随着技术的不断发展，将持续推动医学诊断和治疗 | 水平向更高层次迈进。 | 更多复习资料关注公众号【苏枫资料圈】 | 获取更多电子版：关注公众号【苏枫资料圈】"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1iM68YnEL3",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1iM68YnEL3/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1iM68YnEL3.json"
+  }
+}

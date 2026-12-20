@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1vmubzjEKU",
+ "platform": "bilibili",
+ "platform_id": "BV1vmubzjEKU",
+ "source_url": "https://www.bilibili.com/video/BV1vmubzjEKU/",
+ "title": "【SnapGene安装教程（附安装包+激活工具)】SnapGene永久免费使用SnapGene 下载、安装 激活 SnapGene 最新版  全过程 科研必备软",
+ "channel": "魔法契约书n",
+ "language": "zh",
+ "duration_s": 177.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:51+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "【佰DU网盘】 https://pan.baidu.com/s/1-IM6O1ZgUL4g8S09vsDvlg?pwd=ecpd \n【数百款专业软件】：51kuku.com",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【SnapGene安装教程（附安装包+激活工具)】SnapGene永久免费使用SnapGene 下载、安装 激活 SnapGene 最新版  全过程 科研必备软",
+    "【数百款专业软件】：51kuku.com"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 79.7,
+   "frac": 0.45,
+   "lines": [
+    "【SnapGene安装教程",
+    "附安装包+激活工具"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 176.0,
+   "frac": 0.9,
+   "lines": [
+    "】SnapGene永久免费使用SnapGene 下载",
+    "安装 激活 SnapGene 最新版  全过程 科研必备软"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

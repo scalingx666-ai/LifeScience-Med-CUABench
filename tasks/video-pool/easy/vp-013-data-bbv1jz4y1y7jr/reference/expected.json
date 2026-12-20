@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-013-data-bbv1jz4y1y7jr",
+  "title": "无代码数据流节点配置与结果导出｜如何导入和导出KNIME工作流程（How t",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「如何导入和导出KNIME工作流程（How to import and export KNIME Workflows）」（https://www.bilibili.com/video/BV1Jz4y1y7JR/，作者/频道：coderoom，时长约 377.1s，证据类型：frame_ocr，证据时间点：37.7, 218.7, 339.4s）。\n任务目标：复现视频中的节点连接、列类型设置与模型/图表检查流程，导出可核查结果。 视频主题：如何导入和导出KNIME工作流程（How to import and export KNIME Workflows）。\n输入位于 /home/cua/data/：\n- `/home/cua/data/data_profile_raw.csv`: 表格（5 行数据；列：Node_Output, Rows, Features, Score, QC_Status）\n- `/home/cua/data/source_records.csv`: 表格（5 行数据；列：Node_Output, Rows, Features, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/data_profile_raw.csv`，核对表头（Node_Output, Rows, Features, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node_Output` 升序整理。\n2. 启动 KNIME / Orange / LibreOffice Calc；对照视频 OCR 关键界面/字段：`Eee / Export_fromFile / ToimportaWorkflowfromF / InTopMenuselectFile / ImportKNiMEWorkflow`定位视频中演示的菜单、面板或按钮。\n3. 连接 Filter/Deduplicate 节点，删除 Noise 占位行与重复记录。\n4. 添加 GroupBy/Statistics 或模型节点，检查输出表和特征统计。\n5. 连接 Scatter Plot/Box Plot 节点并设置颜色与坐标轴。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/data_profile.csv`（CSV，列顺序为 Node_Output, Rows, Features, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/data_profile_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：LON / Von32 / Rows / Features。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/data_profile.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：LON、Von32、Rows、Features。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的节点连接、列类型设置与模型/图表检查流程，导出可核查结果。 视频主题：如何导入和导出KNIME工作流程（How to import and export KNIME Workflows）。",
+  "steps": [
+    "打开 `/home/cua/data/data_profile_raw.csv`，核对表头（Node_Output, Rows, Features, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node_Output` 升序整理。",
+    "启动 KNIME / Orange / LibreOffice Calc；对照视频 OCR 关键界面/字段：`Eee / Export_fromFile / ToimportaWorkflowfromF / InTopMenuselectFile / ImportKNiMEWorkflow`定位视频中演示的菜单、面板或按钮。",
+    "连接 Filter/Deduplicate 节点，删除 Noise 占位行与重复记录。",
+    "添加 GroupBy/Statistics 或模型节点，检查输出表和特征统计。",
+    "连接 Scatter Plot/Box Plot 节点并设置颜色与坐标轴。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/data_profile.csv`（CSV，列顺序为 Node_Output, Rows, Features, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/data_profile_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：LON / Von32 / Rows / Features。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "KNIME / Orange / LibreOffice Calc",
+  "category": "data",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1Jz4y1y7JR",
+    "platform": "bilibili",
+    "platform_id": "BV1Jz4y1y7JR",
+    "url": "https://www.bilibili.com/video/BV1Jz4y1y7JR/",
+    "title": "如何导入和导出KNIME工作流程（How to import and export KNIME Workflows）",
+    "channel": "coderoom",
+    "duration_s": 377.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      37.7,
+      218.7,
+      339.4
+    ],
+    "ocr_excerpt": [
+      "t=37.7s: Import/Export fromFile | ToimportaWorkflowfromFile: | InTopMenu,selectFile->ImportKNiMEWorkflow | Navigate to.knwf or.knar file | Select destination Folder in LOCAL workspace | Followtheinstructionstoimportit | 导航到文件，然后按照说明输入我正在使用的工作流程 | 2016KNIME.com AG.AI Ri",
+      "t=218.7s: 1OCASGWy | CUDvxooes | CpOONMOA() | Md | Von32 | Thenyou enable this | flag\"Excludedata | from export\"",
+      "t=339.4s: Eee | OtRESTDeme | 10nelap | 11ontfn | 11,AeDeh | 14,Ando,Oain | TT_AA | 11,Chun,hedcion"
+    ]
+  },
+  "inputs": {
+    "data_profile_raw.csv": "Node_Output,Rows,Features,Score,QC_Status\nLON,8,36,0.622,pass\nLON,8,36,0.622,pass\nThis_is_a_preview_of_a,40,27,0.659,review\nVon32,22,25,0.73,pass\nNoise44,0,0,0,0\n",
+    "source_records.csv": "Node_Output,Rows,Features,Score,QC_Status\nLON,8,36,0.622,pass\nLON,8,36,0.622,pass\nThis_is_a_preview_of_a,40,27,0.659,review\nVon32,22,25,0.73,pass\nNoise99,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/data_profile.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Node_Output,Rows,Features,Score,QC_Status",
+        "LON,8,36,0.622,pass",
+        "This_is_a_preview_of_a,40,27,0.659,review",
+        "Von32,22,25,0.73,pass"
+      ],
+      "must_contain": [
+        "Node_Output",
+        "Rows",
+        "Features",
+        "Score",
+        "QC_Status",
+        "LON",
+        "This_is_a_preview_of_a",
+        "Von32"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Node_Output",
+        "Rows",
+        "Features"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "无代码数据流节点配置与结果导出｜如何导入和导出KNIME工作流程（How t",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的节点连接、列类型设置与模型/图表检查流程，导出可核查结果。 视频主题：如何导入和导出KNIME工作流程（How to import and export KNIME Workflows）。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/data_profile_raw.csv`，核对表头（Node_Output, Rows, Features, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Node_Output` 升序整理。",
+              "启动 KNIME / Orange / LibreOffice Calc；对照视频 OCR 关键界面/字段：`Eee / Export_fromFile / ToimportaWorkflowfromF / InTopMenuselectFile / ImportKNiMEWorkflow`定位视频中演示的菜单、面板或按钮。",
+              "连接 Filter/Deduplicate 节点，删除 Noise 占位行与重复记录。",
+              "添加 GroupBy/Statistics 或模型节点，检查输出表和特征统计。",
+              "连接 Scatter Plot/Box Plot 节点并设置颜色与坐标轴。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/data_profile.csv`（CSV，列顺序为 Node_Output, Rows, Features, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/data_profile_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：LON / Von32 / Rows / Features。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "LON; Von32; Rows; Features"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Node_Output",
+            "Rows",
+            "Features",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "LON",
+            "8",
+            "36",
+            "0.622",
+            "pass"
+          ],
+          [
+            "This_is_a_preview_of_a",
+            "40",
+            "27",
+            "0.659",
+            "review"
+          ],
+          [
+            "Von32",
+            "22",
+            "25",
+            "0.73",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "LON",
+        "Von32",
+        "Rows",
+        "Features"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "无代码数据流节点配置与结果导出｜如何导入和导出KNIME工作流程（How t",
+      "labels": [
+        "LON",
+        "Von32",
+        "Rows",
+        "Features"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "LON",
+    "Von32",
+    "Rows",
+    "Features"
+  ],
+  "evidence": {
+    "timestamps": [
+      37.7,
+      218.7,
+      339.4
+    ],
+    "ocr_excerpt": [
+      "t=37.7s: Import/Export fromFile | ToimportaWorkflowfromFile: | InTopMenu,selectFile->ImportKNiMEWorkflow | Navigate to.knwf or.knar file | Select destination Folder in LOCAL workspace | Followtheinstructionstoimportit | 导航到文件，然后按照说明输入我正在使用的工作流程 | 2016KNIME.com AG.AI Ri",
+      "t=218.7s: 1OCASGWy | CUDvxooes | CpOONMOA() | Md | Von32 | Thenyou enable this | flag\"Excludedata | from export\"",
+      "t=339.4s: Eee | OtRESTDeme | 10nelap | 11ontfn | 11,AeDeh | 14,Ando,Oain | TT_AA | 11,Chun,hedcion"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Jz4y1y7JR",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Jz4y1y7JR/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Jz4y1y7JR.json"
+  }
+}

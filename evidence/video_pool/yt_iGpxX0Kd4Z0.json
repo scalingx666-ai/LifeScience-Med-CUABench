@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_iGpxX0Kd4Z0",
+ "platform": "youtube",
+ "platform_id": "iGpxX0Kd4Z0",
+ "source_url": "https://www.youtube.com/watch?v=iGpxX0Kd4Z0",
+ "title": "Cytoscape 3 Quickstart Tutorial - Basic Expression Analysis",
+ "channel": "Trey Saddler",
+ "language": "en",
+ "duration_s": 518.0,
+ "query": "Cytoscape tutorial network biology",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:34:52+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Cytoscape 3 Quickstart Tutorial - Basic Expression Analysis",
+    "Channel: Trey Saddler",
+    "Search query: Cytoscape tutorial network biology",
+    "Software family: network",
+    "Language: en",
+    "Cytoscape 3 Quickstart Tutorial",
+    "Basic Expression Analysis"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 233.1,
+   "frac": 0.45,
+   "lines": [
+    "Cytoscape 3 Quickstart Tutorial - Basic Expression Analysis",
+    "Channel: Trey Saddler",
+    "Search query: Cytoscape tutorial network biology",
+    "Software family: network"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 517.0,
+   "frac": 0.9,
+   "lines": [
+    "Cytoscape 3 Quickstart Tutorial - Basic Expression Analysis",
+    "Channel: Trey Saddler",
+    "Search query: Cytoscape tutorial network biology",
+    "Software family: network"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

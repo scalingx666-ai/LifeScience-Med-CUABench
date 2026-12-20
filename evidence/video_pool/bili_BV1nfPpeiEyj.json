@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1nfPpeiEyj",
+ "platform": "bilibili",
+ "platform_id": "BV1nfPpeiEyj",
+ "source_url": "https://www.bilibili.com/video/BV1nfPpeiEyj/",
+ "title": "19.Cytoscape可视化",
+ "channel": "速科生物-光俊",
+ "language": "zh",
+ "duration_s": 671.0,
+ "query": "Cytoscape 教程 网络",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:47:20+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "19.Cytoscape可视化",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 301.9,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "19.Cytoscape可视化 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 670.0,
+   "frac": 0.9,
+   "lines": [
+    "19.Cytoscape可视化 操作步骤",
+    "19.Cytoscape可视化 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1ZJ4m1V7gL",
+ "platform": "bilibili",
+ "platform_id": "BV1ZJ4m1V7gL",
+ "source_url": "https://www.bilibili.com/video/BV1ZJ4m1V7gL/",
+ "title": "Prism下载 Prism安装教程 Prism破解版 Prism合集 GraphPad Prism下载 Prism安装包 Prism最新版",
+ "channel": "旅行的狂徒",
+ "language": "zh",
+ "duration_s": 237.0,
+ "query": "GraphPad Prism 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:26+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Prism多版本合集 + 完美破解软件\n下载地址：imokla.com\n【100+专业软件下载】",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Prism下载 Prism安装教程 Prism破解版 Prism合集 GraphPad Prism下载 Prism安装包 Prism最新版",
+    "Prism多版本合集 + 完美破解软件"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 106.7,
+   "frac": 0.45,
+   "lines": [
+    "Prism多版本合集 + 完美破解软件",
+    "下载地址：imokla.com"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 236.0,
+   "frac": 0.9,
+   "lines": [
+    "下载地址：imokla.com",
+    "【100+专业软件下载】"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

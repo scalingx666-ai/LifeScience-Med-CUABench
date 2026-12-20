@@ -1,0 +1,200 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-160-statistics-bbv1cm41167mp",
+  "title": "生物统计数据清洗、检验与图表导出｜GraphPad使用教程-31 Graphp",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data」（https://www.bilibili.com/video/BV1cM41167Mp/，作者/频道：科研小然，时长约 533.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 239.8, 532.0s）。\n任务目标：复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data。\n输入位于 /home/cua/data/：\n- `/home/cua/data/group_comparison_results_raw.csv`: 表格（5 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（5 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频标题/简介元数据关键词：`1软件简介 / 同时其也广泛的被本科生和研究生等使用 / 2软件界面 / 2.1_软件界面 / 当点击桌面快捷方式软件跳出主界面`定位视频中演示的菜单、面板或按钮。\n3. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n4. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n5. 检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/group_comparison_results_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：2.1_软件界面 / 选择数据表是关键关系到后期的成图和数据分析 / N / Mean_SD。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/group_comparison_results.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：2.1_软件界面、选择数据表是关键关系到后期的成图和数据分析、N、Mean_SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data。",
+  "steps": [
+    "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频标题/简介元数据关键词：`1软件简介 / 同时其也广泛的被本科生和研究生等使用 / 2软件界面 / 2.1_软件界面 / 当点击桌面快捷方式软件跳出主界面`定位视频中演示的菜单、面板或按钮。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/group_comparison_results_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：2.1_软件界面 / 选择数据表是关键关系到后期的成图和数据分析 / N / Mean_SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1cM41167Mp",
+    "platform": "bilibili",
+    "platform_id": "BV1cM41167Mp",
+    "url": "https://www.bilibili.com/video/BV1cM41167Mp/",
+    "title": "GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data",
+    "channel": "科研小然",
+    "duration_s": 533.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      239.8,
+      532.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data | Dory video | GraphPad 软件界面认识 | 1、软件简介",
+      "t=239.8s: Graphpad Prism是一款领先的数据分析和可视化软件，专为科学研究而设计 | 全球有超过110个国家的科学家依靠Prism进行分析，制图以及呈现他们的科学数据 | 同时其也广泛的被本科生和研究生等使用 | 2、软件界面",
+      "t=532.0s: 2.1 软件界面 | 当点击桌面快捷方式，软件跳出主界面 | 有3种数据表可以用于创建散点图，即XY表、列表、分组表 | 选择数据表是关键，关系到后期的成图和数据分析！"
+    ]
+  },
+  "inputs": {
+    "group_comparison_results_raw.csv": "Comparison,N,Mean_SD,P_Value,Significance\n选择数据表是关键关系到后期的成图和数据分析,35,20.83,0.0013,**\nNoise72,0,0,0,0\n2.1_软件界面,21,44.64,0.0003,**\n2.1_软件界面,21,44.64,0.0003,**\nGraphPad_软件界面认识,9,7.83,0.0015,**\n",
+    "replicate_measurements.csv": "Comparison,N,Mean_SD,P_Value,Significance\n选择数据表是关键关系到后期的成图和数据分析,35,20.83,0.0013,**\nNoise17,0,0,0,0\n2.1_软件界面,21,44.64,0.0003,**\n2.1_软件界面,21,44.64,0.0003,**\nGraphPad_软件界面认识,9,7.83,0.0015,**\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/group_comparison_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Comparison,N,Mean_SD,P_Value,Significance",
+        "2.1_软件界面,21,44.64,0.0003,**",
+        "GraphPad_软件界面认识,9,7.83,0.0015,**",
+        "选择数据表是关键关系到后期的成图和数据分析,35,20.83,0.0013,**"
+      ],
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "2.1_软件界面",
+        "GraphPad_软件界面认识",
+        "选择数据表是关键关系到后期的成图和数据分析"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Comparison",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物统计数据清洗、检验与图表导出｜GraphPad使用教程-31 Graphp",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频标题/简介元数据关键词：`1软件简介 / 同时其也广泛的被本科生和研究生等使用 / 2软件界面 / 2.1_软件界面 / 当点击桌面快捷方式软件跳出主界面`定位视频中演示的菜单、面板或按钮。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/group_comparison_results_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：2.1_软件界面 / 选择数据表是关键关系到后期的成图和数据分析 / N / Mean_SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "2.1_软件界面; 选择数据表是关键关系到后期的成图和数据分析; N; Mean_SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "2.1_软件界面",
+            "21",
+            "44.64",
+            "0.0003",
+            "**"
+          ],
+          [
+            "GraphPad_软件界面认识",
+            "9",
+            "7.83",
+            "0.0015",
+            "**"
+          ],
+          [
+            "选择数据表是关键关系到后期的成图和数据分析",
+            "35",
+            "20.83",
+            "0.0013",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "2.1_软件界面",
+        "选择数据表是关键关系到后期的成图和数据分析",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物统计数据清洗、检验与图表导出｜GraphPad使用教程-31 Graphp",
+      "labels": [
+        "2.1_软件界面",
+        "选择数据表是关键关系到后期的成图和数据分析",
+        "N",
+        "Mean_SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "2.1_软件界面",
+    "选择数据表是关键关系到后期的成图和数据分析",
+    "N",
+    "Mean_SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      239.8,
+      532.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data | Dory video | GraphPad 软件界面认识 | 1、软件简介",
+      "t=239.8s: Graphpad Prism是一款领先的数据分析和可视化软件，专为科学研究而设计 | 全球有超过110个国家的科学家依靠Prism进行分析，制图以及呈现他们的科学数据 | 同时其也广泛的被本科生和研究生等使用 | 2、软件界面",
+      "t=532.0s: 2.1 软件界面 | 当点击桌面快捷方式，软件跳出主界面 | 有3种数据表可以用于创建散点图，即XY表、列表、分组表 | 选择数据表是关键，关系到后期的成图和数据分析！"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1cM41167Mp",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1cM41167Mp/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1cM41167Mp.json"
+  }
+}

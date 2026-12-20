@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1ahwUzVEnT",
+ "platform": "bilibili",
+ "platform_id": "BV1ahwUzVEnT",
+ "source_url": "https://www.bilibili.com/video/BV1ahwUzVEnT/",
+ "title": "音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win",
+ "channel": "251编曲网",
+ "language": "zh",
+ "duration_s": 494.0,
+ "query": "GraphPad Prism 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:26+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "资源下载地址\nhttps://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "音频转换MIDI音符识别插件 Aurally Sound Prism 安装教程Win",
+    "资源下载地址"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 222.3,
+   "frac": 0.45,
+   "lines": [
+    "资源下载地址",
+    "https://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 493.0,
+   "frac": 0.9,
+   "lines": [
+    "https://www.251bianqu.com/?s=Aurally+Sound+Prism&type=post",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

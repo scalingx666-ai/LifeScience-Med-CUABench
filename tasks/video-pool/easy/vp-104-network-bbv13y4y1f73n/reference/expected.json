@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-104-network-bbv13y4y1f73n",
+  "title": "蛋白互作网络筛选与模块分析｜string网站蛋白质互作预测",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「string网站蛋白质互作预测」（https://www.bilibili.com/video/BV13Y4y1F73n/，作者/频道：Nuudelchin404，时长约 388.5s，证据类型：frame_ocr，证据时间点：31.1, 217.6, 357.5s）。\n任务目标：复现视频中的网络导入、样式映射与 hub 筛选流程，输出网络统计表、ODS、报告和网络图。 视频主题：string网站蛋白质互作预测。\n输入位于 /home/cua/data/：\n- `/home/cua/data/hub_genes_raw.csv`: 表格（5 行数据；列：Hub_Gene, Degree, Closeness, Score, QC_Status）\n- `/home/cua/data/edges.csv`: 表格（5 行数据；列：Hub_Gene, Degree, Closeness, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/hub_genes_raw.csv`，核对表头（Hub_Gene, Degree, Closeness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Hub_Gene` 升序整理。\n2. 启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`RCGASTER / STRING / Download / My_Data / Protein_by_segence`定位视频中演示的菜单、面板或按钮。\n3. 应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。\n4. 使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。\n5. 按连通度/评分筛选核心子网络，删除孤立节点并检查网络连通性。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/hub_genes.csv`（CSV，列顺序为 Hub_Gene, Degree, Closeness, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/hub_genes_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Muliple_sequen / Z1O / Degree / Closeness。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/hub_genes.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Muliple_sequen、Z1O、Degree、Closeness。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的网络导入、样式映射与 hub 筛选流程，输出网络统计表、ODS、报告和网络图。 视频主题：string网站蛋白质互作预测。",
+  "steps": [
+    "打开 `/home/cua/data/hub_genes_raw.csv`，核对表头（Hub_Gene, Degree, Closeness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Hub_Gene` 升序整理。",
+    "启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`RCGASTER / STRING / Download / My_Data / Protein_by_segence`定位视频中演示的菜单、面板或按钮。",
+    "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+    "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+    "按连通度/评分筛选核心子网络，删除孤立节点并检查网络连通性。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/hub_genes.csv`（CSV，列顺序为 Hub_Gene, Degree, Closeness, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/hub_genes_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Muliple_sequen / Z1O / Degree / Closeness。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Cytoscape / STRING + LibreOffice",
+  "category": "network",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV13Y4y1F73n",
+    "platform": "bilibili",
+    "platform_id": "BV13Y4y1F73n",
+    "url": "https://www.bilibili.com/video/BV13Y4y1F73n/",
+    "title": "string网站蛋白质互作预测",
+    "channel": "Nuudelchin404",
+    "duration_s": 388.5,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      31.1,
+      217.6,
+      357.5
+    ],
+    "ocr_excerpt": [
+      "t=31.1s: QSTRING数 | 1X.S | RCGASTER | STRING | Search | Download | Help | My Data",
+      "t=217.6s: 123 | C | cn.str | ANQ=PN | Viewers> | Legend> | Setings> | Analysis>",
+      "t=357.5s: H | - (acel | P(A+Q | 文件 | 开始 | 入 | 面市局 | 公S"
+    ]
+  },
+  "inputs": {
+    "hub_genes_raw.csv": "Hub_Gene,Degree,Closeness,Score,QC_Status\nZ1O,20,0.252,0.786,pass\nNoise67,0,0,0,0\nMuliple_sequen,47,0.175,0.806,review\nMuliple_sequen,47,0.175,0.806,review\nX022AVS,4,0.402,0.645,pass\n",
+    "edges.csv": "Hub_Gene,Degree,Closeness,Score,QC_Status\nNoise18,0,0,0,0\nMuliple_sequen,47,0.175,0.806,review\nMuliple_sequen,47,0.175,0.806,review\nX022AVS,4,0.402,0.645,pass\nZ1O,20,0.252,0.786,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/hub_genes.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Hub_Gene,Degree,Closeness,Score,QC_Status",
+        "Muliple_sequen,47,0.175,0.806,review",
+        "X022AVS,4,0.402,0.645,pass",
+        "Z1O,20,0.252,0.786,pass"
+      ],
+      "must_contain": [
+        "Hub_Gene",
+        "Degree",
+        "Closeness",
+        "Score",
+        "QC_Status",
+        "Muliple_sequen",
+        "X022AVS",
+        "Z1O"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Hub_Gene",
+        "Degree",
+        "Closeness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "蛋白互作网络筛选与模块分析｜string网站蛋白质互作预测",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的网络导入、样式映射与 hub 筛选流程，输出网络统计表、ODS、报告和网络图。 视频主题：string网站蛋白质互作预测。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/hub_genes_raw.csv`，核对表头（Hub_Gene, Degree, Closeness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Hub_Gene` 升序整理。",
+              "启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`RCGASTER / STRING / Download / My_Data / Protein_by_segence`定位视频中演示的菜单、面板或按钮。",
+              "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+              "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+              "按连通度/评分筛选核心子网络，删除孤立节点并检查网络连通性。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/hub_genes.csv`（CSV，列顺序为 Hub_Gene, Degree, Closeness, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/hub_genes_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Muliple_sequen / Z1O / Degree / Closeness。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Muliple_sequen; Z1O; Degree; Closeness"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Hub_Gene",
+            "Degree",
+            "Closeness",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "Muliple_sequen",
+            "47",
+            "0.175",
+            "0.806",
+            "review"
+          ],
+          [
+            "X022AVS",
+            "4",
+            "0.402",
+            "0.645",
+            "pass"
+          ],
+          [
+            "Z1O",
+            "20",
+            "0.252",
+            "0.786",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Muliple_sequen",
+        "Z1O",
+        "Degree",
+        "Closeness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "蛋白互作网络筛选与模块分析｜string网站蛋白质互作预测",
+      "labels": [
+        "Muliple_sequen",
+        "Z1O",
+        "Degree",
+        "Closeness"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Muliple_sequen",
+    "Z1O",
+    "Degree",
+    "Closeness"
+  ],
+  "evidence": {
+    "timestamps": [
+      31.1,
+      217.6,
+      357.5
+    ],
+    "ocr_excerpt": [
+      "t=31.1s: QSTRING数 | 1X.S | RCGASTER | STRING | Search | Download | Help | My Data",
+      "t=217.6s: 123 | C | cn.str | ANQ=PN | Viewers> | Legend> | Setings> | Analysis>",
+      "t=357.5s: H | - (acel | P(A+Q | 文件 | 开始 | 入 | 面市局 | 公S"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV13Y4y1F73n",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV13Y4y1F73n/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV13Y4y1F73n.json"
+  }
+}

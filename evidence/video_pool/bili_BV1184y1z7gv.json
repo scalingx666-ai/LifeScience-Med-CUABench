@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1184y1z7gv",
+ "platform": "bilibili",
+ "platform_id": "BV1184y1z7gv",
+ "source_url": "https://www.bilibili.com/video/BV1184y1z7gv/",
+ "title": "基于JabRef建立bibtex格式的参考文献管理库，并在Latex中插入和管理参考文献",
+ "channel": "水淬",
+ "language": "zh",
+ "duration_s": 387.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:48+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "简单介绍基于bib格式的参考文献管理软件JabRef；介绍在Latex写作中如何插入和管理参考文献",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "基于JabRef建立bibtex格式的参考文献管理库，并在Latex中插入和管理参考文献",
+    "简单介绍基于bib格式的参考文献管理软件JabRef"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 174.2,
+   "frac": 0.45,
+   "lines": [
+    "简单介绍基于bib格式的参考文献管理软件JabRef",
+    "介绍在Latex写作中如何插入和管理参考文献"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 386.0,
+   "frac": 0.9,
+   "lines": [
+    "基于JabRef建立bibtex格式的参考文献管理库",
+    "并在Latex中插入和管理参考文献"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

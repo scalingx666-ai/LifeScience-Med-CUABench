@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1jn3negEe9",
+ "platform": "bilibili",
+ "platform_id": "BV1jn3negEe9",
+ "source_url": "https://www.bilibili.com/video/BV1jn3negEe9/",
+ "title": "如何用image J  批量处理划痕实验图片（我有点啰嗦啰嗦，苦笑）",
+ "channel": "洋芋丝日常",
+ "language": "zh",
+ "duration_s": 894.0,
+ "query": "ImageJ 批量处理 宏",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:26+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "划痕实验统计",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "如何用image J  批量处理划痕实验图片（我有点啰嗦啰嗦，苦笑）",
+    "划痕实验统计"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 402.3,
+   "frac": 0.45,
+   "lines": [
+    "划痕实验统计",
+    "如何用image J  批量处理划痕实验图片"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 893.0,
+   "frac": 0.9,
+   "lines": [
+    "我有点啰嗦啰嗦",
+    "苦笑"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

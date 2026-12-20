@@ -1,0 +1,137 @@
+{
+ "video_id": "bili_BV1nNQvBtEA9",
+ "platform": "bilibili",
+ "platform_id": "BV1nNQvBtEA9",
+ "source_url": "https://www.bilibili.com/video/BV1nNQvBtEA9/",
+ "title": "【autodockvina】使用Avogadro对Ligand进行能量最小化",
+ "channel": "思喵o",
+ "language": "zh",
+ "duration_s": 156.4,
+ "query": "Avogadro 分子 教程",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:48:33+08:00",
+ "processed_at": "2026-12-21T02:42:28+0800",
+ "frames": [
+  {
+   "t": 15.6,
+   "frac": 0.1,
+   "lines": [
+    "思喵",
+    "bilibii"
+   ],
+   "boxes": [
+    [
+     752,
+     22,
+     808,
+     51,
+     0.99
+    ],
+    [
+     806,
+     16,
+     887,
+     53,
+     0.86
+    ]
+   ]
+  },
+  {
+   "t": 65.7,
+   "frac": 0.42,
+   "lines": [
+    "思喵",
+    "bilibii",
+    "C"
+   ],
+   "boxes": [
+    [
+     761,
+     22,
+     808,
+     50,
+     0.86
+    ],
+    [
+     806,
+     16,
+     887,
+     53,
+     0.83
+    ],
+    [
+     824,
+     467,
+     834,
+     477,
+     0.67
+    ]
+   ]
+  },
+  {
+   "t": 90.7,
+   "frac": 0.58,
+   "lines": [
+    "思喵",
+    "bilibii"
+   ],
+   "boxes": [
+    [
+     761,
+     22,
+     807,
+     50,
+     0.84
+    ],
+    [
+     806,
+     16,
+     887,
+     53,
+     0.84
+    ]
+   ]
+  },
+  {
+   "t": 115.7,
+   "frac": 0.74,
+   "lines": [
+    "思喵",
+    "biibili"
+   ],
+   "boxes": [
+    [
+     761,
+     22,
+     807,
+     50,
+     0.85
+    ],
+    [
+     807,
+     16,
+     887,
+     53,
+     0.87
+    ]
+   ]
+  },
+  {
+   "t": 140.7,
+   "frac": 0.9,
+   "lines": [
+    "思喵obilibili"
+   ],
+   "boxes": [
+    [
+     757,
+     15,
+     889,
+     55,
+     0.74
+    ]
+   ]
+  }
+ ],
+ "n_frames": 5
+}

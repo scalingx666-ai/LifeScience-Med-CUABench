@@ -1,0 +1,55 @@
+{
+ "video_id": "bili_BV1cM41167Mp",
+ "platform": "bilibili",
+ "platform_id": "BV1cM41167Mp",
+ "source_url": "https://www.bilibili.com/video/BV1cM41167Mp/",
+ "title": "GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data",
+ "channel": "科研小然",
+ "language": "zh",
+ "duration_s": 533.0,
+ "query": "GraphPad Prism 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:26+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Dory video\nGraphPad 软件界面认识\n1、软件简介\nGraphpad Prism是一款领先的数据分析和可视化软件，专为科学研究而设计。它集生物统计、曲线拟合和科技绘图于一体，适用于Windows与Mac操作系统，在生物学、医学、社会和物理科学界得到广泛使用。全球有超过110个国家的科学家依靠Prism进行分析，制图以及呈现他们的科学数据。同时其也广泛的被本科生和研究生等使用。\n2、软件界面\n2.1 软件界面\n当点击桌面快捷方式，软件跳出主界面。其中，New table&graph为创建新数据表和图表，软件提供了八种类型的数据表，分别为XY表、列表（一个分组变量）、分组表（两个分组变量）、列联表、生成表、整体部分表、多变量表、嵌套表。Existing file为打开已有文件，软件提供了4个打开渠道，包括打开电脑本地文件、打开LabArchives文件、克隆图表、组合图表。\n选择哪种数据表决定了拟可以创建哪种类型的图表，其中，有五种数据表可用于创建条形图，即列表、分组表、列联表、嵌套表、XY轴条形图；有3种数据表可以用于创建散点图，即XY表、列表、分组表。\n选择数据表是关键，关系到后期的成图和数据分析！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "GraphPad使用教程-31 Graphpad Prism - using the layout tool to publish your data",
+    "Dory video",
+    "GraphPad 软件界面认识",
+    "1、软件简介"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 239.8,
+   "frac": 0.45,
+   "lines": [
+    "Graphpad Prism是一款领先的数据分析和可视化软件，专为科学研究而设计",
+    "全球有超过110个国家的科学家依靠Prism进行分析，制图以及呈现他们的科学数据",
+    "同时其也广泛的被本科生和研究生等使用",
+    "2、软件界面"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 532.0,
+   "frac": 0.9,
+   "lines": [
+    "2.1 软件界面",
+    "当点击桌面快捷方式，软件跳出主界面",
+    "有3种数据表可以用于创建散点图，即XY表、列表、分组表",
+    "选择数据表是关键，关系到后期的成图和数据分析！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

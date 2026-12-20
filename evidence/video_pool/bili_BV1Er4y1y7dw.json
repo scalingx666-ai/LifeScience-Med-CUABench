@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Er4y1y7dw",
+ "platform": "bilibili",
+ "platform_id": "BV1Er4y1y7dw",
+ "source_url": "https://www.bilibili.com/video/BV1Er4y1y7dw/",
+ "title": "如何在Windows下进行本地blast",
+ "channel": "科易课堂",
+ "language": "zh",
+ "duration_s": 391.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "如何在Windows下进行本地blast",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "如何在Windows下进行本地blast",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 176.0,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "如何在Windows下进行本地blast 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 390.0,
+   "frac": 0.9,
+   "lines": [
+    "如何在Windows下进行本地blast 操作步骤",
+    "如何在Windows下进行本地blast 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-134-reference-bbv19fkkzhege",
+  "title": "Zotero/EndNote 文献库整理与引文核对｜【DeepSeek Harness+Zote",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】」（https://www.bilibili.com/video/BV19FkkzhEGE/，作者/频道：认真搞科研的苏苏，时长约 452.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 203.4, 451.0s）。\n任务目标：按视频演示在文献管理 GUI 中导入/去重题录、补全期刊信息并生成参考文献清单，输出表格、工作簿、报告和示意图。 视频主题：【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】。\n输入位于 /home/cua/data/：\n- `/home/cua/data/reference_library_clean_raw.csv`: 表格（5 行数据；列：Reference, Author, Year, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Reference, Author, Year, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/reference_library_clean_raw.csv`，核对表头（Reference, Author, Year, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Reference` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`D212全流程高分科研skill合集 / D192AI辅助科研工具大全 / F424科研写作与绘图_Skills_汇总推 / 使用_AI_辅助实验优化Prompt_与技巧 / 科研小白需安装的_11_个_SKills`定位视频中演示的菜单、面板或按钮。\n3. 在 Zotero/EndNote 中导入参考记录，检查 Title、Author、Journal、Year 字段。\n4. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n5. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/reference_library_clean.csv`（CSV，列顺序为 Reference, Author, Year, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/reference_library_clean_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：D192AI辅助科研工具大全 / F424科研写作与绘图_Skills_汇总推 / Author / Year / D212全流程高分科研skill合集。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/reference_library_clean.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：D192AI辅助科研工具大全、F424科研写作与绘图_Skills_汇总推、Author、Year、D212全流程高分科研skill合集。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在文献管理 GUI 中导入/去重题录、补全期刊信息并生成参考文献清单，输出表格、工作簿、报告和示意图。 视频主题：【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】。",
+  "steps": [
+    "打开 `/home/cua/data/reference_library_clean_raw.csv`，核对表头（Reference, Author, Year, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Reference` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`D212全流程高分科研skill合集 / D192AI辅助科研工具大全 / F424科研写作与绘图_Skills_汇总推 / 使用_AI_辅助实验优化Prompt_与技巧 / 科研小白需安装的_11_个_SKills`定位视频中演示的菜单、面板或按钮。",
+    "在 Zotero/EndNote 中导入参考记录，检查 Title、Author、Journal、Year 字段。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/reference_library_clean.csv`（CSV，列顺序为 Reference, Author, Year, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/reference_library_clean_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：D192AI辅助科研工具大全 / F424科研写作与绘图_Skills_汇总推 / Author / Year / D212全流程高分科研skill合集。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV19FkkzhEGE",
+    "platform": "bilibili",
+    "platform_id": "BV19FkkzhEGE",
+    "url": "https://www.bilibili.com/video/BV19FkkzhEGE/",
+    "title": "【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】",
+    "channel": "认真搞科研的苏苏",
+    "duration_s": 452.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      203.4,
+      451.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】 | 【UP还给大家整理了相关科研+论文配套资料，点击评论置顶蓝链无偿获取~】 | D212：全流程高分科研skill合集 | D192：AI辅助科研工具大全",
+      "t=203.4s: F507-零基础上手DeepSeek‑Harness综述skill | F424：科研写作与绘图 Skills 汇总推荐 | Claude Code 科研进阶指南——Skills 篇 | 使用 AI 辅助实验优化：Prompt 与技巧指南",
+      "t=451.0s: 科研小白需安装的 11 个 SKills | B885：Zotero文献管理配置教程 | B895：zotero文献综述与论文精读教程 | B805：Zotero-arXiv-Daily 零基础部署教程 | 文献管理工作流【附科研skills工具包】"
+    ]
+  },
+  "inputs": {
+    "reference_library_clean_raw.csv": "Reference,Author,Year,Score,QC_Status\nD212全流程高分科研skill合集,Zhang Y,2020,0.878,pass\nF424科研写作与绘图_Skills_汇总推,Zhang Y,2025,0.822,review\nNoise56,0,0,0,0\nD192AI辅助科研工具大全,Chen X,2023,0.751,pass\nD192AI辅助科研工具大全,Chen X,2023,0.751,pass\n",
+    "reference_records.csv": "Reference,Author,Year,Score,QC_Status\nF424科研写作与绘图_Skills_汇总推,Zhang Y,2025,0.822,review\nNoise67,0,0,0,0\nD192AI辅助科研工具大全,Chen X,2023,0.751,pass\nD192AI辅助科研工具大全,Chen X,2023,0.751,pass\nD212全流程高分科研skill合集,Zhang Y,2020,0.878,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/reference_library_clean.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Reference,Author,Year,Score,QC_Status",
+        "D192AI辅助科研工具大全,Chen X,2023,0.751,pass",
+        "D212全流程高分科研skill合集,Zhang Y,2020,0.878,pass",
+        "F424科研写作与绘图_Skills_汇总推,Zhang Y,2025,0.822,review"
+      ],
+      "must_contain": [
+        "Reference",
+        "Author",
+        "Year",
+        "Score",
+        "QC_Status",
+        "D192AI辅助科研工具大全",
+        "Chen X",
+        "D212全流程高分科研skill合集"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Reference",
+        "Author",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Zotero/EndNote 文献库整理与引文核对｜【DeepSeek Harness+Zote",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在文献管理 GUI 中导入/去重题录、补全期刊信息并生成参考文献清单，输出表格、工作簿、报告和示意图。 视频主题：【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/reference_library_clean_raw.csv`，核对表头（Reference, Author, Year, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Reference` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`D212全流程高分科研skill合集 / D192AI辅助科研工具大全 / F424科研写作与绘图_Skills_汇总推 / 使用_AI_辅助实验优化Prompt_与技巧 / 科研小白需安装的_11_个_SKills`定位视频中演示的菜单、面板或按钮。",
+              "在 Zotero/EndNote 中导入参考记录，检查 Title、Author、Journal、Year 字段。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/reference_library_clean.csv`（CSV，列顺序为 Reference, Author, Year, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/reference_library_clean_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：D192AI辅助科研工具大全 / F424科研写作与绘图_Skills_汇总推 / Author / Year / D212全流程高分科研skill合集。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "D192AI辅助科研工具大全; F424科研写作与绘图_Skills_汇总推; Author; Year; D212全流程高分科研skill合集"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Reference",
+            "Author",
+            "Year",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "D192AI辅助科研工具大全",
+            "Chen X",
+            "2023",
+            "0.751",
+            "pass"
+          ],
+          [
+            "D212全流程高分科研skill合集",
+            "Zhang Y",
+            "2020",
+            "0.878",
+            "pass"
+          ],
+          [
+            "F424科研写作与绘图_Skills_汇总推",
+            "Zhang Y",
+            "2025",
+            "0.822",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "D192AI辅助科研工具大全",
+        "F424科研写作与绘图_Skills_汇总推",
+        "Author",
+        "Year",
+        "D212全流程高分科研skill合集"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Zotero/EndNote 文献库整理与引文核对｜【DeepSeek Harness+Zote",
+      "labels": [
+        "D192AI辅助科研工具大全",
+        "F424科研写作与绘图_Skills_汇总推",
+        "Author",
+        "Year",
+        "D212全流程高分科研skill合集"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "D192AI辅助科研工具大全",
+    "F424科研写作与绘图_Skills_汇总推",
+    "Author",
+    "Year",
+    "D212全流程高分科研skill合集"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      203.4,
+      451.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】 | 【UP还给大家整理了相关科研+论文配套资料，点击评论置顶蓝链无偿获取~】 | D212：全流程高分科研skill合集 | D192：AI辅助科研工具大全",
+      "t=203.4s: F507-零基础上手DeepSeek‑Harness综述skill | F424：科研写作与绘图 Skills 汇总推荐 | Claude Code 科研进阶指南——Skills 篇 | 使用 AI 辅助实验优化：Prompt 与技巧指南",
+      "t=451.0s: 科研小白需安装的 11 个 SKills | B885：Zotero文献管理配置教程 | B895：zotero文献综述与论文精读教程 | B805：Zotero-arXiv-Daily 零基础部署教程 | 文献管理工作流【附科研skills工具包】"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV19FkkzhEGE",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV19FkkzhEGE/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV19FkkzhEGE.json"
+  }
+}

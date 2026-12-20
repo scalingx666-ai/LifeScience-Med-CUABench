@@ -1,0 +1,57 @@
+{
+ "video_id": "bili_BV1mCnF6vEVS",
+ "platform": "bilibili",
+ "platform_id": "BV1mCnF6vEVS",
+ "source_url": "https://www.bilibili.com/video/BV1mCnF6vEVS/",
+ "title": "01 Zotero+WorkBuddy保姆级科研联动教程｜文献管理必会",
+ "channel": "怪兽学术",
+ "language": "zh",
+ "duration_s": 491.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:45+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "科研效率低，很多时候不是工具不会用，而是 Zotero 和 AI 没有真正联动起来。\n本期教程从零开始，手把手演示 Zotero + WorkBuddy 的完整科研工作流：\nZotero 安装与基础设置\n文献收集、分类与标签管理\nPDF 阅读、摘要提取与重点标注\n将文献和笔记交给 WorkBuddy 分析\n快速提炼研究问题、整理文献脉络\n辅助生成综述框架和写作思路\n检查引用、核对原文，避免 AI 乱编\n适合刚开始做科研的本科生、研究生，以及想提升文献阅读和综述写作效率的科研党。\n看完这期，你可以把“找文献—读文献—做笔记—写综述”串成一套完整流程。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "01 Zotero+WorkBuddy保姆级科研联动教程｜文献管理必会",
+    "科研效率低，很多时候不是工具不会用，而是 Zotero 和 AI 没有真正联动起来",
+    "本期教程从零开始，手把手演示 Zotero + WorkBuddy 的完整科研工作流：",
+    "Zotero 安装与基础设置"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 221.0,
+   "frac": 0.45,
+   "lines": [
+    "文献收集、分类与标签管理",
+    "PDF 阅读、摘要提取与重点标注",
+    "将文献和笔记交给 WorkBuddy 分析",
+    "快速提炼研究问题、整理文献脉络",
+    "辅助生成综述框架和写作思路"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 490.0,
+   "frac": 0.9,
+   "lines": [
+    "检查引用、核对原文，避免 AI 乱编",
+    "适合刚开始做科研的本科生、研究生，以及想提升文献阅读和综述写作效率的科研党",
+    "看完这期，你可以把“找文献—读文献—做笔记—写综述”串成一套完整流程",
+    "01 Zotero+WorkBuddy保姆级科研联动教程",
+    "文献管理必会"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

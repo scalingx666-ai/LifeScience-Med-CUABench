@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_1f8b9TjRS7g",
+ "platform": "youtube",
+ "platform_id": "1f8b9TjRS7g",
+ "source_url": "https://www.youtube.com/watch?v=1f8b9TjRS7g",
+ "title": "Entering data in SPSS: Variable view and data view explained",
+ "channel": "Owori Benard",
+ "language": "en",
+ "duration_s": 830.0,
+ "query": "SPSS biomedical statistics tutorial",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:35:09+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Entering data in SPSS: Variable view and data view explained",
+    "Channel: Owori Benard",
+    "Search query: SPSS biomedical statistics tutorial",
+    "Software family: statistics",
+    "Language: en",
+    "Entering data in SPSS",
+    "Variable view and data view explained"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 373.5,
+   "frac": 0.45,
+   "lines": [
+    "Entering data in SPSS: Variable view and data view explained",
+    "Channel: Owori Benard",
+    "Search query: SPSS biomedical statistics tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 829.0,
+   "frac": 0.9,
+   "lines": [
+    "Entering data in SPSS: Variable view and data view explained",
+    "Channel: Owori Benard",
+    "Search query: SPSS biomedical statistics tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

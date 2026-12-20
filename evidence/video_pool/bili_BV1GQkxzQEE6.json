@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1GQkxzQEE6",
+ "platform": "bilibili",
+ "platform_id": "BV1GQkxzQEE6",
+ "source_url": "https://www.bilibili.com/video/BV1GQkxzQEE6/",
+ "title": "血细胞计数板，显微镜直接计数法，选择性必修二，高二生物同步课程，高三复习",
+ "channel": "你通透了吗_姚老师",
+ "language": "zh",
+ "duration_s": 322.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "血细胞计数板，显微镜直接计数法，选择性必修二，高二生物同步课程，高三复习",
+    "血细胞计数板"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 144.9,
+   "frac": 0.45,
+   "lines": [
+    "显微镜直接计数法",
+    "选择性必修二"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 321.0,
+   "frac": 0.9,
+   "lines": [
+    "高二生物同步课程",
+    "高三复习"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

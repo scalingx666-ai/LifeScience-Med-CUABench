@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1tQ4y1o7Mr",
+ "platform": "bilibili",
+ "platform_id": "BV1tQ4y1o7Mr",
+ "source_url": "https://www.bilibili.com/video/BV1tQ4y1o7Mr/",
+ "title": "[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面",
+ "channel": "沐研枫语仪器分析学苑",
+ "language": "zh",
+ "duration_s": 922.0,
+ "query": "流式细胞术 门控 分析",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:36+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "中国药科大学流式细胞术培训",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面",
+    "中国药科大学流式细胞术培训"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 414.9,
+   "frac": 0.45,
+   "lines": [
+    "中国药科大学流式细胞术培训",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 921.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

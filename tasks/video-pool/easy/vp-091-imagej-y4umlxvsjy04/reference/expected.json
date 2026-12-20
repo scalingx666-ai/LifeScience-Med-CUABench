@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-091-imagej-y4umlxvsjy04",
+  "title": "Fiji 显微图像批处理与结果导出｜FIJI (ImageJ): Measuri",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「FIJI (ImageJ): Measuring Overlap using the ROI Manager」（https://www.youtube.com/watch?v=4umlxVsjY04，作者/频道：Johanna M. Dela Cruz，时长约 320.3s，证据类型：frame_ocr，证据时间点：32.0, 185.8, 288.3s）。\n任务目标：按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：FIJI (ImageJ): Measuring Overlap using the ROI Manager。\n输入位于 /home/cua/data/：\n- `/home/cua/data/fiji_particle_metrics_raw.csv`: 表格（5 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（5 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Measure / Deseled / Prope / FasenP1 / Oe`定位视频中演示的菜单、面板或按钮。\n3. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n4. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n5. 用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/fiji_particle_metrics_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：accidentally / overwritten / Particles / Mean_Area。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/fiji_particle_metrics.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：accidentally、overwritten、Particles、Mean_Area。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：FIJI (ImageJ): Measuring Overlap using the ROI Manager。",
+  "steps": [
+    "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Measure / Deseled / Prope / FasenP1 / Oe`定位视频中演示的菜单、面板或按钮。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/fiji_particle_metrics_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：accidentally / overwritten / Particles / Mean_Area。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "yt_4umlxVsjY04",
+    "platform": "youtube",
+    "platform_id": "4umlxVsjY04",
+    "url": "https://www.youtube.com/watch?v=4umlxVsjY04",
+    "title": "FIJI (ImageJ): Measuring Overlap using the ROI Manager",
+    "channel": "Johanna M. Dela Cruz",
+    "duration_s": 320.3,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      32.0,
+      185.8,
+      288.3
+    ],
+    "ocr_excerpt": [
+      "t=32.0s: mage ProcessAsayze PugirsWindow Hoip | AP | V47.74(1150 | Duplicate | eachchannel | so thatthe | original | image is not",
+      "t=185.8s: Edtlmage ProcessAsalyce Plugins | Window | Aea | Meangay wle | reastt | A | Standand deviation | Mod gravle",
+      "t=288.3s: EdtInage ProcessAsalyze PluginsWindow Hop | 0mageJ23.01.5351:Jva1.80_2554.bm | The | measurement | easr1 | Ad | yevG | verap"
+    ]
+  },
+  "inputs": {
+    "fiji_particle_metrics_raw.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\naccidentally,28.48,16.07,0.554,pass\naccidentally,28.48,16.07,0.554,pass\nimages,40.3,63.59,0.87,review\noverwritten,23.98,90.16,0.868,pass\nNoise64,0,0,0,0\n",
+    "image_metadata.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\naccidentally,28.48,16.07,0.554,pass\naccidentally,28.48,16.07,0.554,pass\nimages,40.3,63.59,0.87,review\noverwritten,23.98,90.16,0.868,pass\nNoise84,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/fiji_particle_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status",
+        "accidentally,28.48,16.07,0.554,pass",
+        "images,40.3,63.59,0.87,review",
+        "overwritten,23.98,90.16,0.868,pass"
+      ],
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "accidentally",
+        "images",
+        "overwritten"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Fiji 显微图像批处理与结果导出｜FIJI (ImageJ): Measuri",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：FIJI (ImageJ): Measuring Overlap using the ROI Manager。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Measure / Deseled / Prope / FasenP1 / Oe`定位视频中演示的菜单、面板或按钮。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/fiji_particle_metrics_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：accidentally / overwritten / Particles / Mean_Area。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "accidentally; overwritten; Particles; Mean_Area"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "accidentally",
+            "28.48",
+            "16.07",
+            "0.554",
+            "pass"
+          ],
+          [
+            "images",
+            "40.3",
+            "63.59",
+            "0.87",
+            "review"
+          ],
+          [
+            "overwritten",
+            "23.98",
+            "90.16",
+            "0.868",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "accidentally",
+        "overwritten",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Fiji 显微图像批处理与结果导出｜FIJI (ImageJ): Measuri",
+      "labels": [
+        "accidentally",
+        "overwritten",
+        "Particles",
+        "Mean_Area"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "accidentally",
+    "overwritten",
+    "Particles",
+    "Mean_Area"
+  ],
+  "evidence": {
+    "timestamps": [
+      32.0,
+      185.8,
+      288.3
+    ],
+    "ocr_excerpt": [
+      "t=32.0s: mage ProcessAsayze PugirsWindow Hoip | AP | V47.74(1150 | Duplicate | eachchannel | so thatthe | original | image is not",
+      "t=185.8s: Edtlmage ProcessAsalyce Plugins | Window | Aea | Meangay wle | reastt | A | Standand deviation | Mod gravle",
+      "t=288.3s: EdtInage ProcessAsalyze PluginsWindow Hop | 0mageJ23.01.5351:Jva1.80_2554.bm | The | measurement | easr1 | Ad | yevG | verap"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_4umlxVsjY04",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=4umlxVsjY04",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_4umlxVsjY04.json"
+  }
+}

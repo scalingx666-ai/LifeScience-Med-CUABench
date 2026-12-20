@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_eJ9yKAUD0_Q",
+ "platform": "youtube",
+ "platform_id": "eJ9yKAUD0_Q",
+ "source_url": "https://www.youtube.com/watch?v=eJ9yKAUD0_Q",
+ "title": "Flow Cytometry Data Analysis using real experiments with FlowJo: A Step-by-Step tutorial",
+ "channel": "Dr M Shaha",
+ "language": "en",
+ "duration_s": 1150.0,
+ "query": "FlowJo tutorial flow cytometry gating",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:35:13+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Flow Cytometry Data Analysis using real experiments with FlowJo: A Step-by-Step tutorial",
+    "Channel: Dr M Shaha",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow",
+    "Language: en",
+    "Flow Cytometry Data Analysis using real experiments with FlowJo",
+    "A Step",
+    "Step tutorial"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 517.5,
+   "frac": 0.45,
+   "lines": [
+    "Flow Cytometry Data Analysis using real experiments with FlowJo: A Step-by-Step tutorial",
+    "Channel: Dr M Shaha",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 1149.0,
+   "frac": 0.9,
+   "lines": [
+    "Flow Cytometry Data Analysis using real experiments with FlowJo: A Step-by-Step tutorial",
+    "Channel: Dr M Shaha",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

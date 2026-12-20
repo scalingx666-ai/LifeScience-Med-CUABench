@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-154-reference-yxf4l0ncnksw",
+  "title": "题录去重、字段补全与导出清单｜Master EndNote in 5 Mi",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「Master EndNote in 5 Minutes: Quick Beginner Tutorial 📚」（https://www.youtube.com/watch?v=xf4l0NcNksw，作者/频道：Gary Eckstein，时长约 303.5s，证据类型：frame_ocr，证据时间点：30.3, 176.0, 273.1s）。\n任务目标：复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Master EndNote in 5 Minutes: Quick Beginner Tutorial 📚。\n输入位于 /home/cua/data/：\n- `/home/cua/data/citation_screening_raw.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Sav99CCdbyRedrosA4vroe / weckuhoANDrsemuong / ecoten_sersemakcng-Coo / MEV2 / Copy_query_ink`定位视频中演示的菜单、面板或按钮。\n3. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n4. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n5. 在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Copy_query_ink / Pofspringer.com / Journal / Year。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/citation_screening.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Copy_query_ink、Pofspringer.com、Journal、Year。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Master EndNote in 5 Minutes: Quick Beginner Tutorial 📚。",
+  "steps": [
+    "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Sav99CCdbyRedrosA4vroe / weckuhoANDrsemuong / ecoten_sersemakcng-Coo / MEV2 / Copy_query_ink`定位视频中演示的菜单、面板或按钮。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Copy_query_ink / Pofspringer.com / Journal / Year。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "yt_xf4l0NcNksw",
+    "platform": "youtube",
+    "platform_id": "xf4l0NcNksw",
+    "url": "https://www.youtube.com/watch?v=xf4l0NcNksw",
+    "title": "Master EndNote in 5 Minutes: Quick Beginner Tutorial 📚",
+    "channel": "Gary Eckstein",
+    "duration_s": 303.5,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      30.3,
+      176.0,
+      273.1
+    ],
+    "ocr_excerpt": [
+      "t=30.3s: 口 | reckAuhoANDseroemain | ecobensersemaicng-Coogle | htps/sholarg0ogle.com/scholas8ass0+0%2CS8qCiotin+smsemaking5bsG=dgs_0t&t=1727310824967&u%2Fs0ola%3Fq%3Dind%3AsA6uA/NLyo/%3/60olagooglecom962F%26output%30ote%26 | Google Scholar | Artidos | AcouL I >00 rwits",
+      "t=176.0s: My EndNobe Lbraryenl | Fle Edn Releences Groups Iogs Lorery Toos Wndow Hep | SycConguton | Seesemaking | AIRelevcces | Weick2003 | Documnt1 | mpoted Refencs",
+      "t=273.1s: GY | poM-1kuroo0 | PSearch | Fle | n | ErdNoce21 | GooncNo | Havard -EM"
+    ]
+  },
+  "inputs": {
+    "citation_screening_raw.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nNoise53,0,0,0,0\nCopy_query_ink,50.11,2016,0.813,review\nCopy_query_ink,50.11,2016,0.813,review\nEc.SS,44.34,2016,0.629,pass\nPofspringer.com,82.48,2017,0.672,pass\n",
+    "reference_records.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nPofspringer.com,82.48,2017,0.672,pass\nNoise67,0,0,0,0\nCopy_query_ink,50.11,2016,0.813,review\nCopy_query_ink,50.11,2016,0.813,review\nEc.SS,44.34,2016,0.629,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/citation_screening.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Citation_Key,Journal,Year,Relevance,QC_Status",
+        "Copy_query_ink,50.11,2016,0.813,review",
+        "Ec.SS,44.34,2016,0.629,pass",
+        "Pofspringer.com,82.48,2017,0.672,pass"
+      ],
+      "must_contain": [
+        "Citation_Key",
+        "Journal",
+        "Year",
+        "Relevance",
+        "QC_Status",
+        "Copy_query_ink",
+        "Ec.SS",
+        "Pofspringer.com"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Citation_Key",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "题录去重、字段补全与导出清单｜Master EndNote in 5 Mi",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Master EndNote in 5 Minutes: Quick Beginner Tutorial 📚。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Sav99CCdbyRedrosA4vroe / weckuhoANDrsemuong / ecoten_sersemakcng-Coo / MEV2 / Copy_query_ink`定位视频中演示的菜单、面板或按钮。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Copy_query_ink / Pofspringer.com / Journal / Year。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Copy_query_ink; Pofspringer.com; Journal; Year"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Citation_Key",
+            "Journal",
+            "Year",
+            "Relevance",
+            "QC_Status"
+          ],
+          [
+            "Copy_query_ink",
+            "50.11",
+            "2016",
+            "0.813",
+            "review"
+          ],
+          [
+            "Ec.SS",
+            "44.34",
+            "2016",
+            "0.629",
+            "pass"
+          ],
+          [
+            "Pofspringer.com",
+            "82.48",
+            "2017",
+            "0.672",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Copy_query_ink",
+        "Pofspringer.com",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "题录去重、字段补全与导出清单｜Master EndNote in 5 Mi",
+      "labels": [
+        "Copy_query_ink",
+        "Pofspringer.com",
+        "Journal",
+        "Year"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Copy_query_ink",
+    "Pofspringer.com",
+    "Journal",
+    "Year"
+  ],
+  "evidence": {
+    "timestamps": [
+      30.3,
+      176.0,
+      273.1
+    ],
+    "ocr_excerpt": [
+      "t=30.3s: 口 | reckAuhoANDseroemain | ecobensersemaicng-Coogle | htps/sholarg0ogle.com/scholas8ass0+0%2CS8qCiotin+smsemaking5bsG=dgs_0t&t=1727310824967&u%2Fs0ola%3Fq%3Dind%3AsA6uA/NLyo/%3/60olagooglecom962F%26output%30ote%26 | Google Scholar | Artidos | AcouL I >00 rwits",
+      "t=176.0s: My EndNobe Lbraryenl | Fle Edn Releences Groups Iogs Lorery Toos Wndow Hep | SycConguton | Seesemaking | AIRelevcces | Weick2003 | Documnt1 | mpoted Refencs",
+      "t=273.1s: GY | poM-1kuroo0 | PSearch | Fle | n | ErdNoce21 | GooncNo | Havard -EM"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_xf4l0NcNksw",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=xf4l0NcNksw",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_xf4l0NcNksw.json"
+  }
+}

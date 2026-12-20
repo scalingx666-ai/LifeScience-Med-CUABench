@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_9tnWWiX7VbU",
+ "platform": "youtube",
+ "platform_id": "9tnWWiX7VbU",
+ "source_url": "https://www.youtube.com/watch?v=9tnWWiX7VbU",
+ "title": "Zotero: How to use for citation and referencing (Complete Beginners Guide)",
+ "channel": "Survivingresearch- Bernard",
+ "language": "en",
+ "duration_s": 365.0,
+ "query": "Zotero tutorial literature library",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:35:17+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Zotero: How to use for citation and referencing (Complete Beginners Guide)",
+    "Channel: Survivingresearch- Bernard",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference",
+    "Language: en",
+    "Zotero",
+    "How to use for citation and referencing (Complete Beginners Guide)"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 164.2,
+   "frac": 0.45,
+   "lines": [
+    "Zotero: How to use for citation and referencing (Complete Beginners Guide)",
+    "Channel: Survivingresearch- Bernard",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 364.0,
+   "frac": 0.9,
+   "lines": [
+    "Zotero: How to use for citation and referencing (Complete Beginners Guide)",
+    "Channel: Survivingresearch- Bernard",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

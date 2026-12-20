@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-058-genomics-bbv1bz4y1c7k6",
+  "title": "基因组浏览器轨道配置与结果导出｜分享两个好用的基因数据库：Genecards",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「分享两个好用的基因数据库：Genecards+Ensemble教程 | 科研路上的加速器~」（https://www.bilibili.com/video/BV1bZ4y1C7k6/，作者/频道：王大丫komorebi，时长约 899.5s，证据类型：frame_ocr，证据时间点：72.0, 503.7, 827.5s）。\n任务目标：复现视频中的基因组导航、轨道设置与变异/覆盖度查看流程，导出可复核结果。 视频主题：分享两个好用的基因数据库：Genecards+Ensemble教程 | 科研路上的加速器~。\n输入位于 /home/cua/data/：\n- `/home/cua/data/igv_track_notes_raw.csv`: 表格（5 行数据；列：Gene, Transcript, Variants, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Gene, Transcript, Variants, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/igv_track_notes_raw.csv`，核对表头（Gene, Transcript, Variants, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。\n2. 启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`其始节签 / 同波清单 / MalaCards / PathCards / VarElect`定位视频中演示的菜单、面板或按钮。\n3. 加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。\n4. 放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。\n5. 使用截图/保存视图功能记录关键区域并在表中记下坐标与基因名。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/igv_track_notes.csv`（CSV，列顺序为 Gene, Transcript, Variants, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/igv_track_notes_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FolowGene / GenesLikeMe / Transcript / Variants。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/igv_track_notes.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：FolowGene、GenesLikeMe、Transcript、Variants。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的基因组导航、轨道设置与变异/覆盖度查看流程，导出可复核结果。 视频主题：分享两个好用的基因数据库：Genecards+Ensemble教程 | 科研路上的加速器~。",
+  "steps": [
+    "打开 `/home/cua/data/igv_track_notes_raw.csv`，核对表头（Gene, Transcript, Variants, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+    "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`其始节签 / 同波清单 / MalaCards / PathCards / VarElect`定位视频中演示的菜单、面板或按钮。",
+    "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+    "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+    "使用截图/保存视图功能记录关键区域并在表中记下坐标与基因名。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/igv_track_notes.csv`（CSV，列顺序为 Gene, Transcript, Variants, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/igv_track_notes_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FolowGene / GenesLikeMe / Transcript / Variants。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "IGV / UCSC Genome Browser / Ensembl + LibreOffice",
+  "category": "genomics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1bZ4y1C7k6",
+    "platform": "bilibili",
+    "platform_id": "BV1bZ4y1C7k6",
+    "url": "https://www.bilibili.com/video/BV1bZ4y1C7k6/",
+    "title": "分享两个好用的基因数据库：Genecards+Ensemble教程 | 科研路上的加速器~",
+    "channel": "王大丫komorebi",
+    "duration_s": 899.5,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      72.0,
+      503.7,
+      827.5
+    ],
+    "ocr_excerpt": [
+      "t=72.0s: owser106X | + | X | caicospplene=ADGRL1 | 务 | SDU | Research | Tools",
+      "t=503.7s: GPR120 - Search - Homo_sap | + | X | wemblcmHumarvSerch/Fsultsq=GPR120,site=ensemblfacet_feature_type=facet_species=Human | 二 | 用 | SDU | Research",
+      "t=827.5s: BUAST/BUATAI | FFARa-Free faty acid recep | + | 。 | X | nblcrm-Hcmos10Ms/Tcols/Blast/Aignment7g=ENSG00000186188,r=10:93566665-93604480;ti=8MIDUAt03ZxQgE3Y-8232977-858354350 | ☆ | SDU"
+    ]
+  },
+  "inputs": {
+    "igv_track_notes_raw.csv": "Gene,Transcript,Variants,Score,QC_Status\nFolowGene,58.64,58.42,0.843,pass\nFunction,52.44,82.72,0.804,pass\nGenesLikeMe,79.46,62.58,0.656,pass\nNoise20,0,0,0,0\nFolowGene,58.64,58.42,0.843,pass\n",
+    "reference_records.csv": "Gene,Transcript,Variants,Score,QC_Status\nFolowGene,58.64,58.42,0.843,pass\nFolowGene,58.64,58.42,0.843,pass\nFunction,52.44,82.72,0.804,pass\nGenesLikeMe,79.46,62.58,0.656,pass\nNoise29,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/igv_track_notes.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Gene,Transcript,Variants,Score,QC_Status",
+        "FolowGene,58.64,58.42,0.843,pass",
+        "Function,52.44,82.72,0.804,pass",
+        "GenesLikeMe,79.46,62.58,0.656,pass"
+      ],
+      "must_contain": [
+        "Gene",
+        "Transcript",
+        "Variants",
+        "Score",
+        "QC_Status",
+        "FolowGene",
+        "Function",
+        "GenesLikeMe"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Gene",
+        "Transcript",
+        "Variants"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "基因组浏览器轨道配置与结果导出｜分享两个好用的基因数据库：Genecards",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的基因组导航、轨道设置与变异/覆盖度查看流程，导出可复核结果。 视频主题：分享两个好用的基因数据库：Genecards+Ensemble教程 | 科研路上的加速器~。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/igv_track_notes_raw.csv`，核对表头（Gene, Transcript, Variants, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+              "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`其始节签 / 同波清单 / MalaCards / PathCards / VarElect`定位视频中演示的菜单、面板或按钮。",
+              "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+              "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+              "使用截图/保存视图功能记录关键区域并在表中记下坐标与基因名。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/igv_track_notes.csv`（CSV，列顺序为 Gene, Transcript, Variants, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/igv_track_notes_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FolowGene / GenesLikeMe / Transcript / Variants。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "FolowGene; GenesLikeMe; Transcript; Variants"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Gene",
+            "Transcript",
+            "Variants",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "FolowGene",
+            "58.64",
+            "58.42",
+            "0.843",
+            "pass"
+          ],
+          [
+            "Function",
+            "52.44",
+            "82.72",
+            "0.804",
+            "pass"
+          ],
+          [
+            "GenesLikeMe",
+            "79.46",
+            "62.58",
+            "0.656",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "FolowGene",
+        "GenesLikeMe",
+        "Transcript",
+        "Variants"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "基因组浏览器轨道配置与结果导出｜分享两个好用的基因数据库：Genecards",
+      "labels": [
+        "FolowGene",
+        "GenesLikeMe",
+        "Transcript",
+        "Variants"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "FolowGene",
+    "GenesLikeMe",
+    "Transcript",
+    "Variants"
+  ],
+  "evidence": {
+    "timestamps": [
+      72.0,
+      503.7,
+      827.5
+    ],
+    "ocr_excerpt": [
+      "t=72.0s: owser106X | + | X | caicospplene=ADGRL1 | 务 | SDU | Research | Tools",
+      "t=503.7s: GPR120 - Search - Homo_sap | + | X | wemblcmHumarvSerch/Fsultsq=GPR120,site=ensemblfacet_feature_type=facet_species=Human | 二 | 用 | SDU | Research",
+      "t=827.5s: BUAST/BUATAI | FFARa-Free faty acid recep | + | 。 | X | nblcrm-Hcmos10Ms/Tcols/Blast/Aignment7g=ENSG00000186188,r=10:93566665-93604480;ti=8MIDUAt03ZxQgE3Y-8232977-858354350 | ☆ | SDU"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1bZ4y1C7k6",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1bZ4y1C7k6/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1bZ4y1C7k6.json"
+  }
+}

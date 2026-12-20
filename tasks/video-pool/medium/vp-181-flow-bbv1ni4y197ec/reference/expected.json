@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-181-flow-bbv1ni4y197ec",
+  "title": "FlowJo 补偿、设门与结果导出｜流式细胞术的空白对照、同型对照、FMO对照要",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「流式细胞术的空白对照、同型对照、FMO对照要怎么选？」（https://www.bilibili.com/video/BV1ni4y197eC/，作者/频道：实验老司机，时长约 193.6s，证据类型：frame_ocr，证据时间点：15.5, 108.4, 178.1s）。\n任务目标：复现视频中的补偿调整与层级门控流程，核对每级门内比例和质控标记。 视频主题：流式细胞术的空白对照、同型对照、FMO对照要怎么选？。\n输入位于 /home/cua/data/：\n- `/home/cua/data/population_frequencies_raw.csv`: 表格（6 行数据；列：Population, Parent_Gate, Percentage, Events, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Population, Parent_Gate, Percentage, Events, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/population_frequencies_raw.csv`，核对表头（Population, Parent_Gate, Percentage, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Population` 升序整理。\n2. 启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`黄色是同型对照 / 般抗体说明书都会有同型对照和抗体染色的验证图 / 是指在多色染色分析时 / Single-stainedcontrol / FMOBV711`定位视频中演示的菜单、面板或按钮。\n3. 在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。\n4. 打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。\n5. 在门控层级中添加目标亚群，读取各群体占父门的百分比与事件数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/population_frequencies.csv`（CSV，列顺序为 Population, Parent_Gate, Percentage, Events, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `FlowGating`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：FITC / 实验老司机 / Parent_Gate / Percentage。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/population_frequencies.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：FITC、实验老司机、Parent_Gate、Percentage。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的补偿调整与层级门控流程，核对每级门内比例和质控标记。 视频主题：流式细胞术的空白对照、同型对照、FMO对照要怎么选？。",
+  "steps": [
+    "打开 `/home/cua/data/population_frequencies_raw.csv`，核对表头（Population, Parent_Gate, Percentage, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Population` 升序整理。",
+    "启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`黄色是同型对照 / 般抗体说明书都会有同型对照和抗体染色的验证图 / 是指在多色染色分析时 / Single-stainedcontrol / FMOBV711`定位视频中演示的菜单、面板或按钮。",
+    "在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。",
+    "打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。",
+    "在门控层级中添加目标亚群，读取各群体占父门的百分比与事件数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/population_frequencies.csv`（CSV，列顺序为 Population, Parent_Gate, Percentage, Events, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `FlowGating`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：FITC / 实验老司机 / Parent_Gate / Percentage。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "FlowJo / 流式分析 GUI + LibreOffice",
+  "category": "flow",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1ni4y197eC",
+    "platform": "bilibili",
+    "platform_id": "BV1ni4y197eC",
+    "url": "https://www.bilibili.com/video/BV1ni4y197eC/",
+    "title": "流式细胞术的空白对照、同型对照、FMO对照要怎么选？",
+    "channel": "实验老司机",
+    "duration_s": 193.6,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      15.5,
+      108.4,
+      178.1
+    ],
+    "ocr_excerpt": [
+      "t=15.5s: EXdrive | 应该把门设在哪里合适呢",
+      "t=108.4s: 般抗体说明书都会有同型对照和抗体染色的验证图",
+      "t=178.1s: Unstained Control | FMO Control | FullyStained | FITC | CD3 | CD3 | PE | CD4"
+    ]
+  },
+  "inputs": {
+    "population_frequencies_raw.csv": "Population,Parent_Gate,Percentage,Events,QC_Status\nNoise26,0,0,0,0\nFITC,3.62,56.7,151,pass\nFITC,3.62,56.7,151,pass\nFMOBV711,56.38,30.6,101,pass\nLI-A-FITCA,21.09,48.5,124,pass\n实验老司机,58.92,31.7,192,pass\n",
+    "image_metadata.csv": "Population,Parent_Gate,Percentage,Events,QC_Status\nLI-A-FITCA,21.09,48.5,124,pass\n实验老司机,58.92,31.7,192,pass\nNoise84,0,0,0,0\nFITC,3.62,56.7,151,pass\nFITC,3.62,56.7,151,pass\nFMOBV711,56.38,30.6,101,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/population_frequencies.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Population,Parent_Gate,Percentage,Events,QC_Status",
+        "FITC,3.62,56.7,151,pass",
+        "FMOBV711,56.38,30.6,101,pass",
+        "LI-A-FITCA,21.09,48.5,124,pass",
+        "实验老司机,58.92,31.7,192,pass"
+      ],
+      "must_contain": [
+        "Population",
+        "Parent_Gate",
+        "Percentage",
+        "Events",
+        "QC_Status",
+        "FITC",
+        "FMOBV711",
+        "LI-A-FITCA"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Population",
+        "Parent_Gate",
+        "Percentage"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "FlowGating": [
+          [
+            "Population",
+            "Parent_Gate",
+            "Percentage",
+            "Events",
+            "QC_Status"
+          ],
+          [
+            "FITC",
+            "3.62",
+            "56.7",
+            "151",
+            "pass"
+          ],
+          [
+            "FMOBV711",
+            "56.38",
+            "30.6",
+            "101",
+            "pass"
+          ],
+          [
+            "LI-A-FITCA",
+            "21.09",
+            "48.5",
+            "124",
+            "pass"
+          ],
+          [
+            "实验老司机",
+            "58.92",
+            "31.7",
+            "192",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "FlowGating",
+      "chart": false,
+      "must_contain": [
+        "Population",
+        "Parent_Gate",
+        "Percentage",
+        "Events",
+        "QC_Status",
+        "FITC",
+        "FMOBV711",
+        "LI-A-FITCA"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "FlowJo 补偿、设门与结果导出｜流式细胞术的空白对照、同型对照、FMO对照要",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的补偿调整与层级门控流程，核对每级门内比例和质控标记。 视频主题：流式细胞术的空白对照、同型对照、FMO对照要怎么选？。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/population_frequencies_raw.csv`，核对表头（Population, Parent_Gate, Percentage, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Population` 升序整理。",
+              "启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频 OCR 关键界面/字段：`黄色是同型对照 / 般抗体说明书都会有同型对照和抗体染色的验证图 / 是指在多色染色分析时 / Single-stainedcontrol / FMOBV711`定位视频中演示的菜单、面板或按钮。",
+              "在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。",
+              "打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。",
+              "在门控层级中添加目标亚群，读取各群体占父门的百分比与事件数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/population_frequencies.csv`（CSV，列顺序为 Population, Parent_Gate, Percentage, Events, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `FlowGating`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：FITC / 实验老司机 / Parent_Gate / Percentage。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "FITC; 实验老司机; Parent_Gate; Percentage"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Population",
+            "Parent_Gate",
+            "Percentage",
+            "Events",
+            "QC_Status"
+          ],
+          [
+            "FITC",
+            "3.62",
+            "56.7",
+            "151",
+            "pass"
+          ],
+          [
+            "FMOBV711",
+            "56.38",
+            "30.6",
+            "101",
+            "pass"
+          ],
+          [
+            "LI-A-FITCA",
+            "21.09",
+            "48.5",
+            "124",
+            "pass"
+          ],
+          [
+            "实验老司机",
+            "58.92",
+            "31.7",
+            "192",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "FITC",
+        "实验老司机",
+        "Parent_Gate",
+        "Percentage"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "FlowJo 补偿、设门与结果导出｜流式细胞术的空白对照、同型对照、FMO对照要",
+      "labels": [
+        "FITC",
+        "实验老司机",
+        "Parent_Gate",
+        "Percentage"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "FITC",
+    "实验老司机",
+    "Parent_Gate",
+    "Percentage"
+  ],
+  "evidence": {
+    "timestamps": [
+      15.5,
+      108.4,
+      178.1
+    ],
+    "ocr_excerpt": [
+      "t=15.5s: EXdrive | 应该把门设在哪里合适呢",
+      "t=108.4s: 般抗体说明书都会有同型对照和抗体染色的验证图",
+      "t=178.1s: Unstained Control | FMO Control | FullyStained | FITC | CD3 | CD3 | PE | CD4"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1ni4y197eC",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1ni4y197eC/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1ni4y197eC.json"
+  }
+}

@@ -74,6 +74,21 @@ artifact plausibility from genuine GUI capability.
 Source videos are used only locally for workflow analysis and provenance and are **not
 redistributed**; task inputs are deterministic synthetic or open assets.
 
+### Video-pool 500-task expansion
+
+`tasks/video-pool/{easy,medium,hard}/` adds **500 unique-video CUA tasks** grounded in
+real scientific GUI tutorial videos (440 Bilibili + 60 YouTube; easy 166 / medium 168 /
+hard 166, 16 software categories). Every task references its own source video, evidence
+timestamps and OCR/description excerpt in `reference/expected.json`; raw videos are
+deleted after evidence extraction and never committed.
+
+- Authored specs: `manifests/video_pool/tasks.jsonl` (500 lines, one per video)
+- Compiled manifest: `manifests/video_pool/compiled_tasks.jsonl`
+- Evidence JSON: `evidence/video_pool/<video_id>.json` (419 frame-OCR, 77 Bilibili
+  metadata/description, 4 YouTube metadata tasks among the selected 500)
+- Pipeline and reproduction commands: `docs/video_pool_scaling.md`
+- Tests: `.venv/bin/pytest -q tasks/video-pool evaluation/test_video_pool_export.py`
+
 ## Tasks
 
 | Task | Source BVID | Oracle | Agent reward |

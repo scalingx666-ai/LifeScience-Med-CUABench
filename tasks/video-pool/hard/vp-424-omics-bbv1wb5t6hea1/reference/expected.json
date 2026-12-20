@@ -1,0 +1,300 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-424-omics-bbv1wb5t6hea1",
+  "title": "转录组/单细胞数据筛选与富集分析｜体细胞突变分析｜cBioPortal数据+瀑",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「体细胞突变分析｜cBioPortal数据+瀑布图，一文学会看突变！」（https://www.bilibili.com/video/BV1WB5T6hEA1/，作者/频道：稀饭生信，时长约 915.7s，证据类型：frame_ocr，证据时间点：73.3, 512.8, 842.4s）。\n任务目标：按视频演示完成表达矩阵/单细胞对象的过滤、差异筛选或富集分析，整理基因指标表并输出 ODS、报告和图件。 视频主题：体细胞突变分析｜cBioPortal数据+瀑布图，一文学会看突变！。\n输入位于 /home/cua/data/：\n- `/home/cua/data/differential_genes_summary_raw.csv`: 表格（7 行数据；列：Gene, Log2FC, Adjusted_P, Pathway, Regulation）\n- `/home/cua/data/expression_matrix.csv`: 表格（7 行数据；列：Gene, Log2FC, Adjusted_P, Pathway, Regulation）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/differential_genes_summary_raw.csv`，核对表头（Gene, Log2FC, Adjusted_P, Pathway, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。\n2. 启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`TOCA_Cel2018 / CkarCetCe / rCker_Cell_Cwcno / TCAF_Lay / Clr_CeLOeG6cma_RCGA`定位视频中演示的菜单、面板或按钮。\n3. 在 RStudio/Seurat/GEO2R/Galaxy 中载入表达数据，检查样本名、分组与缺失值。\n4. 按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。\n5. 对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/differential_genes_summary.csv`（CSV，列顺序为 Gene, Log2FC, Adjusted_P, Pathway, Regulation，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CA.O / TOOAC20 / Log2FC / Adjusted_P / CkarCetCe。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1WB5T6hEA1` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/differential_genes_summary.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：CA.O、TOOAC20、Log2FC、Adjusted_P、CkarCetCe。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示完成表达矩阵/单细胞对象的过滤、差异筛选或富集分析，整理基因指标表并输出 ODS、报告和图件。 视频主题：体细胞突变分析｜cBioPortal数据+瀑布图，一文学会看突变！。",
+  "steps": [
+    "打开 `/home/cua/data/differential_genes_summary_raw.csv`，核对表头（Gene, Log2FC, Adjusted_P, Pathway, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+    "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`TOCA_Cel2018 / CkarCetCe / rCker_Cell_Cwcno / TCAF_Lay / Clr_CeLOeG6cma_RCGA`定位视频中演示的菜单、面板或按钮。",
+    "在 RStudio/Seurat/GEO2R/Galaxy 中载入表达数据，检查样本名、分组与缺失值。",
+    "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+    "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/differential_genes_summary.csv`（CSV，列顺序为 Gene, Log2FC, Adjusted_P, Pathway, Regulation，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CA.O / TOOAC20 / Log2FC / Adjusted_P / CkarCetCe。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1WB5T6hEA1` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice",
+  "category": "omics",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1WB5T6hEA1",
+    "platform": "bilibili",
+    "platform_id": "BV1WB5T6hEA1",
+    "url": "https://www.bilibili.com/video/BV1WB5T6hEA1/",
+    "title": "体细胞突变分析｜cBioPortal数据+瀑布图，一文学会看突变！",
+    "channel": "稀饭生信",
+    "duration_s": 915.7,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      73.3,
+      512.8,
+      842.4
+    ],
+    "ocr_excerpt": [
+      "t=73.3s: C | A | 5 | Gdtey Or | TOCA Cel2018 | 65 | CkarCetCe | 2012)",
+      "t=512.8s: 526cbs.of2variables | 138444obs.of114variables | 254cbs.of5variables | Large MAF （375.7 M) | Large MAF （225.8 MB) | Large NAF (150.7 MB) | 89963cbs.of114variables | 口",
+      "t=842.4s: 79 | ceplot（Luwo_T | 50 | geos_boxplot | 91 | ceom_signif | variables | 92"
+    ]
+  },
+  "inputs": {
+    "differential_genes_summary_raw.csv": "Gene,Log2FC,Adjusted_P,Pathway,Regulation\nNoise19,0,0,0,0\nCA.O,2.62,0.0002,Signal_transduction,Up\nCA.O,2.62,0.0002,Signal_transduction,Up\nCkarCetCe,-2.41,0.0011,Immune_response,Up\nGAPCacerAS,-1.55,0.0048,Immune_response,Up\nrnlist,-1.32,0.0003,Metabolism,Down\nTOOAC20,1.62,0.0003,Apoptosis,Down\n",
+    "expression_matrix.csv": "Gene,Log2FC,Adjusted_P,Pathway,Regulation\nGAPCacerAS,-1.55,0.0048,Immune_response,Up\nrnlist,-1.32,0.0003,Metabolism,Down\nTOOAC20,1.62,0.0003,Apoptosis,Down\nNoise79,0,0,0,0\nCA.O,2.62,0.0002,Signal_transduction,Up\nCA.O,2.62,0.0002,Signal_transduction,Up\nCkarCetCe,-2.41,0.0011,Immune_response,Up\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/differential_genes_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Gene,Log2FC,Adjusted_P,Pathway,Regulation",
+        "CA.O,2.62,0.0002,Signal_transduction,Up",
+        "CkarCetCe,-2.41,0.0011,Immune_response,Up",
+        "GAPCacerAS,-1.55,0.0048,Immune_response,Up",
+        "rnlist,-1.32,0.0003,Metabolism,Down",
+        "TOOAC20,1.62,0.0003,Apoptosis,Down"
+      ],
+      "must_contain": [
+        "Gene",
+        "Log2FC",
+        "Adjusted_P",
+        "Pathway",
+        "Regulation",
+        "CA.O",
+        "CkarCetCe",
+        "GAPCacerAS"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Gene",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Omics": [
+          [
+            "Gene",
+            "Log2FC",
+            "Adjusted_P",
+            "Pathway",
+            "Regulation"
+          ],
+          [
+            "CA.O",
+            "2.62",
+            "0.0002",
+            "Signal_transduction",
+            "Up"
+          ],
+          [
+            "CkarCetCe",
+            "-2.41",
+            "0.0011",
+            "Immune_response",
+            "Up"
+          ],
+          [
+            "GAPCacerAS",
+            "-1.55",
+            "0.0048",
+            "Immune_response",
+            "Up"
+          ],
+          [
+            "rnlist",
+            "-1.32",
+            "0.0003",
+            "Metabolism",
+            "Down"
+          ],
+          [
+            "TOOAC20",
+            "1.62",
+            "0.0003",
+            "Apoptosis",
+            "Down"
+          ]
+        ]
+      },
+      "sheet_name": "Omics",
+      "chart": true,
+      "must_contain": [
+        "Gene",
+        "Log2FC",
+        "Adjusted_P",
+        "Pathway",
+        "Regulation",
+        "CA.O",
+        "CkarCetCe",
+        "GAPCacerAS"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "转录组/单细胞数据筛选与富集分析｜体细胞突变分析｜cBioPortal数据+瀑",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示完成表达矩阵/单细胞对象的过滤、差异筛选或富集分析，整理基因指标表并输出 ODS、报告和图件。 视频主题：体细胞突变分析｜cBioPortal数据+瀑布图，一文学会看突变！。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/differential_genes_summary_raw.csv`，核对表头（Gene, Log2FC, Adjusted_P, Pathway, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Gene` 升序整理。",
+              "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`TOCA_Cel2018 / CkarCetCe / rCker_Cell_Cwcno / TCAF_Lay / Clr_CeLOeG6cma_RCGA`定位视频中演示的菜单、面板或按钮。",
+              "在 RStudio/Seurat/GEO2R/Galaxy 中载入表达数据，检查样本名、分组与缺失值。",
+              "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+              "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/differential_genes_summary.csv`（CSV，列顺序为 Gene, Log2FC, Adjusted_P, Pathway, Regulation，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：CA.O / TOOAC20 / Log2FC / Adjusted_P / CkarCetCe。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1WB5T6hEA1` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "CA.O; TOOAC20; Log2FC; Adjusted_P; CkarCetCe"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Gene",
+            "Log2FC",
+            "Adjusted_P",
+            "Pathway",
+            "Regulation"
+          ],
+          [
+            "CA.O",
+            "2.62",
+            "0.0002",
+            "Signal_transduction",
+            "Up"
+          ],
+          [
+            "CkarCetCe",
+            "-2.41",
+            "0.0011",
+            "Immune_response",
+            "Up"
+          ],
+          [
+            "GAPCacerAS",
+            "-1.55",
+            "0.0048",
+            "Immune_response",
+            "Up"
+          ],
+          [
+            "rnlist",
+            "-1.32",
+            "0.0003",
+            "Metabolism",
+            "Down"
+          ],
+          [
+            "TOOAC20",
+            "1.62",
+            "0.0003",
+            "Apoptosis",
+            "Down"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "CA.O",
+        "TOOAC20",
+        "Log2FC",
+        "Adjusted_P",
+        "CkarCetCe"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "转录组/单细胞数据筛选与富集分析｜体细胞突变分析｜cBioPortal数据+瀑",
+      "labels": [
+        "CA.O",
+        "TOOAC20",
+        "Log2FC",
+        "Adjusted_P",
+        "CkarCetCe"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1WB5T6hEA1\", \"fields\": [\"Gene\", \"Log2FC\", \"Adjusted_P\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    }
+  ],
+  "must_contain": [
+    "CA.O",
+    "TOOAC20",
+    "Log2FC",
+    "Adjusted_P",
+    "CkarCetCe"
+  ],
+  "evidence": {
+    "timestamps": [
+      73.3,
+      512.8,
+      842.4
+    ],
+    "ocr_excerpt": [
+      "t=73.3s: C | A | 5 | Gdtey Or | TOCA Cel2018 | 65 | CkarCetCe | 2012)",
+      "t=512.8s: 526cbs.of2variables | 138444obs.of114variables | 254cbs.of5variables | Large MAF （375.7 M) | Large MAF （225.8 MB) | Large NAF (150.7 MB) | 89963cbs.of114variables | 口",
+      "t=842.4s: 79 | ceplot（Luwo_T | 50 | geos_boxplot | 91 | ceom_signif | variables | 92"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1WB5T6hEA1",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1WB5T6hEA1/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1WB5T6hEA1.json"
+  }
+}

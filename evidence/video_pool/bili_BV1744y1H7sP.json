@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1744y1H7sP",
+ "platform": "bilibili",
+ "platform_id": "BV1744y1H7sP",
+ "source_url": "https://www.bilibili.com/video/BV1744y1H7sP/",
+ "title": "生物信息学软件和网站01：BLAST",
+ "channel": "张炜_细菌研究",
+ "language": "zh",
+ "duration_s": 1002.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "生物信息学软件和网站01：BLAST",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "生物信息学软件和网站01：BLAST",
+    "生物信息学软件和网站01"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 450.9,
+   "frac": 0.45,
+   "lines": [
+    "生物信息学软件和网站01",
+    "BLAST"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1001.0,
+   "frac": 0.9,
+   "lines": [
+    "BLAST",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

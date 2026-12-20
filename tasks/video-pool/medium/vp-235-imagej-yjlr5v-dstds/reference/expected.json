@@ -1,0 +1,271 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-235-imagej-yjlr5v-dstds",
+  "title": "Fiji 显微图像批处理与结果导出｜Using ImageJ to quanti",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「Using ImageJ to quantify protein bands on a PAGE gel.」（https://www.youtube.com/watch?v=JlR5v-DsTds，作者/频道：MCBiology，时长约 209.5s，证据类型：frame_ocr，证据时间点：41.9, 117.3, 192.7s）。\n任务目标：按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：Using ImageJ to quantify protein bands on a PAGE gel.。\n输入位于 /home/cua/data/：\n- `/home/cua/data/fiji_particle_metrics_raw.csv`: 表格（6 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`2013508PM / CPOM / Hegama / Fndlylucfeacemokcule30 / 2013905PM`定位视频中演示的菜单、面板或按钮。\n3. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n4. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n5. 用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：2013508PM / Type / Particles / Mean_Area / CPOM。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/fiji_particle_metrics.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：2013508PM、Type、Particles、Mean_Area、CPOM。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：Using ImageJ to quantify protein bands on a PAGE gel.。",
+  "steps": [
+    "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`2013508PM / CPOM / Hegama / Fndlylucfeacemokcule30 / 2013905PM`定位视频中演示的菜单、面板或按钮。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：2013508PM / Type / Particles / Mean_Area / CPOM。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "yt_JlR5v-DsTds",
+    "platform": "youtube",
+    "platform_id": "JlR5v-DsTds",
+    "url": "https://www.youtube.com/watch?v=JlR5v-DsTds",
+    "title": "Using ImageJ to quantify protein bands on a PAGE gel.",
+    "channel": "MCBiology",
+    "duration_s": 209.5,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      41.9,
+      117.3,
+      192.7
+    ],
+    "ocr_excerpt": [
+      "t=41.9s: Crain | EdlImageProcessAnalyzePluginsWindowHep | 28013 | A2001 | SIk | 国 | ptcai or bush selecbons (ngrt dick loswtch) | Regeten",
+      "t=117.3s: CTHG | EdlImage ProcessAnalyce Plugins | PobofGEl | 45013180858k83h | ETOC | N | A200 | Dencel",
+      "t=192.7s: WrapTed | Genetal | Conetionat | Foatlirvy | mTatoe | Syirs | A1 | G"
+    ]
+  },
+  "inputs": {
+    "fiji_particle_metrics_raw.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\n2013508PM,14.46,25.17,0.917,review\n2013508PM,14.46,25.17,0.917,review\nCPOM,83.29,51.63,0.847,review\nTHESSDCn,34.42,4.17,0.762,pass\nType,5.78,65.33,0.789,review\nNoise51,0,0,0,0\n",
+    "image_metadata.csv": "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status\n2013508PM,14.46,25.17,0.917,review\n2013508PM,14.46,25.17,0.917,review\nCPOM,83.29,51.63,0.847,review\nTHESSDCn,34.42,4.17,0.762,pass\nType,5.78,65.33,0.789,review\nNoise27,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/fiji_particle_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Image_ID,Particles,Mean_Area,Signal_Score,QC_Status",
+        "2013508PM,14.46,25.17,0.917,review",
+        "CPOM,83.29,51.63,0.847,review",
+        "THESSDCn,34.42,4.17,0.762,pass",
+        "Type,5.78,65.33,0.789,review"
+      ],
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "2013508PM",
+        "CPOM",
+        "THESSDCn"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "ROI_Summary": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "2013508PM",
+            "14.46",
+            "25.17",
+            "0.917",
+            "review"
+          ],
+          [
+            "CPOM",
+            "83.29",
+            "51.63",
+            "0.847",
+            "review"
+          ],
+          [
+            "THESSDCn",
+            "34.42",
+            "4.17",
+            "0.762",
+            "pass"
+          ],
+          [
+            "Type",
+            "5.78",
+            "65.33",
+            "0.789",
+            "review"
+          ]
+        ]
+      },
+      "sheet_name": "ROI_Summary",
+      "chart": false,
+      "must_contain": [
+        "Image_ID",
+        "Particles",
+        "Mean_Area",
+        "Signal_Score",
+        "QC_Status",
+        "2013508PM",
+        "CPOM",
+        "THESSDCn"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "Fiji 显微图像批处理与结果导出｜Using ImageJ to quanti",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按照视频中的 Fiji 操作路径完成图像校准、颗粒/ROI 分析及结果整理，输出可复核的表格、ODS、英文报告和 PNG 图。 视频主题：Using ImageJ to quantify protein bands on a PAGE gel.。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/fiji_particle_metrics_raw.csv`，核对表头（Image_ID, Particles, Mean_Area, Signal_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Image_ID` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`2013508PM / CPOM / Hegama / Fndlylucfeacemokcule30 / 2013905PM`定位视频中演示的菜单、面板或按钮。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "用 Process > Batch 或宏录制器对同类图像执行相同预处理，并核对输出 Results 表。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/fiji_particle_metrics.csv`（CSV，列顺序为 Image_ID, Particles, Mean_Area, Signal_Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：2013508PM / Type / Particles / Mean_Area / CPOM。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "2013508PM; Type; Particles; Mean_Area; CPOM"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Image_ID",
+            "Particles",
+            "Mean_Area",
+            "Signal_Score",
+            "QC_Status"
+          ],
+          [
+            "2013508PM",
+            "14.46",
+            "25.17",
+            "0.917",
+            "review"
+          ],
+          [
+            "CPOM",
+            "83.29",
+            "51.63",
+            "0.847",
+            "review"
+          ],
+          [
+            "THESSDCn",
+            "34.42",
+            "4.17",
+            "0.762",
+            "pass"
+          ],
+          [
+            "Type",
+            "5.78",
+            "65.33",
+            "0.789",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "2013508PM",
+        "Type",
+        "Particles",
+        "Mean_Area",
+        "CPOM"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "Fiji 显微图像批处理与结果导出｜Using ImageJ to quanti",
+      "labels": [
+        "2013508PM",
+        "Type",
+        "Particles",
+        "Mean_Area",
+        "CPOM"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "2013508PM",
+    "Type",
+    "Particles",
+    "Mean_Area",
+    "CPOM"
+  ],
+  "evidence": {
+    "timestamps": [
+      41.9,
+      117.3,
+      192.7
+    ],
+    "ocr_excerpt": [
+      "t=41.9s: Crain | EdlImageProcessAnalyzePluginsWindowHep | 28013 | A2001 | SIk | 国 | ptcai or bush selecbons (ngrt dick loswtch) | Regeten",
+      "t=117.3s: CTHG | EdlImage ProcessAnalyce Plugins | PobofGEl | 45013180858k83h | ETOC | N | A200 | Dencel",
+      "t=192.7s: WrapTed | Genetal | Conetionat | Foatlirvy | mTatoe | Syirs | A1 | G"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_JlR5v-DsTds",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=JlR5v-DsTds",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_JlR5v-DsTds.json"
+  }
+}

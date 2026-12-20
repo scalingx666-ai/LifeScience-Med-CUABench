@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_OEHYXdOINg0",
+ "platform": "youtube",
+ "platform_id": "OEHYXdOINg0",
+ "source_url": "https://www.youtube.com/watch?v=OEHYXdOINg0",
+ "title": "CellProfiler: Getting Started",
+ "channel": "Broad Institute",
+ "language": "en",
+ "duration_s": 244.0,
+ "query": "CellProfiler tutorial cell analysis",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:33:18+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "CellProfiler: Getting Started",
+    "Channel: Broad Institute",
+    "Search query: CellProfiler tutorial cell analysis",
+    "Software family: pathology",
+    "Language: en",
+    "CellProfiler",
+    "Getting Started"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 109.8,
+   "frac": 0.45,
+   "lines": [
+    "CellProfiler: Getting Started",
+    "Channel: Broad Institute",
+    "Search query: CellProfiler tutorial cell analysis",
+    "Software family: pathology"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 243.0,
+   "frac": 0.9,
+   "lines": [
+    "CellProfiler: Getting Started",
+    "Channel: Broad Institute",
+    "Search query: CellProfiler tutorial cell analysis",
+    "Software family: pathology"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

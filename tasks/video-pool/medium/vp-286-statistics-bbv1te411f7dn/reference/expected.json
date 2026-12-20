@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-286-statistics-bbv1te411f7dn",
+  "title": "统计软件组间比较与显著性报告｜【在线spss】数据分析实战教学之AHP层次",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【在线spss】数据分析实战教学之AHP层次分析法-SPSSAU实现」（https://www.bilibili.com/video/BV1TE411F7dN/，作者/频道：SPSSAU官方账号，时长约 845.8s，证据类型：frame_ocr，证据时间点：67.7, 473.6, 778.1s）。\n任务目标：按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：【在线spss】数据分析实战教学之AHP层次分析法-SPSSAU实现。\n输入位于 /home/cua/data/：\n- `/home/cua/data/statistics_summary_raw.csv`: 表格（6 行数据；列：Group, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（6 行数据；列：Group, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`医学研究 / 综合评价 / 准则层 / 景色B / 门票B`定位视频中演示的菜单、面板或按钮。\n3. 在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。\n4. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n5. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：医学研究 / 进阶方法 / N / Mean_SD。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/statistics_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：医学研究、进阶方法、N、Mean_SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：【在线spss】数据分析实战教学之AHP层次分析法-SPSSAU实现。",
+  "steps": [
+    "打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`医学研究 / 综合评价 / 准则层 / 景色B / 门票B`定位视频中演示的菜单、面板或按钮。",
+    "在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：医学研究 / 进阶方法 / N / Mean_SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1TE411F7dN",
+    "platform": "bilibili",
+    "platform_id": "BV1TE411F7dN",
+    "url": "https://www.bilibili.com/video/BV1TE411F7dN/",
+    "title": "【在线spss】数据分析实战教学之AHP层次分析法-SPSSAU实现",
+    "channel": "SPSSAU官方账号",
+    "duration_s": 845.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      67.7,
+      473.6,
+      778.1
+    ],
+    "ocr_excerpt": [
+      "t=67.7s: 手机签网SPSSAU-在S | SPSSAU | 数科学一点就好 | 首页 | 帮助手册 | 关于我们 | 请输入搜索关键字 | 搜索",
+      "t=473.6s: 请世科技 https//spssau.com/front/spssau/indexs.html | 在此搜索 | 书签手机签 | SPSSAU-ISSP | SPSSAU | SPSSAU系列视频 | 会员疑问解答QQ群：1037426574 | 邀请好友",
+      "t=778.1s: ☆ 清t程技 https//spssau.com/front/spssau/helps/weights/ahp.html | ·在此搜索 | ★书签手机书签携讯网SPSSAU-在线SPS | SPSSAU | 数据科学一点就好 | 首页 | 帮助手册 | 关于我们"
+    ]
+  },
+  "inputs": {
+    "statistics_summary_raw.csv": "Group,N,Mean_SD,P_Value,Significance\n后结合准则层得到的权重值加上方案,61,76.4,0.0029,**\n实验,27,3.94,0.0397,*\n进阶方法,27,11.2,0.0007,**\nNoise53,0,0,0,0\n医学研究,6,32.72,0.0085,**\n医学研究,6,32.72,0.0085,**\n",
+    "replicate_measurements.csv": "Group,N,Mean_SD,P_Value,Significance\n进阶方法,27,11.2,0.0007,**\nNoise37,0,0,0,0\n医学研究,6,32.72,0.0085,**\n医学研究,6,32.72,0.0085,**\n后结合准则层得到的权重值加上方案,61,76.4,0.0029,**\n实验,27,3.94,0.0397,*\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/statistics_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Group,N,Mean_SD,P_Value,Significance",
+        "医学研究,6,32.72,0.0085,**",
+        "后结合准则层得到的权重值加上方案,61,76.4,0.0029,**",
+        "实验,27,3.94,0.0397,*",
+        "进阶方法,27,11.2,0.0007,**"
+      ],
+      "must_contain": [
+        "Group",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "医学研究",
+        "后结合准则层得到的权重值加上方案",
+        "实验",
+        "进阶方法"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Group",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Statistics": [
+          [
+            "Group",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "医学研究",
+            "6",
+            "32.72",
+            "0.0085",
+            "**"
+          ],
+          [
+            "后结合准则层得到的权重值加上方案",
+            "61",
+            "76.4",
+            "0.0029",
+            "**"
+          ],
+          [
+            "实验",
+            "27",
+            "3.94",
+            "0.0397",
+            "*"
+          ],
+          [
+            "进阶方法",
+            "27",
+            "11.2",
+            "0.0007",
+            "**"
+          ]
+        ]
+      },
+      "sheet_name": "Statistics",
+      "chart": false,
+      "must_contain": [
+        "Group",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "医学研究",
+        "后结合准则层得到的权重值加上方案",
+        "实验",
+        "进阶方法"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "统计软件组间比较与显著性报告｜【在线spss】数据分析实战教学之AHP层次",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：【在线spss】数据分析实战教学之AHP层次分析法-SPSSAU实现。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`医学研究 / 综合评价 / 准则层 / 景色B / 门票B`定位视频中演示的菜单、面板或按钮。",
+              "在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：医学研究 / 进阶方法 / N / Mean_SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "医学研究; 进阶方法; N; Mean_SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Group",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "医学研究",
+            "6",
+            "32.72",
+            "0.0085",
+            "**"
+          ],
+          [
+            "后结合准则层得到的权重值加上方案",
+            "61",
+            "76.4",
+            "0.0029",
+            "**"
+          ],
+          [
+            "实验",
+            "27",
+            "3.94",
+            "0.0397",
+            "*"
+          ],
+          [
+            "进阶方法",
+            "27",
+            "11.2",
+            "0.0007",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "医学研究",
+        "进阶方法",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "统计软件组间比较与显著性报告｜【在线spss】数据分析实战教学之AHP层次",
+      "labels": [
+        "医学研究",
+        "进阶方法",
+        "N",
+        "Mean_SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "医学研究",
+    "进阶方法",
+    "N",
+    "Mean_SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      67.7,
+      473.6,
+      778.1
+    ],
+    "ocr_excerpt": [
+      "t=67.7s: 手机签网SPSSAU-在S | SPSSAU | 数科学一点就好 | 首页 | 帮助手册 | 关于我们 | 请输入搜索关键字 | 搜索",
+      "t=473.6s: 请世科技 https//spssau.com/front/spssau/indexs.html | 在此搜索 | 书签手机签 | SPSSAU-ISSP | SPSSAU | SPSSAU系列视频 | 会员疑问解答QQ群：1037426574 | 邀请好友",
+      "t=778.1s: ☆ 清t程技 https//spssau.com/front/spssau/helps/weights/ahp.html | ·在此搜索 | ★书签手机书签携讯网SPSSAU-在线SPS | SPSSAU | 数据科学一点就好 | 首页 | 帮助手册 | 关于我们"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1TE411F7dN",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1TE411F7dN/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1TE411F7dN.json"
+  }
+}

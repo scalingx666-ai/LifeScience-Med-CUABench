@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_h5wKppcyzOw",
+ "platform": "youtube",
+ "platform_id": "h5wKppcyzOw",
+ "source_url": "https://www.youtube.com/watch?v=h5wKppcyzOw",
+ "title": "Pymol for beginners | Basic Tutorial Molecular Visualization of Proteins | Bioinformatics",
+ "channel": "Bioinformatics With BB",
+ "language": "en",
+ "duration_s": 1110.0,
+ "query": "PyMOL tutorial protein structure",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:33:57+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Pymol for beginners | Basic Tutorial Molecular Visualization of Proteins | Bioinformatics",
+    "Channel: Bioinformatics With BB",
+    "Search query: PyMOL tutorial protein structure",
+    "Software family: structural",
+    "Language: en",
+    "Pymol for beginners",
+    "Basic Tutorial Molecular Visualization of Proteins",
+    "Bioinformatics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 499.5,
+   "frac": 0.45,
+   "lines": [
+    "Pymol for beginners | Basic Tutorial Molecular Visualization of Proteins | Bioinformatics",
+    "Channel: Bioinformatics With BB",
+    "Search query: PyMOL tutorial protein structure",
+    "Software family: structural"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 1109.0,
+   "frac": 0.9,
+   "lines": [
+    "Pymol for beginners | Basic Tutorial Molecular Visualization of Proteins | Bioinformatics",
+    "Channel: Bioinformatics With BB",
+    "Search query: PyMOL tutorial protein structure",
+    "Software family: structural"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,52 @@
+{
+ "video_id": "bili_BV1B29AY2EE3",
+ "platform": "bilibili",
+ "platform_id": "BV1B29AY2EE3",
+ "source_url": "https://www.bilibili.com/video/BV1B29AY2EE3/",
+ "title": "【zotero插件】zotero接入deepseek，总结创新点、总结文章内容、智能文献综述",
+ "channel": "时来运转的石",
+ "language": "zh",
+ "duration_s": 268.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:45+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "安装插件市场的视频：https://www.bilibili.com/video/BV1Q1421Q7Nz/\n硅基流动邀请码：B8rlVWq1\n插件商店和硅基流动的网站链接在我的自动回复里，关注我，查看私信，自动获取。\n祝科研顺利，有问题随时留言！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【zotero插件】zotero接入deepseek，总结创新点、总结文章内容、智能文献综述",
+    "安装插件市场的视频：https://www.bilibili.com/video/BV1Q1421Q7Nz",
+    "硅基流动邀请码：B8rlVWq1"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 120.6,
+   "frac": 0.45,
+   "lines": [
+    "插件商店和硅基流动的网站链接在我的自动回复里，关注我，查看私信，自动获取",
+    "祝科研顺利，有问题随时留言！",
+    "【zotero插件】zotero接入deepseek"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 267.0,
+   "frac": 0.9,
+   "lines": [
+    "总结创新点",
+    "总结文章内容",
+    "智能文献综述"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

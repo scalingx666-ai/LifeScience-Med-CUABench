@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_TV_goZfukaA",
+ "platform": "youtube",
+ "platform_id": "TV_goZfukaA",
+ "source_url": "https://www.youtube.com/watch?v=TV_goZfukaA",
+ "title": "Tracking of moving particles (micromotors) using FiJi or ImageJ",
+ "channel": "AIforFunStuff",
+ "language": "en",
+ "duration_s": 450.0,
+ "query": "Fiji TrackMate tutorial",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:33:10+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Tracking of moving particles (micromotors) using FiJi or ImageJ",
+    "Channel: AIforFunStuff",
+    "Search query: Fiji TrackMate tutorial",
+    "Software family: imagej",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 202.5,
+   "frac": 0.45,
+   "lines": [
+    "Tracking of moving particles (micromotors) using FiJi or ImageJ",
+    "Channel: AIforFunStuff",
+    "Search query: Fiji TrackMate tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 449.0,
+   "frac": 0.9,
+   "lines": [
+    "Tracking of moving particles (micromotors) using FiJi or ImageJ",
+    "Channel: AIforFunStuff",
+    "Search query: Fiji TrackMate tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_gZa5L9KRv9c",
+ "platform": "youtube",
+ "platform_id": "gZa5L9KRv9c",
+ "source_url": "https://www.youtube.com/watch?v=gZa5L9KRv9c",
+ "title": "JASP Tutorial #11: One-way and Two-way ANOVA (Analysis of Variance)",
+ "channel": "alex d.",
+ "language": "en",
+ "duration_s": 534.0,
+ "query": "JASP tutorial statistics",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:37:49+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "JASP Tutorial #11: One-way and Two-way ANOVA (Analysis of Variance)",
+    "Channel: alex d.",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics",
+    "Language: en",
+    "JASP Tutorial #11",
+    "One",
+    "way and Two"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 240.3,
+   "frac": 0.45,
+   "lines": [
+    "way ANOVA (Analysis of Variance)"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 533.0,
+   "frac": 0.9,
+   "lines": [
+    "JASP Tutorial #11: One-way and Two-way ANOVA (Analysis of Variance)",
+    "Channel: alex d.",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

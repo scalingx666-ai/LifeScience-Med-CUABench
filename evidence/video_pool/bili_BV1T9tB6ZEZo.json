@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1T9tB6ZEZo",
+ "platform": "bilibili",
+ "platform_id": "BV1T9tB6ZEZo",
+ "source_url": "https://www.bilibili.com/video/BV1T9tB6ZEZo/",
+ "title": "qpcr上机保姆级流程",
+ "channel": "水云天生物",
+ "language": "zh",
+ "duration_s": 157.0,
+ "query": "qPCR 数据分析 软件 教程",
+ "software": "qpcr",
+ "harvested_at": "2026-12-21T00:48:38+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "qpcr上机保姆级流程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 70.7,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "qpcr上机保姆级流程 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 156.0,
+   "frac": 0.9,
+   "lines": [
+    "qpcr上机保姆级流程 操作步骤",
+    "qpcr上机保姆级流程 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

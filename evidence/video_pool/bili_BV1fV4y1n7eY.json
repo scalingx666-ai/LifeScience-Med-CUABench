@@ -1,0 +1,54 @@
+{
+ "video_id": "bili_BV1fV4y1n7eY",
+ "platform": "bilibili",
+ "platform_id": "BV1fV4y1n7eY",
+ "source_url": "https://www.bilibili.com/video/BV1fV4y1n7eY/",
+ "title": "Pymol中7步完成蛋白配体复合物作图",
+ "channel": "Freedom美年达",
+ "language": "zh",
+ "duration_s": 417.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Pymol中7步完成Pro_lig作图,详情可关注公众号 美年达的科研生活 查看\n大致命令如下：\nfetch 1uzf # 下载com\nremove resname NAG # 移除不必要的res\nhide cartoon\nsele resname MCO # 选配体，找相互作用的residues\nset_name sele, lig\nsele lig around 4\nshow line, sele # 调整并显示resdiue name\n bg_color white",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Pymol中7步完成蛋白配体复合物作图",
+    "Pymol中7步完成Pro_lig作图,详情可关注公众号 美年达的科研生活 查看",
+    "大致命令如下："
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 187.7,
+   "frac": 0.45,
+   "lines": [
+    "fetch 1uzf # 下载com",
+    "remove resname NAG # 移除不必要的res",
+    "hide cartoon",
+    "sele resname MCO # 选配体，找相互作用的residues"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 416.0,
+   "frac": 0.9,
+   "lines": [
+    "set_name sele, lig",
+    "sele lig around 4",
+    "show line, sele # 调整并显示resdiue name",
+    "bg_color white"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

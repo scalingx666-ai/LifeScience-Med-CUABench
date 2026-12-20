@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1amYN6HEGe",
+ "platform": "bilibili",
+ "platform_id": "BV1amYN6HEGe",
+ "source_url": "https://www.bilibili.com/video/BV1amYN6HEGe/",
+ "title": "MEGA11简单美化进化树",
+ "channel": "灯登蹬灯den",
+ "language": "zh",
+ "duration_s": 295.0,
+ "query": "MEGA 建树 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:11+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "本视频是为了录制教学给本实验室师弟师妹，怕后续他们问起我来我又忘记了，故而把操作过程记录下来做个备份。勿喷勿喷",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "MEGA11简单美化进化树",
+    "本视频是为了录制教学给本实验室师弟师妹，怕后续他们问起我来我又忘记了，故而把操作过程记录下来做个备份"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 132.8,
+   "frac": 0.45,
+   "lines": [
+    "本视频是为了录制教学给本实验室师弟师妹，怕后续他们问起我来我又忘记了，故而把操作过程记录下来做个备份",
+    "勿喷勿喷"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 294.0,
+   "frac": 0.9,
+   "lines": [
+    "勿喷勿喷",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

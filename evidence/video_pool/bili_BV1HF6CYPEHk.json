@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1HF6CYPEHk",
+ "platform": "bilibili",
+ "platform_id": "BV1HF6CYPEHk",
+ "source_url": "https://www.bilibili.com/video/BV1HF6CYPEHk/",
+ "title": "cytoscae 绘制网络图",
+ "channel": "山中界悟",
+ "language": "zh",
+ "duration_s": 965.0,
+ "query": "Cytoscape 教程 网络",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:47:20+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "cytoscape 绘制网络图",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "cytoscae 绘制网络图",
+    "cytoscape 绘制网络图"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 434.2,
+   "frac": 0.45,
+   "lines": [
+    "cytoscape 绘制网络图",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 964.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "cytoscae 绘制网络图 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

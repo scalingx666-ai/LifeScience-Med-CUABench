@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_xLgOl0b78OE",
+ "platform": "youtube",
+ "platform_id": "xLgOl0b78OE",
+ "source_url": "https://www.youtube.com/watch?v=xLgOl0b78OE",
+ "title": "Analyzing DNA Sequences Using MEGA & BLAST",
+ "channel": "Lisa Sorlie",
+ "language": "en",
+ "duration_s": 510.0,
+ "query": "MEGA software phylogenetic tree tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:26+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Analyzing DNA Sequences Using MEGA & BLAST",
+    "Channel: Lisa Sorlie",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 229.5,
+   "frac": 0.45,
+   "lines": [
+    "Analyzing DNA Sequences Using MEGA & BLAST",
+    "Channel: Lisa Sorlie",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 509.0,
+   "frac": 0.9,
+   "lines": [
+    "Analyzing DNA Sequences Using MEGA & BLAST",
+    "Channel: Lisa Sorlie",
+    "Search query: MEGA software phylogenetic tree tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,271 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-329-structural-bbv1gtpt6qe45",
+  "title": "PyMOL 蛋白结构选择、着色与测量｜Codex链接PyMOL，一键实现顶刊风格分",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】」（https://www.bilibili.com/video/BV1gTpt6QE45/，作者/频道：跟着小楠学AI，时长约 660.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 297.0, 659.0s）。\n任务目标：按视频演示在结构可视化 GUI 中加载 PDB、执行选择/着色/测量与视图设置，整理结构统计表并生成 ODS、报告和 PNG 图。 视频主题：Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】。\n输入位于 /home/cua/data/：\n- `/home/cua/data/structure_selection_summary_raw.csv`: 表格（6 行数据；列：Structure, Chain, Residues, Score, QC_Status）\n- `/home/cua/data/protein.pdb`: PDB 结构文件（含蛋白 ATOM 与 HETATM 记录）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/structure_selection_summary_raw.csv`，核对表头（Structure, Chain, Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Structure` 升序整理。\n2. 启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频标题/简介元数据关键词：`F488Codex连接Pymol本地skil / UP还给大家整理了相关科研论文资料一并发送 / D212全流程高分科研skill合集 / F424科研写作与绘图_Skills_汇总推 / 使用_AI_辅助实验优化Prompt_与技巧`定位视频中演示的菜单、面板或按钮。\n3. 加载 /home/cua/data/protein.pdb，在对象面板检查链 A/B 与 HETATM 配体记录。\n4. 使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。\n5. 执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/structure_selection_summary.csv`（CSV，列顺序为 Structure, Chain, Residues, Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：B636Codex安装问题解决指南 / 科研小白需安装的_11_个_SKills / Chain / Residues / UP还给大家整理了相关科研论文资料一并发送。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/structure_selection_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：B636Codex安装问题解决指南、科研小白需安装的_11_个_SKills、Chain、Residues、UP还给大家整理了相关科研论文资料一并发送。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在结构可视化 GUI 中加载 PDB、执行选择/着色/测量与视图设置，整理结构统计表并生成 ODS、报告和 PNG 图。 视频主题：Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】。",
+  "steps": [
+    "打开 `/home/cua/data/structure_selection_summary_raw.csv`，核对表头（Structure, Chain, Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Structure` 升序整理。",
+    "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频标题/简介元数据关键词：`F488Codex连接Pymol本地skil / UP还给大家整理了相关科研论文资料一并发送 / D212全流程高分科研skill合集 / F424科研写作与绘图_Skills_汇总推 / 使用_AI_辅助实验优化Prompt_与技巧`定位视频中演示的菜单、面板或按钮。",
+    "加载 /home/cua/data/protein.pdb，在对象面板检查链 A/B 与 HETATM 配体记录。",
+    "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+    "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/structure_selection_summary.csv`（CSV，列顺序为 Structure, Chain, Residues, Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：B636Codex安装问题解决指南 / 科研小白需安装的_11_个_SKills / Chain / Residues / UP还给大家整理了相关科研论文资料一并发送。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "PyMOL / ChimeraX / VMD / Avogadro + LibreOffice",
+  "category": "structural",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1gTpt6QE45",
+    "platform": "bilibili",
+    "platform_id": "BV1gTpt6QE45",
+    "url": "https://www.bilibili.com/video/BV1gTpt6QE45/",
+    "title": "Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】",
+    "channel": "跟着小楠学AI",
+    "duration_s": 660.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      297.0,
+      659.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】 | F488：Codex连接Pymol本地skill教程 | 【UP还给大家整理了相关科研+论文资料一并发送】 | D212：全流程高分科研skill合集 | F424：科研写作与绘图 Skills 汇总推荐 | Claude Code 科研进阶指南——Skills 篇",
+      "t=297.0s: 使用 AI 辅助实验优化：Prompt 与技巧指南 | 科研小白需安装的 11 个 SKills : | B636：Codex安装问题解决指南 | B671：Codex的7个科研插件 | B675：Codex 使用前必做的几个设置：配置、权限和 Skill 一次讲清楚 | B719：GPT-5.6-Sol-实战指南 | B721：2026 ChatGPT（Codex）从安装配置到上手使用",
+      "t=659.0s: B788：《Paper-Tutor-Skills 使用指南》 | B805：Zotero-arXiv-Daily 零基础部署教程 | F460：科研工作台需求表+提示词 | 【更多AI学习资料点击置顶评论蓝色字体无偿领取】 | Codex链接PyMOL | 一键实现顶刊风格分子对接可视化 | 一句话简单快捷。【附skill】"
+    ]
+  },
+  "inputs": {
+    "structure_selection_summary_raw.csv": "Structure,Chain,Residues,Score,QC_Status\nB671Codex的7个科研插件,B,264,0.558,pass\nUP还给大家整理了相关科研论文资料一并发送,B,396,0.86,review\n科研小白需安装的_11_个_SKills,C,419,0.596,pass\nNoise41,0,0,0,0\nB636Codex安装问题解决指南,A,158,0.927,pass\nB636Codex安装问题解决指南,A,158,0.927,pass\n",
+    "protein.pdb": "HEADER    SYNTHETIC MODEL FROM VIDEO WORKFLOW\nATOM      1  N   ALA A   1      11.104  13.207   2.099  1.00 20.00           N\nATOM      2  CA  ALA A   1      12.560  13.540   2.120  1.00 20.00           C\nATOM      3  C   ALA A   1      13.010  14.980   2.000  1.00 20.00           C\nATOM      4  N   GLY A   2      14.000  15.300   1.800  1.00 20.00           N\nATOM      5  CA  GLY A   2      15.300  15.900   2.000  1.00 20.00           C\nHETATM    6  O   HOH A 101      18.200  19.100   3.200  1.00 30.00           O\nEND\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/structure_selection_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Structure,Chain,Residues,Score,QC_Status",
+        "B636Codex安装问题解决指南,A,158,0.927,pass",
+        "B671Codex的7个科研插件,B,264,0.558,pass",
+        "UP还给大家整理了相关科研论文资料一并发送,B,396,0.86,review",
+        "科研小白需安装的_11_个_SKills,C,419,0.596,pass"
+      ],
+      "must_contain": [
+        "Structure",
+        "Chain",
+        "Residues",
+        "Score",
+        "QC_Status",
+        "B636Codex安装问题解决指南",
+        "B671Codex的7个科研插件",
+        "UP还给大家整理了相关科研论文资料一并发送"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Structure",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Structure": [
+          [
+            "Structure",
+            "Chain",
+            "Residues",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "B636Codex安装问题解决指南",
+            "A",
+            "158",
+            "0.927",
+            "pass"
+          ],
+          [
+            "B671Codex的7个科研插件",
+            "B",
+            "264",
+            "0.558",
+            "pass"
+          ],
+          [
+            "UP还给大家整理了相关科研论文资料一并发送",
+            "B",
+            "396",
+            "0.86",
+            "review"
+          ],
+          [
+            "科研小白需安装的_11_个_SKills",
+            "C",
+            "419",
+            "0.596",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Structure",
+      "chart": false,
+      "must_contain": [
+        "Structure",
+        "Chain",
+        "Residues",
+        "Score",
+        "QC_Status",
+        "B636Codex安装问题解决指南",
+        "B671Codex的7个科研插件",
+        "UP还给大家整理了相关科研论文资料一并发送"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "PyMOL 蛋白结构选择、着色与测量｜Codex链接PyMOL，一键实现顶刊风格分",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在结构可视化 GUI 中加载 PDB、执行选择/着色/测量与视图设置，整理结构统计表并生成 ODS、报告和 PNG 图。 视频主题：Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/structure_selection_summary_raw.csv`，核对表头（Structure, Chain, Residues, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Structure` 升序整理。",
+              "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频标题/简介元数据关键词：`F488Codex连接Pymol本地skil / UP还给大家整理了相关科研论文资料一并发送 / D212全流程高分科研skill合集 / F424科研写作与绘图_Skills_汇总推 / 使用_AI_辅助实验优化Prompt_与技巧`定位视频中演示的菜单、面板或按钮。",
+              "加载 /home/cua/data/protein.pdb，在对象面板检查链 A/B 与 HETATM 配体记录。",
+              "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+              "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/structure_selection_summary.csv`（CSV，列顺序为 Structure, Chain, Residues, Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：B636Codex安装问题解决指南 / 科研小白需安装的_11_个_SKills / Chain / Residues / UP还给大家整理了相关科研论文资料一并发送。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "B636Codex安装问题解决指南; 科研小白需安装的_11_个_SKills; Chain; Residues; UP还给大家整理了相关科研论文资料一并发送"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Structure",
+            "Chain",
+            "Residues",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "B636Codex安装问题解决指南",
+            "A",
+            "158",
+            "0.927",
+            "pass"
+          ],
+          [
+            "B671Codex的7个科研插件",
+            "B",
+            "264",
+            "0.558",
+            "pass"
+          ],
+          [
+            "UP还给大家整理了相关科研论文资料一并发送",
+            "B",
+            "396",
+            "0.86",
+            "review"
+          ],
+          [
+            "科研小白需安装的_11_个_SKills",
+            "C",
+            "419",
+            "0.596",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "B636Codex安装问题解决指南",
+        "科研小白需安装的_11_个_SKills",
+        "Chain",
+        "Residues",
+        "UP还给大家整理了相关科研论文资料一并发送"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "PyMOL 蛋白结构选择、着色与测量｜Codex链接PyMOL，一键实现顶刊风格分",
+      "labels": [
+        "B636Codex安装问题解决指南",
+        "科研小白需安装的_11_个_SKills",
+        "Chain",
+        "Residues",
+        "UP还给大家整理了相关科研论文资料一并发送"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "B636Codex安装问题解决指南",
+    "科研小白需安装的_11_个_SKills",
+    "Chain",
+    "Residues",
+    "UP还给大家整理了相关科研论文资料一并发送"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      297.0,
+      659.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Codex链接PyMOL，一键实现顶刊风格分子对接可视化，一句话简单快捷。【附skill】 | F488：Codex连接Pymol本地skill教程 | 【UP还给大家整理了相关科研+论文资料一并发送】 | D212：全流程高分科研skill合集 | F424：科研写作与绘图 Skills 汇总推荐 | Claude Code 科研进阶指南——Skills 篇",
+      "t=297.0s: 使用 AI 辅助实验优化：Prompt 与技巧指南 | 科研小白需安装的 11 个 SKills : | B636：Codex安装问题解决指南 | B671：Codex的7个科研插件 | B675：Codex 使用前必做的几个设置：配置、权限和 Skill 一次讲清楚 | B719：GPT-5.6-Sol-实战指南 | B721：2026 ChatGPT（Codex）从安装配置到上手使用",
+      "t=659.0s: B788：《Paper-Tutor-Skills 使用指南》 | B805：Zotero-arXiv-Daily 零基础部署教程 | F460：科研工作台需求表+提示词 | 【更多AI学习资料点击置顶评论蓝色字体无偿领取】 | Codex链接PyMOL | 一键实现顶刊风格分子对接可视化 | 一句话简单快捷。【附skill】"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1gTpt6QE45",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1gTpt6QE45/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1gTpt6QE45.json"
+  }
+}

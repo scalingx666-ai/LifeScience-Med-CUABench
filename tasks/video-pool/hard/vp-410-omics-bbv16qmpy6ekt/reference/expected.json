@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-410-omics-bbv16qmpy6ekt",
+  "title": "GEO/Seurat 组学结果整理与报告｜单细胞联合eQTL-pQTL分析发文思路（实",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「单细胞联合eQTL-pQTL分析发文思路（实操版）」（https://www.bilibili.com/video/BV16QmPY6Ekt/，作者/频道：生信狂人团队，时长约 1024.8s，证据类型：frame_ocr，证据时间点：82.0, 573.9, 942.8s）。\n任务目标：复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：单细胞联合eQTL-pQTL分析发文思路（实操版）。\n输入位于 /home/cua/data/：\n- `/home/cua/data/enrichment_results_raw.csv`: 表格（7 行数据；列：Marker, Log2FC, Adjusted_P, Cluster, Regulation）\n- `/home/cua/data/expression_matrix.csv`: 表格（7 行数据；列：Marker, Log2FC, Adjusted_P, Cluster, Regulation）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。\n2. 启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`10pQTL验证上述eQTL结果 / 11可以考虑用共定位或者基础实验验证 / biibilie / Astrocyte / Macropha`定位视频中演示的菜单、面板或按钮。\n3. 按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。\n4. 对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。\n5. 检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：191S4ESUAR / 细胞非线性降维t-SNEUMAP / Log2FC / Adjusted_P。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV16QmPY6Ekt` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/enrichment_results.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：191S4ESUAR、细胞非线性降维t-SNEUMAP、Log2FC、Adjusted_P。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：单细胞联合eQTL-pQTL分析发文思路（实操版）。",
+  "steps": [
+    "打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。",
+    "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`10pQTL验证上述eQTL结果 / 11可以考虑用共定位或者基础实验验证 / biibilie / Astrocyte / Macropha`定位视频中演示的菜单、面板或按钮。",
+    "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+    "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+    "检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：191S4ESUAR / 细胞非线性降维t-SNEUMAP / Log2FC / Adjusted_P。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV16QmPY6Ekt` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice",
+  "category": "omics",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV16QmPY6Ekt",
+    "platform": "bilibili",
+    "platform_id": "BV16QmPY6Ekt",
+    "url": "https://www.bilibili.com/video/BV16QmPY6Ekt/",
+    "title": "单细胞联合eQTL-pQTL分析发文思路（实操版）",
+    "channel": "生信狂人团队",
+    "duration_s": 1024.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      82.0,
+      573.9,
+      942.8
+    ],
+    "ocr_excerpt": [
+      "t=82.0s: 生信狂人团队 | bilibili | 单细胞联合eQTL-pQTL分析思路和步骤 | 1、从GEO数据库上下载单细胞数据 | 2、数据过滤与标准化处理 | 3、线性降维与细胞聚类PCA | 4、细胞非线性降维t-SNE、UMAP",
+      "t=573.9s: 生信狂人团队 | Libii | 可以考虑用共定位或者基础实验验证 | 1idnsnps topsnpcolorsnpPP.Ha.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf | 2LYZ93rs12370184rs12370184@e.7832443284553250e.00621197356275887 e.818543697981997 | 3SERPINE253rs10266895rs10266895e0.896122297392361ee.605461835902",
+      "t=942.8s: R | R | NE2P | 191S4ESUAR | lox,*k2.5x | 2"
+    ]
+  },
+  "inputs": {
+    "enrichment_results_raw.csv": "Marker,Log2FC,Adjusted_P,Cluster,Regulation\n2数据过滤与标准化处理,-1.8,0.0007,Dose_1,Down\nIdentty,-0.2,0.0004,WT,Up\n细胞类型注释,0.5,0.0004,Treated,Down\n细胞非线性降维t-SNEUMAP,-1.58,0.0019,KO,Up\nNoise47,0,0,0,0\n191S4ESUAR,-1.64,0.0001,WT,Up\n191S4ESUAR,-1.64,0.0001,WT,Up\n",
+    "expression_matrix.csv": "Marker,Log2FC,Adjusted_P,Cluster,Regulation\n细胞类型注释,0.5,0.0004,Treated,Down\n细胞非线性降维t-SNEUMAP,-1.58,0.0019,KO,Up\nNoise36,0,0,0,0\n191S4ESUAR,-1.64,0.0001,WT,Up\n191S4ESUAR,-1.64,0.0001,WT,Up\n2数据过滤与标准化处理,-1.8,0.0007,Dose_1,Down\nIdentty,-0.2,0.0004,WT,Up\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/enrichment_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Marker,Log2FC,Adjusted_P,Cluster,Regulation",
+        "191S4ESUAR,-1.64,0.0001,WT,Up",
+        "2数据过滤与标准化处理,-1.8,0.0007,Dose_1,Down",
+        "Identty,-0.2,0.0004,WT,Up",
+        "细胞类型注释,0.5,0.0004,Treated,Down",
+        "细胞非线性降维t-SNEUMAP,-1.58,0.0019,KO,Up"
+      ],
+      "must_contain": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P",
+        "Cluster",
+        "Regulation",
+        "191S4ESUAR",
+        "2数据过滤与标准化处理",
+        "Identty"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Omics": [
+          [
+            "Marker",
+            "Log2FC",
+            "Adjusted_P",
+            "Cluster",
+            "Regulation"
+          ],
+          [
+            "191S4ESUAR",
+            "-1.64",
+            "0.0001",
+            "WT",
+            "Up"
+          ],
+          [
+            "2数据过滤与标准化处理",
+            "-1.8",
+            "0.0007",
+            "Dose_1",
+            "Down"
+          ],
+          [
+            "Identty",
+            "-0.2",
+            "0.0004",
+            "WT",
+            "Up"
+          ],
+          [
+            "细胞类型注释",
+            "0.5",
+            "0.0004",
+            "Treated",
+            "Down"
+          ],
+          [
+            "细胞非线性降维t-SNEUMAP",
+            "-1.58",
+            "0.0019",
+            "KO",
+            "Up"
+          ]
+        ]
+      },
+      "sheet_name": "Omics",
+      "chart": true,
+      "must_contain": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P",
+        "Cluster",
+        "Regulation",
+        "191S4ESUAR",
+        "2数据过滤与标准化处理",
+        "Identty"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "GEO/Seurat 组学结果整理与报告｜单细胞联合eQTL-pQTL分析发文思路（实",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：单细胞联合eQTL-pQTL分析发文思路（实操版）。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。",
+              "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`10pQTL验证上述eQTL结果 / 11可以考虑用共定位或者基础实验验证 / biibilie / Astrocyte / Macropha`定位视频中演示的菜单、面板或按钮。",
+              "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+              "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+              "检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：191S4ESUAR / 细胞非线性降维t-SNEUMAP / Log2FC / Adjusted_P。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV16QmPY6Ekt` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "191S4ESUAR; 细胞非线性降维t-SNEUMAP; Log2FC; Adjusted_P"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Marker",
+            "Log2FC",
+            "Adjusted_P",
+            "Cluster",
+            "Regulation"
+          ],
+          [
+            "191S4ESUAR",
+            "-1.64",
+            "0.0001",
+            "WT",
+            "Up"
+          ],
+          [
+            "2数据过滤与标准化处理",
+            "-1.8",
+            "0.0007",
+            "Dose_1",
+            "Down"
+          ],
+          [
+            "Identty",
+            "-0.2",
+            "0.0004",
+            "WT",
+            "Up"
+          ],
+          [
+            "细胞类型注释",
+            "0.5",
+            "0.0004",
+            "Treated",
+            "Down"
+          ],
+          [
+            "细胞非线性降维t-SNEUMAP",
+            "-1.58",
+            "0.0019",
+            "KO",
+            "Up"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "191S4ESUAR",
+        "细胞非线性降维t-SNEUMAP",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "GEO/Seurat 组学结果整理与报告｜单细胞联合eQTL-pQTL分析发文思路（实",
+      "labels": [
+        "191S4ESUAR",
+        "细胞非线性降维t-SNEUMAP",
+        "Log2FC",
+        "Adjusted_P"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV16QmPY6Ekt\", \"fields\": [\"Marker\", \"Log2FC\", \"Adjusted_P\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    }
+  ],
+  "must_contain": [
+    "191S4ESUAR",
+    "细胞非线性降维t-SNEUMAP",
+    "Log2FC",
+    "Adjusted_P"
+  ],
+  "evidence": {
+    "timestamps": [
+      82.0,
+      573.9,
+      942.8
+    ],
+    "ocr_excerpt": [
+      "t=82.0s: 生信狂人团队 | bilibili | 单细胞联合eQTL-pQTL分析思路和步骤 | 1、从GEO数据库上下载单细胞数据 | 2、数据过滤与标准化处理 | 3、线性降维与细胞聚类PCA | 4、细胞非线性降维t-SNE、UMAP",
+      "t=573.9s: 生信狂人团队 | Libii | 可以考虑用共定位或者基础实验验证 | 1idnsnps topsnpcolorsnpPP.Ha.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf | 2LYZ93rs12370184rs12370184@e.7832443284553250e.00621197356275887 e.818543697981997 | 3SERPINE253rs10266895rs10266895e0.896122297392361ee.605461835902",
+      "t=942.8s: R | R | NE2P | 191S4ESUAR | lox,*k2.5x | 2"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV16QmPY6Ekt",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV16QmPY6Ekt/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV16QmPY6Ekt.json"
+  }
+}

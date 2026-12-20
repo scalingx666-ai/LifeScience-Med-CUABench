@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Pu41197GA",
+ "platform": "bilibili",
+ "platform_id": "BV1Pu41197GA",
+ "source_url": "https://www.bilibili.com/video/BV1Pu41197GA/",
+ "title": "ImageJ/Fiji 植物细胞计数、面积统计、比例尺入门心得",
+ "channel": "咖喱小咖喱",
+ "language": "zh",
+ "duration_s": 836.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "作为小白，刚刚接触生信图像软件ImageJ/Fiji。谈一谈植物细胞计数、面积统计、比例尺入门，未涉及内容欢迎私信讨论。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ImageJ/Fiji 植物细胞计数、面积统计、比例尺入门心得",
+    "作为小白，刚刚接触生信图像软件ImageJ/Fiji"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 376.2,
+   "frac": 0.45,
+   "lines": [
+    "谈一谈植物细胞计数、面积统计、比例尺入门，未涉及内容欢迎私信讨论",
+    "ImageJ/Fiji 植物细胞计数"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 835.0,
+   "frac": 0.9,
+   "lines": [
+    "面积统计",
+    "比例尺入门心得"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

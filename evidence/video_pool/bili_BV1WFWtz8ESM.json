@@ -1,0 +1,313 @@
+{
+ "video_id": "bili_BV1WFWtz8ESM",
+ "platform": "bilibili",
+ "platform_id": "BV1WFWtz8ESM",
+ "source_url": "https://www.bilibili.com/video/BV1WFWtz8ESM/",
+ "title": "科研绘图神器 Figdraw",
+ "channel": "",
+ "language": "zh",
+ "duration_s": 510.7,
+ "query": "GIMP 科研 绘图 教程",
+ "software": "figure",
+ "harvested_at": "2026-12-21T00:48:54+08:00",
+ "processed_at": "2026-12-21T02:36:30+0800",
+ "frames": [
+  {
+   "t": 51.1,
+   "frac": 0.1,
+   "lines": [
+    "科研者之家·HOMEforresearchers",
+    "官网:- www.home-for-researchers.com"
+   ],
+   "boxes": [
+    [
+     20,
+     13,
+     519,
+     43,
+     0.96
+    ],
+    [
+     32,
+     464,
+     610,
+     498,
+     0.97
+    ]
+   ]
+  },
+  {
+   "t": 132.8,
+   "frac": 0.26,
+   "lines": [
+    "科研者之家·HOMEforresearchers",
+    "buiSrg",
+    "官网:: www.home-for-researchers.com"
+   ],
+   "boxes": [
+    [
+     19,
+     14,
+     520,
+     43,
+     0.95
+    ],
+    [
+     540,
+     180,
+     572,
+     191,
+     0.52
+    ],
+    [
+     32,
+     464,
+     609,
+     498,
+     0.97
+    ]
+   ]
+  },
+  {
+   "t": 214.5,
+   "frac": 0.42,
+   "lines": [
+    "科研者之家·HOMEforresearchers",
+    "budsog",
+    "O",
+    "tetting",
+    "官网:- www.home-for-researchers.com"
+   ],
+   "boxes": [
+    [
+     19,
+     13,
+     519,
+     42,
+     0.97
+    ],
+    [
+     540,
+     180,
+     571,
+     191,
+     0.8
+    ],
+    [
+     542,
+     174,
+     554,
+     182,
+     0.72
+    ],
+    [
+     292,
+     393,
+     323,
+     404,
+     0.63
+    ],
+    [
+     32,
+     464,
+     610,
+     498,
+     0.96
+    ]
+   ]
+  },
+  {
+   "t": 296.2,
+   "frac": 0.58,
+   "lines": [
+    "科研者之家·HOMEforresearchers",
+    "EUSEI",
+    "rgewgrew",
+    "Late sorting",
+    "Microvesicles",
+    "endosome",
+    "Endocytosis",
+    "Receptor-mediated",
+    "cell signaling",
+    "Exocitosis",
+    "ivesicular",
+    "Exosomes",
+    "bodies",
+    "Recipient cell",
+    "Apoptoticbodies",
+    "Phagocytosis",
+    "官网:- www.home-for-researchers.com"
+   ],
+   "boxes": [
+    [
+     19,
+     14,
+     521,
+     43,
+     0.95
+    ],
+    [
+     632,
+     91,
+     663,
+     98,
+     0.51
+    ],
+    [
+     491,
+     125,
+     556,
+     140,
+     1.0
+    ],
+    [
+     287,
+     160,
+     365,
+     179,
+     0.94
+    ],
+    [
+     615,
+     155,
+     705,
+     173,
+     0.99
+    ],
+    [
+     292,
+     179,
+     363,
+     195,
+     1.0
+    ],
+    [
+     676,
+     198,
+     753,
+     214,
+     0.99
+    ],
+    [
+     547,
+     209,
+     671,
+     227,
+     0.99
+    ],
+    [
+     566,
+     225,
+     652,
+     246,
+     0.96
+    ],
+    [
+     337,
+     259,
+     404,
+     275,
+     0.99
+    ],
+    [
+     182,
+     292,
+     242,
+     306,
+     0.99
+    ],
+    [
+     429,
+     283,
+     501,
+     302,
+     1.0
+    ],
+    [
+     179,
+     307,
+     222,
+     324,
+     0.9
+    ],
+    [
+     663,
+     300,
+     750,
+     317,
+     0.93
+    ],
+    [
+     348,
+     358,
+     455,
+     373,
+     0.99
+    ],
+    [
+     459,
+     398,
+     548,
+     418,
+     0.99
+    ],
+    [
+     32,
+     464,
+     610,
+     498,
+     0.96
+    ]
+   ]
+  },
+  {
+   "t": 377.9,
+   "frac": 0.74,
+   "lines": [
+    "科研者家·HOMEforresearchers",
+    "官网:: www.home-for-researchers.com"
+   ],
+   "boxes": [
+    [
+     19,
+     13,
+     519,
+     43,
+     0.99
+    ],
+    [
+     32,
+     464,
+     610,
+     498,
+     0.96
+    ]
+   ]
+  },
+  {
+   "t": 459.6,
+   "frac": 0.9,
+   "lines": [
+    "科研者家·HOMEforresearchers",
+    "官网:- www.home-for-researchers.com"
+   ],
+   "boxes": [
+    [
+     19,
+     13,
+     519,
+     43,
+     0.98
+    ],
+    [
+     32,
+     464,
+     610,
+     498,
+     0.96
+    ]
+   ]
+  }
+ ],
+ "n_frames": 6
+}

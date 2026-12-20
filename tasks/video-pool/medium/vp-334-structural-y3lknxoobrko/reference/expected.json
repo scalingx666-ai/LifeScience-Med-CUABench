@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-334-structural-y3lknxoobrko",
+  "title": "分子可视化软件结构检查与导出｜ChimeraX Tutorial | Op",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「ChimeraX Tutorial | Opening New File | 3D Protein」（https://www.youtube.com/watch?v=3LknxooBrko，作者/频道：DrawBioMed，时长约 143.8s，证据类型：frame_ocr，证据时间点：14.4, 83.4, 129.4s）。\n任务目标：复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：ChimeraX Tutorial | Opening New File | 3D Protein。\n输入位于 /home/cua/data/：\n- `/home/cua/data/pymol_inspection_raw.csv`: 表格（6 行数据；列：Selection, Chain, Residues, Contact_Score, QC_Status）\n- `/home/cua/data/protein.pdb`: PDB 结构文件（含蛋白 ATOM 与 HETATM 记录）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。\n2. 启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`araReTaertnyemsholibra / iem_12.5_2021-45-24 / th_ef_e_Cervmk / efCahs / SARSCV`定位视频中演示的菜单、面板或按钮。\n3. 使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。\n4. 执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。\n5. 在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：ecomeverycold / Sub_goal2 / Chain / Residues。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/pymol_inspection.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：ecomeverycold、Sub_goal2、Chain、Residues。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：ChimeraX Tutorial | Opening New File | 3D Protein。",
+  "steps": [
+    "打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。",
+    "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`araReTaertnyemsholibra / iem_12.5_2021-45-24 / th_ef_e_Cervmk / efCahs / SARSCV`定位视频中演示的菜单、面板或按钮。",
+    "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+    "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+    "在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：ecomeverycold / Sub_goal2 / Chain / Residues。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "PyMOL / ChimeraX / VMD / Avogadro + LibreOffice",
+  "category": "structural",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "yt_3LknxooBrko",
+    "platform": "youtube",
+    "platform_id": "3LknxooBrko",
+    "url": "https://www.youtube.com/watch?v=3LknxooBrko",
+    "title": "ChimeraX Tutorial | Opening New File | 3D Protein",
+    "channel": "DrawBioMed",
+    "duration_s": 143.8,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      14.4,
+      83.4,
+      129.4
+    ],
+    "ocr_excerpt": [
+      "t=14.4s: LEGIN | Sub goal: 2/3 | ngeintocostume | Countdownis | estnewsubscriber: | taraReTaheirt",
+      "t=83.4s: Subgoal:2/3 | Changeintocostume | 00,30,12 | Latestnewsubscriber: | ReTaheirtnoyeethe | library | AO64",
+      "t=129.4s: deh | pealirs | Subgoal:2/3 | Changeintocostume | 00,28,33 | Latestnewsubscriber: | A | AVZK"
+    ]
+  },
+  "inputs": {
+    "pymol_inspection_raw.csv": "Selection,Chain,Residues,Contact_Score,QC_Status\nrsaraheibheiriyeslam_f,C,85,0.572,pass\nSub_goal2,C,193,0.888,pass\nNoise48,0,0,0,0\necomeverycold,A,178,0.916,pass\necomeverycold,A,178,0.916,pass\nngeintocostume,A,185,0.688,pass\n",
+    "protein.pdb": "HEADER    SYNTHETIC MODEL FROM VIDEO WORKFLOW\nATOM      1  N   ALA A   1      11.104  13.207   2.099  1.00 20.00           N\nATOM      2  CA  ALA A   1      12.560  13.540   2.120  1.00 20.00           C\nATOM      3  C   ALA A   1      13.010  14.980   2.000  1.00 20.00           C\nATOM      4  N   GLY A   2      14.000  15.300   1.800  1.00 20.00           N\nATOM      5  CA  GLY A   2      15.300  15.900   2.000  1.00 20.00           C\nHETATM    6  O   HOH A 101      18.200  19.100   3.200  1.00 30.00           O\nEND\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/pymol_inspection.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Selection,Chain,Residues,Contact_Score,QC_Status",
+        "ecomeverycold,A,178,0.916,pass",
+        "ngeintocostume,A,185,0.688,pass",
+        "rsaraheibheiriyeslam_f,C,85,0.572,pass",
+        "Sub_goal2,C,193,0.888,pass"
+      ],
+      "must_contain": [
+        "Selection",
+        "Chain",
+        "Residues",
+        "Contact_Score",
+        "QC_Status",
+        "ecomeverycold",
+        "ngeintocostume",
+        "rsaraheibheiriyeslam_f"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Selection",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Structure": [
+          [
+            "Selection",
+            "Chain",
+            "Residues",
+            "Contact_Score",
+            "QC_Status"
+          ],
+          [
+            "ecomeverycold",
+            "A",
+            "178",
+            "0.916",
+            "pass"
+          ],
+          [
+            "ngeintocostume",
+            "A",
+            "185",
+            "0.688",
+            "pass"
+          ],
+          [
+            "rsaraheibheiriyeslam_f",
+            "C",
+            "85",
+            "0.572",
+            "pass"
+          ],
+          [
+            "Sub_goal2",
+            "C",
+            "193",
+            "0.888",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Structure",
+      "chart": false,
+      "must_contain": [
+        "Selection",
+        "Chain",
+        "Residues",
+        "Contact_Score",
+        "QC_Status",
+        "ecomeverycold",
+        "ngeintocostume",
+        "rsaraheibheiriyeslam_f"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "分子可视化软件结构检查与导出｜ChimeraX Tutorial | Op",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：ChimeraX Tutorial | Opening New File | 3D Protein。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。",
+              "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`araReTaertnyemsholibra / iem_12.5_2021-45-24 / th_ef_e_Cervmk / efCahs / SARSCV`定位视频中演示的菜单、面板或按钮。",
+              "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+              "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+              "在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：ecomeverycold / Sub_goal2 / Chain / Residues。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "ecomeverycold; Sub_goal2; Chain; Residues"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Selection",
+            "Chain",
+            "Residues",
+            "Contact_Score",
+            "QC_Status"
+          ],
+          [
+            "ecomeverycold",
+            "A",
+            "178",
+            "0.916",
+            "pass"
+          ],
+          [
+            "ngeintocostume",
+            "A",
+            "185",
+            "0.688",
+            "pass"
+          ],
+          [
+            "rsaraheibheiriyeslam_f",
+            "C",
+            "85",
+            "0.572",
+            "pass"
+          ],
+          [
+            "Sub_goal2",
+            "C",
+            "193",
+            "0.888",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "ecomeverycold",
+        "Sub_goal2",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "分子可视化软件结构检查与导出｜ChimeraX Tutorial | Op",
+      "labels": [
+        "ecomeverycold",
+        "Sub_goal2",
+        "Chain",
+        "Residues"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "ecomeverycold",
+    "Sub_goal2",
+    "Chain",
+    "Residues"
+  ],
+  "evidence": {
+    "timestamps": [
+      14.4,
+      83.4,
+      129.4
+    ],
+    "ocr_excerpt": [
+      "t=14.4s: LEGIN | Sub goal: 2/3 | ngeintocostume | Countdownis | estnewsubscriber: | taraReTaheirt",
+      "t=83.4s: Subgoal:2/3 | Changeintocostume | 00,30,12 | Latestnewsubscriber: | ReTaheirtnoyeethe | library | AO64",
+      "t=129.4s: deh | pealirs | Subgoal:2/3 | Changeintocostume | 00,28,33 | Latestnewsubscriber: | A | AVZK"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_3LknxooBrko",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=3LknxooBrko",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_3LknxooBrko.json"
+  }
+}

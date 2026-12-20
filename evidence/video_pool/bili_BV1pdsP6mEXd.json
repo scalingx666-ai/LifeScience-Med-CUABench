@@ -1,0 +1,51 @@
+{
+ "video_id": "bili_BV1pdsP6mEXd",
+ "platform": "bilibili",
+ "platform_id": "BV1pdsP6mEXd",
+ "source_url": "https://www.bilibili.com/video/BV1pdsP6mEXd/",
+ "title": "AI自动操作QuPath多重荧光分析，一句话搞定？",
+ "channel": "思语视觉",
+ "language": "zh",
+ "duration_s": 619.0,
+ "query": "QuPath 病理 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:42+08:00",
+ "processed_at": "2026-12-21T03:04:51+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "“帮我把细胞分割出来，找到肿瘤区域，再做浸润和近邻分析。”🔬 \n这次阿图把需求直接说给 AI，看它通过 qupath-mcp 在 QuPath 里实际干活：分割细胞、设置阳性阈值、识别肿瘤区域，再结合我做的多重荧光分析工作台，生成浸润分带和火柴图，查看 CD8、CD68、FoxP3 阳性细胞与肿瘤的空间关系。视频中使用的是 Claude Code＋Fable 5.2，原片记录的整套任务用时约 8 分半；\n不过，自动跑完流程不等于结果已经验证，细胞分割、阳性阈值和生物学解释仍需要人工检查。你最想让 AI 替你完成哪一步？",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "AI自动操作QuPath多重荧光分析，一句话搞定？",
+    "“帮我把细胞分割出来，找到肿瘤区域，再做浸润和近邻分析"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 278.6,
+   "frac": 0.45,
+   "lines": [
+    "”🔬",
+    "视频中使用的是 Claude Code＋Fable 5.2，原片记录的整套任务用时约 8 分半",
+    "不过，自动跑完流程不等于结果已经验证，细胞分割、阳性阈值和生物学解释仍需要人工检查"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 618.0,
+   "frac": 0.9,
+   "lines": [
+    "你最想让 AI 替你完成哪一步？",
+    "AI自动操作QuPath多重荧光分析",
+    "一句话搞定？"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

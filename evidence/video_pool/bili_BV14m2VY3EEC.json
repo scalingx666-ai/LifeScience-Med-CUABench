@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV14m2VY3EEC",
+ "platform": "bilibili",
+ "platform_id": "BV14m2VY3EEC",
+ "source_url": "https://www.bilibili.com/video/BV14m2VY3EEC/",
+ "title": "本地blast安装+建库+python调用本地blast+",
+ "channel": "做笔记真是难上天了噜",
+ "language": "zh",
+ "duration_s": 406.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "本地blast安装+建库+python调用本地blast+",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 182.7,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "本地blast安装+建库+python调用本地blast+ 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 405.0,
+   "frac": 0.9,
+   "lines": [
+    "本地blast安装+建库+python调用本地blast+ 操作步骤",
+    "本地blast安装+建库+python调用本地blast+ 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

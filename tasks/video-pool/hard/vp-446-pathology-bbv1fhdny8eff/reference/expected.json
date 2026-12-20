@@ -1,0 +1,300 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-446-pathology-bbv1fhdny8eff",
+  "title": "数字化病理切片标注、分割与计数｜开源软件第34讲——QuPath的细胞识别，",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「开源软件第34讲——QuPath的细胞识别，分类，以及InstanSeg」（https://www.bilibili.com/video/BV1FHdNY8Eff/，作者/频道：tangji0318，时长约 620.3s，证据类型：frame_ocr，证据时间点：49.6, 347.3, 570.6s）。\n任务目标：按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：开源软件第34讲——QuPath的细胞识别，分类，以及InstanSeg。\n输入位于 /home/cua/data/：\n- `/home/cua/data/cell_segmentation_summary_raw.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。\n2. 启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Addimages / Image_list / 05-2.ndpl / 2.4月9日周三1834 / CQuPath-OS-2.ndpi`定位视频中演示的菜单、面板或按钮。\n3. 打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。\n4. 使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。\n5. 运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Detection_image / Project_Testprojoct.po / Cell_Count / Positive_pct / Image_list。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1FHdNY8Eff` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/cell_segmentation_summary.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：Detection_image、Project_Testprojoct.po、Cell_Count、Positive_pct、Image_list。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：开源软件第34讲——QuPath的细胞识别，分类，以及InstanSeg。",
+  "steps": [
+    "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+    "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Addimages / Image_list / 05-2.ndpl / 2.4月9日周三1834 / CQuPath-OS-2.ndpi`定位视频中演示的菜单、面板或按钮。",
+    "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+    "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+    "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Detection_image / Project_Testprojoct.po / Cell_Count / Positive_pct / Image_list。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1FHdNY8Eff` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "QuPath / CellProfiler / Cellpose / ilastik + LibreOffice",
+  "category": "pathology",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1FHdNY8Eff",
+    "platform": "bilibili",
+    "platform_id": "BV1FHdNY8Eff",
+    "url": "https://www.bilibili.com/video/BV1FHdNY8Eff/",
+    "title": "开源软件第34讲——QuPath的细胞识别，分类，以及InstanSeg",
+    "channel": "tangji0318",
+    "duration_s": 620.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      49.6,
+      347.3,
+      570.6
+    ],
+    "ocr_excerpt": [
+      "t=49.6s: QuPath-0.6.0-rc3-arm64 | Fle | Edt | Tools | View | Objects | TMA | Measure",
+      "t=347.3s: QuPath-0.6.0-rc3-arm64 | Fle | Edt | Tools | View | Objects | TMA | Measure",
+      "t=570.6s: QuPath-0.6.0-rc3-arm64 | Fle | Eot | Tools | View | Objects | TMA | Measure"
+    ]
+  },
+  "inputs": {
+    "cell_segmentation_summary_raw.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nImage_list,212,25.0,29.96,pass\nMeasure,143,43.1,85.22,pass\nProject_Testprojoct.po,184,67.0,23.44,pass\nNoise52,0,0,0,0\nDetection_image,112,68.6,37.13,pass\nDetection_image,112,68.6,37.13,pass\nHelo,168,63.6,53.08,pass\n",
+    "image_metadata.csv": "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status\nHelo,168,63.6,53.08,pass\nImage_list,212,25.0,29.96,pass\nMeasure,143,43.1,85.22,pass\nProject_Testprojoct.po,184,67.0,23.44,pass\nNoise33,0,0,0,0\nDetection_image,112,68.6,37.13,pass\nDetection_image,112,68.6,37.13,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/cell_segmentation_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Region,Cell_Count,Positive_pct,Mean_Area,QC_Status",
+        "Detection_image,112,68.6,37.13,pass",
+        "Helo,168,63.6,53.08,pass",
+        "Image_list,212,25.0,29.96,pass",
+        "Measure,143,43.1,85.22,pass",
+        "Project_Testprojoct.po,184,67.0,23.44,pass"
+      ],
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "Detection_image",
+        "Helo",
+        "Image_list"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "CellQuant": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "Detection_image",
+            "112",
+            "68.6",
+            "37.13",
+            "pass"
+          ],
+          [
+            "Helo",
+            "168",
+            "63.6",
+            "53.08",
+            "pass"
+          ],
+          [
+            "Image_list",
+            "212",
+            "25.0",
+            "29.96",
+            "pass"
+          ],
+          [
+            "Measure",
+            "143",
+            "43.1",
+            "85.22",
+            "pass"
+          ],
+          [
+            "Project_Testprojoct.po",
+            "184",
+            "67.0",
+            "23.44",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "CellQuant",
+      "chart": true,
+      "must_contain": [
+        "Region",
+        "Cell_Count",
+        "Positive_pct",
+        "Mean_Area",
+        "QC_Status",
+        "Detection_image",
+        "Helo",
+        "Image_list"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "数字化病理切片标注、分割与计数｜开源软件第34讲——QuPath的细胞识别，",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在病理/细胞分析 GUI 中加载图像或切片、绘制区域/训练分割并汇总阳性比例，导出统计表、工作簿、报告和图件。 视频主题：开源软件第34讲——QuPath的细胞识别，分类，以及InstanSeg。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/cell_segmentation_summary_raw.csv`，核对表头（Region, Cell_Count, Positive_pct, Mean_Area, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Region` 升序整理。",
+              "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Addimages / Image_list / 05-2.ndpl / 2.4月9日周三1834 / CQuPath-OS-2.ndpi`定位视频中演示的菜单、面板或按钮。",
+              "打开图像/切片，检查染色通道、放大倍率与组织轮廓，必要时设置 scale。",
+              "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+              "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/cell_segmentation_summary.csv`（CSV，列顺序为 Region, Cell_Count, Positive_pct, Mean_Area, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Detection_image / Project_Testprojoct.po / Cell_Count / Positive_pct / Image_list。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1FHdNY8Eff` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Detection_image; Project_Testprojoct.po; Cell_Count; Positive_pct; Image_list"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Region",
+            "Cell_Count",
+            "Positive_pct",
+            "Mean_Area",
+            "QC_Status"
+          ],
+          [
+            "Detection_image",
+            "112",
+            "68.6",
+            "37.13",
+            "pass"
+          ],
+          [
+            "Helo",
+            "168",
+            "63.6",
+            "53.08",
+            "pass"
+          ],
+          [
+            "Image_list",
+            "212",
+            "25.0",
+            "29.96",
+            "pass"
+          ],
+          [
+            "Measure",
+            "143",
+            "43.1",
+            "85.22",
+            "pass"
+          ],
+          [
+            "Project_Testprojoct.po",
+            "184",
+            "67.0",
+            "23.44",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Detection_image",
+        "Project_Testprojoct.po",
+        "Cell_Count",
+        "Positive_pct",
+        "Image_list"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "数字化病理切片标注、分割与计数｜开源软件第34讲——QuPath的细胞识别，",
+      "labels": [
+        "Detection_image",
+        "Project_Testprojoct.po",
+        "Cell_Count",
+        "Positive_pct",
+        "Image_list"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1FHdNY8Eff\", \"fields\": [\"Region\", \"Cell_Count\", \"Positive_pct\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Cell_Count",
+        "Positive_pct"
+      ]
+    }
+  ],
+  "must_contain": [
+    "Detection_image",
+    "Project_Testprojoct.po",
+    "Cell_Count",
+    "Positive_pct",
+    "Image_list"
+  ],
+  "evidence": {
+    "timestamps": [
+      49.6,
+      347.3,
+      570.6
+    ],
+    "ocr_excerpt": [
+      "t=49.6s: QuPath-0.6.0-rc3-arm64 | Fle | Edt | Tools | View | Objects | TMA | Measure",
+      "t=347.3s: QuPath-0.6.0-rc3-arm64 | Fle | Edt | Tools | View | Objects | TMA | Measure",
+      "t=570.6s: QuPath-0.6.0-rc3-arm64 | Fle | Eot | Tools | View | Objects | TMA | Measure"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1FHdNY8Eff",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1FHdNY8Eff/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1FHdNY8Eff.json"
+  }
+}

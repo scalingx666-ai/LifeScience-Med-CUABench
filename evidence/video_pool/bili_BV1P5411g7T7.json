@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1P5411g7T7",
+ "platform": "bilibili",
+ "platform_id": "BV1P5411g7T7",
+ "source_url": "https://www.bilibili.com/video/BV1P5411g7T7/",
+ "title": "「SnapGene」用SnapGene设计PCR引物 Creating PCR Primers In SnapGene",
+ "channel": "基因编辑社",
+ "language": "zh",
+ "duration_s": 311.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "YouTube：TTB",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "「SnapGene」用SnapGene设计PCR引物 Creating PCR Primers In SnapGene",
+    "YouTube：TTB"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 140.0,
+   "frac": 0.45,
+   "lines": [
+    "YouTube：TTB",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 310.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "「SnapGene」用SnapGene设计PCR引物 Creating PCR Primers In SnapGene 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

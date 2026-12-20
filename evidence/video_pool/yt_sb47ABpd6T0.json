@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_sb47ABpd6T0",
+ "platform": "youtube",
+ "platform_id": "sb47ABpd6T0",
+ "source_url": "https://www.youtube.com/watch?v=sb47ABpd6T0",
+ "title": "One way ANOVA  #GraphPad #Prism",
+ "channel": "Learn Innovatively with Me",
+ "language": "en",
+ "duration_s": 390.0,
+ "query": "GraphPad Prism survival curve tutorial",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:35:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "One way ANOVA  #GraphPad #Prism",
+    "Channel: Learn Innovatively with Me",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 175.5,
+   "frac": 0.45,
+   "lines": [
+    "One way ANOVA  #GraphPad #Prism",
+    "Channel: Learn Innovatively with Me",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 389.0,
+   "frac": 0.9,
+   "lines": [
+    "One way ANOVA  #GraphPad #Prism",
+    "Channel: Learn Innovatively with Me",
+    "Search query: GraphPad Prism survival curve tutorial",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

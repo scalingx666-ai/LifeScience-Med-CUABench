@@ -1,0 +1,56 @@
+{
+ "video_id": "bili_BV19FkkzhEGE",
+ "platform": "bilibili",
+ "platform_id": "BV19FkkzhEGE",
+ "source_url": "https://www.bilibili.com/video/BV19FkkzhEGE/",
+ "title": "【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】",
+ "channel": "认真搞科研的苏苏",
+ "language": "zh",
+ "duration_s": 452.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "【UP还给大家整理了相关科研+论文配套资料，点击评论置顶蓝链无偿获取~】\nD212：全流程高分科研skill合集\nD192：AI辅助科研工具大全\nF507-零基础上手DeepSeek‑Harness综述skill\nF424：科研写作与绘图 Skills 汇总推荐\nClaude Code 科研进阶指南——Skills 篇\n使用 AI 辅助实验优化：Prompt 与技巧指南\n科研小白需安装的 11 个 SKills\nB885：Zotero文献管理配置教程\nB895：zotero文献综述与论文精读教程\nB805：Zotero-arXiv-Daily 零基础部署教程",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【DeepSeek Harness+Zotero】科研保姆级教程！零基础适用！从安装设置到自制插件、文献管理工作流【附科研skills工具包】",
+    "【UP还给大家整理了相关科研+论文配套资料，点击评论置顶蓝链无偿获取~】",
+    "D212：全流程高分科研skill合集",
+    "D192：AI辅助科研工具大全"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 203.4,
+   "frac": 0.45,
+   "lines": [
+    "F507-零基础上手DeepSeek‑Harness综述skill",
+    "F424：科研写作与绘图 Skills 汇总推荐",
+    "Claude Code 科研进阶指南——Skills 篇",
+    "使用 AI 辅助实验优化：Prompt 与技巧指南"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 451.0,
+   "frac": 0.9,
+   "lines": [
+    "科研小白需安装的 11 个 SKills",
+    "B885：Zotero文献管理配置教程",
+    "B895：zotero文献综述与论文精读教程",
+    "B805：Zotero-arXiv-Daily 零基础部署教程",
+    "文献管理工作流【附科研skills工具包】"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

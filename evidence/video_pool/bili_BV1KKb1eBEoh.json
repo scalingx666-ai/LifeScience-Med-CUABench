@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1KKb1eBEoh",
+ "platform": "bilibili",
+ "platform_id": "BV1KKb1eBEoh",
+ "source_url": "https://www.bilibili.com/video/BV1KKb1eBEoh/",
+ "title": "流式细胞技术检测正常骨髓数据分析",
+ "channel": "哈哈哈哈哈哈哈士奇呢",
+ "language": "zh",
+ "duration_s": 1124.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "每天一点流式小知识…如何区分正常髓系细胞和异常髓系细胞？常说的CD分子到底是什么意思？炼就火眼金睛，从上百万细胞中精准的抓到那一点点异常细胞…",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "流式细胞技术检测正常骨髓数据分析",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 505.8,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "流式细胞技术检测正常骨髓数据分析 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1123.0,
+   "frac": 0.9,
+   "lines": [
+    "流式细胞技术检测正常骨髓数据分析 操作步骤",
+    "流式细胞技术检测正常骨髓数据分析 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

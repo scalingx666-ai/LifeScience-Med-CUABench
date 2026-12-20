@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Zg3izrE3W",
+ "platform": "bilibili",
+ "platform_id": "BV1Zg3izrE3W",
+ "source_url": "https://www.bilibili.com/video/BV1Zg3izrE3W/",
+ "title": "Zotero-wpsjs插件使用教程",
+ "channel": "初心不忘5015",
+ "language": "zh",
+ "duration_s": 1021.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Zotero-wpsjs插件使用教程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 459.4,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "Zotero-wpsjs插件使用教程 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1020.0,
+   "frac": 0.9,
+   "lines": [
+    "Zotero-wpsjs插件使用教程 操作步骤",
+    "Zotero-wpsjs插件使用教程 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

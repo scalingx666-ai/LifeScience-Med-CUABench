@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_gA3o2MlnPBQ",
+ "platform": "youtube",
+ "platform_id": "gA3o2MlnPBQ",
+ "source_url": "https://www.youtube.com/watch?v=gA3o2MlnPBQ",
+ "title": "How to use Zotero's full potential [The AI Revolution in Zotero]",
+ "channel": "Andy Stapleton",
+ "language": "en",
+ "duration_s": 727.0,
+ "query": "Zotero tutorial literature library",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:35:17+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to use Zotero's full potential [The AI Revolution in Zotero]",
+    "Channel: Andy Stapleton",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 327.2,
+   "frac": 0.45,
+   "lines": [
+    "How to use Zotero's full potential [The AI Revolution in Zotero]",
+    "Channel: Andy Stapleton",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 726.0,
+   "frac": 0.9,
+   "lines": [
+    "How to use Zotero's full potential [The AI Revolution in Zotero]",
+    "Channel: Andy Stapleton",
+    "Search query: Zotero tutorial literature library",
+    "Software family: reference"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

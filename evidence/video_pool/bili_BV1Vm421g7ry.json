@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Vm421g7ry",
+ "platform": "bilibili",
+ "platform_id": "BV1Vm421g7ry",
+ "source_url": "https://www.bilibili.com/video/BV1Vm421g7ry/",
+ "title": "Zotero使用指北系列（九）：文件夹分类管理+快捷键",
+ "channel": "阿分不秃头",
+ "language": "zh",
+ "duration_s": 1083.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "大家遇到不懂的可以多去中文社区上瞅瞅哈→组织、管理你的文献库 | Zotero 中文社区 (zotero-chinese.com)\n写的超详细的！\n另外还有知乎、CSDN也有很多大佬分享",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Zotero使用指北系列（九）：文件夹分类管理+快捷键",
+    "写的超详细的！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 487.4,
+   "frac": 0.45,
+   "lines": [
+    "写的超详细的！",
+    "另外还有知乎、CSDN也有很多大佬分享"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1082.0,
+   "frac": 0.9,
+   "lines": [
+    "Zotero使用指北系列",
+    "文件夹分类管理+快捷键"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

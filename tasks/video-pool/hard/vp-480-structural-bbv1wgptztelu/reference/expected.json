@@ -1,0 +1,300 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-480-structural-bbv1wgptztelu",
+  "title": "分子可视化软件结构检查与导出｜【中字】Blender 建模教程：用 Avo",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【中字】Blender 建模教程：用 Avogadro 创建3D分子模型 -  科学插图」（https://www.bilibili.com/video/BV1WGptztELu/，作者/频道：幻鹰剑，时长约 346.2s，证据类型：frame_ocr，证据时间点：34.6, 200.8, 311.6s）。\n任务目标：复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：【中字】Blender 建模教程：用 Avogadro 创建3D分子模型 - 科学插图。\n输入位于 /home/cua/data/：\n- `/home/cua/data/pymol_inspection_raw.csv`: 表格（7 行数据；列：Selection, Chain, Residues, Contact_Score, QC_Status）\n- `/home/cua/data/protein.pdb`: PDB 结构文件（含蛋白 ATOM 与 HETATM 记录）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。\n2. 启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`Trumba_is_an_All / The_onlyCRMbulforB2C / Kivlyo_u / SMS / soreenrec`定位视频中演示的菜单、面板或按钮。\n3. 使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。\n4. 执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。\n5. 在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：AddObject / Wndow_Hep / Chain / Residues / The_onlyCRMbulforB2C。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1WGptztELu` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/pymol_inspection.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：AddObject、Wndow_Hep、Chain、Residues、The_onlyCRMbulforB2C。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：【中字】Blender 建模教程：用 Avogadro 创建3D分子模型 - 科学插图。",
+  "steps": [
+    "打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。",
+    "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`Trumba_is_an_All / The_onlyCRMbulforB2C / Kivlyo_u / SMS / soreenrec`定位视频中演示的菜单、面板或按钮。",
+    "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+    "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+    "在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：AddObject / Wndow_Hep / Chain / Residues / The_onlyCRMbulforB2C。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1WGptztELu` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "PyMOL / ChimeraX / VMD / Avogadro + LibreOffice",
+  "category": "structural",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1WGptztELu",
+    "platform": "bilibili",
+    "platform_id": "BV1WGptztELu",
+    "url": "https://www.bilibili.com/video/BV1WGptztELu/",
+    "title": "【中字】Blender 建模教程：用 Avogadro 创建3D分子模型 -  科学插图",
+    "channel": "幻鹰剑",
+    "duration_s": 346.2,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      34.6,
+      200.8,
+      311.6
+    ],
+    "ocr_excerpt": [
+      "t=34.6s: SOURCEFORGE | Avogadro | Miror Privibed Iy | Anlntuitive moleouareditorand vl | BeogMteyoely.ry | OLE | dwilstart shortly | EXCELL",
+      "t=200.8s: 458 | Fle | Render | Wndow | Help | Layoun | Modeling | UVEoting",
+      "t=311.6s: heghain | creenrec"
+    ]
+  },
+  "inputs": {
+    "pymol_inspection_raw.csv": "Selection,Chain,Residues,Contact_Score,QC_Status\nNoise21,0,0,0,0\nAddObject,C,365,0.637,pass\nAddObject,C,365,0.637,pass\nCeject_Modev,A,456,0.853,review\nModeling,C,92,0.728,pass\nThe_onlyCRMbulforB2C,A,227,0.978,pass\nWndow_Hep,C,129,0.83,pass\n",
+    "protein.pdb": "HEADER    SYNTHETIC MODEL FROM VIDEO WORKFLOW\nATOM      1  N   ALA A   1      11.104  13.207   2.099  1.00 20.00           N\nATOM      2  CA  ALA A   1      12.560  13.540   2.120  1.00 20.00           C\nATOM      3  C   ALA A   1      13.010  14.980   2.000  1.00 20.00           C\nATOM      4  N   GLY A   2      14.000  15.300   1.800  1.00 20.00           N\nATOM      5  CA  GLY A   2      15.300  15.900   2.000  1.00 20.00           C\nHETATM    6  O   HOH A 101      18.200  19.100   3.200  1.00 30.00           O\nEND\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/pymol_inspection.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Selection,Chain,Residues,Contact_Score,QC_Status",
+        "AddObject,C,365,0.637,pass",
+        "Ceject_Modev,A,456,0.853,review",
+        "Modeling,C,92,0.728,pass",
+        "The_onlyCRMbulforB2C,A,227,0.978,pass",
+        "Wndow_Hep,C,129,0.83,pass"
+      ],
+      "must_contain": [
+        "Selection",
+        "Chain",
+        "Residues",
+        "Contact_Score",
+        "QC_Status",
+        "AddObject",
+        "Ceject_Modev",
+        "Modeling"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Selection",
+        "Chain",
+        "Residues"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Structure": [
+          [
+            "Selection",
+            "Chain",
+            "Residues",
+            "Contact_Score",
+            "QC_Status"
+          ],
+          [
+            "AddObject",
+            "C",
+            "365",
+            "0.637",
+            "pass"
+          ],
+          [
+            "Ceject_Modev",
+            "A",
+            "456",
+            "0.853",
+            "review"
+          ],
+          [
+            "Modeling",
+            "C",
+            "92",
+            "0.728",
+            "pass"
+          ],
+          [
+            "The_onlyCRMbulforB2C",
+            "A",
+            "227",
+            "0.978",
+            "pass"
+          ],
+          [
+            "Wndow_Hep",
+            "C",
+            "129",
+            "0.83",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Structure",
+      "chart": true,
+      "must_contain": [
+        "Selection",
+        "Chain",
+        "Residues",
+        "Contact_Score",
+        "QC_Status",
+        "AddObject",
+        "Ceject_Modev",
+        "Modeling"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "分子可视化软件结构检查与导出｜【中字】Blender 建模教程：用 Avo",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的结构显示与选择命令，核对链、残基和配体信息后导出可复核的结果表与图件。 视频主题：【中字】Blender 建模教程：用 Avogadro 创建3D分子模型 - 科学插图。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/pymol_inspection_raw.csv`，核对表头（Selection, Chain, Residues, Contact_Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Selection` 升序整理。",
+              "启动 PyMOL / ChimeraX / VMD / Avogadro + LibreOffice；对照视频 OCR 关键界面/字段：`Trumba_is_an_All / The_onlyCRMbulforB2C / Kivlyo_u / SMS / soreenrec`定位视频中演示的菜单、面板或按钮。",
+              "使用 select / sequence 或鼠标选择指定残基，应用 cartoon、sticks 与按链着色。",
+              "执行 color、show/hide、set bg_rgb 等显示设置，并用测量工具记录关键距离/接触。",
+              "在 PyMOL/ChimeraX 命令行或 GUI 菜单中保存视图与结构选择，检查原子数/残基数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/pymol_inspection.csv`（CSV，列顺序为 Selection, Chain, Residues, Contact_Score, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Structure`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：AddObject / Wndow_Hep / Chain / Residues / The_onlyCRMbulforB2C。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1WGptztELu` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "AddObject; Wndow_Hep; Chain; Residues; The_onlyCRMbulforB2C"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Selection",
+            "Chain",
+            "Residues",
+            "Contact_Score",
+            "QC_Status"
+          ],
+          [
+            "AddObject",
+            "C",
+            "365",
+            "0.637",
+            "pass"
+          ],
+          [
+            "Ceject_Modev",
+            "A",
+            "456",
+            "0.853",
+            "review"
+          ],
+          [
+            "Modeling",
+            "C",
+            "92",
+            "0.728",
+            "pass"
+          ],
+          [
+            "The_onlyCRMbulforB2C",
+            "A",
+            "227",
+            "0.978",
+            "pass"
+          ],
+          [
+            "Wndow_Hep",
+            "C",
+            "129",
+            "0.83",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "AddObject",
+        "Wndow_Hep",
+        "Chain",
+        "Residues",
+        "The_onlyCRMbulforB2C"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "分子可视化软件结构检查与导出｜【中字】Blender 建模教程：用 Avo",
+      "labels": [
+        "AddObject",
+        "Wndow_Hep",
+        "Chain",
+        "Residues",
+        "The_onlyCRMbulforB2C"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1WGptztELu\", \"fields\": [\"Selection\", \"Chain\", \"Residues\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Chain",
+        "Residues"
+      ]
+    }
+  ],
+  "must_contain": [
+    "AddObject",
+    "Wndow_Hep",
+    "Chain",
+    "Residues",
+    "The_onlyCRMbulforB2C"
+  ],
+  "evidence": {
+    "timestamps": [
+      34.6,
+      200.8,
+      311.6
+    ],
+    "ocr_excerpt": [
+      "t=34.6s: SOURCEFORGE | Avogadro | Miror Privibed Iy | Anlntuitive moleouareditorand vl | BeogMteyoely.ry | OLE | dwilstart shortly | EXCELL",
+      "t=200.8s: 458 | Fle | Render | Wndow | Help | Layoun | Modeling | UVEoting",
+      "t=311.6s: heghain | creenrec"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1WGptztELu",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1WGptztELu/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1WGptztELu.json"
+  }
+}

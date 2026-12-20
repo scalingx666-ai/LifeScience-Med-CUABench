@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1xT4y1u79A",
+ "platform": "bilibili",
+ "platform_id": "BV1xT4y1u79A",
+ "source_url": "https://www.bilibili.com/video/BV1xT4y1u79A/",
+ "title": "病理学切片开源处理软件QuPath官方教程 3 - Creating Projects",
+ "channel": "Noalibis",
+ "language": "zh",
+ "duration_s": 367.0,
+ "query": "QuPath 病理 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:42+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://www.youtube.com/watch?v=EdL-NUKW0AA&list=PL4ta8RxZklWkPB_pwW-ZDVAGPGktAlE5Y&index=3",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "病理学切片开源处理软件QuPath官方教程 3 - Creating Projects",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 165.2,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "病理学切片开源处理软件QuPath官方教程 3 - Creating Projects 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 366.0,
+   "frac": 0.9,
+   "lines": [
+    "病理学切片开源处理软件QuPath官方教程 3 - Creating Projects 操作步骤",
+    "病理学切片开源处理软件QuPath官方教程 3 - Creating Projects 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

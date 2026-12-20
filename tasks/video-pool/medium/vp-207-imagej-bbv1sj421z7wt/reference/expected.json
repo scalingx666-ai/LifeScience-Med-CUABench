@@ -1,0 +1,271 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-207-imagej-bbv1sj421z7wt",
+  "title": "ImageJ 图像分割与 ROI 定量测量｜ImageJ 软件 测量图片灰度值 gray",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「ImageJ 软件 测量图片灰度值 gray value 直方图 像素」（https://www.bilibili.com/video/BV1Sj421Z7WT/，作者/频道：芋卷，时长约 307.0s，证据类型：frame_ocr，证据时间点：24.6, 171.9, 282.5s）。\n任务目标：在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：ImageJ 软件 测量图片灰度值 gray value 直方图 像素。\n输入位于 /home/cua/data/：\n- `/home/cua/data/imagej_roi_summary_raw.csv`: 表格（6 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Modal_gajvalue / Center_of_mass / Perimeter / Bounding_rectangle / WP5开工季金员买1年1个月`定位视频中演示的菜单、面板或按钮。\n3. 打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。\n4. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n5. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1jgpq_75 / Mean_gray_valoe / ROI_Count / Area_um2 / Center_of_mass。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/imagej_roi_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：1jgpq_75、Mean_gray_valoe、ROI_Count、Area_um2、Center_of_mass。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：ImageJ 软件 测量图片灰度值 gray value 直方图 像素。",
+  "steps": [
+    "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Modal_gajvalue / Center_of_mass / Perimeter / Bounding_rectangle / WP5开工季金员买1年1个月`定位视频中演示的菜单、面板或按钮。",
+    "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1jgpq_75 / Mean_gray_valoe / ROI_Count / Area_um2 / Center_of_mass。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1Sj421Z7WT",
+    "platform": "bilibili",
+    "platform_id": "BV1Sj421Z7WT",
+    "url": "https://www.bilibili.com/video/BV1Sj421Z7WT/",
+    "title": "ImageJ 软件 测量图片灰度值 gray value 直方图 像素",
+    "channel": "芋卷",
+    "duration_s": 307.0,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      24.6,
+      171.9,
+      282.5
+    ],
+    "ocr_excerpt": [
+      "t=24.6s: 1euc4RnNo78ULEGrb-Q77wjpg7.61K,7402708素, 1/2 | 【WP5开工季】金员买1年1个月 | &尺 | 之间进行分布 | Q搜索 | L | W | 买拼",
+      "t=171.9s: 芋卷biili | Gtysisy | BP (FfF Is Just) Imegel | File Edt Image Process Analyze Plugins Window Help | QOA | x=714, y28, val=150 | (%5,) 04[s | sy Set Measunements",
+      "t=282.5s: 5 | 芋卷bili | Gayaiss | B Ff s Jast Image) | Fie | EdtImaoeProcessAnabze | Window | 自动保关）"
+    ]
+  },
+  "inputs": {
+    "imagej_roi_summary_raw.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\n1jgpq_75,4,404.3,195.4,pass\n1jgpq_75,4,404.3,195.4,pass\nCenter_of_mass,144,506.5,164.6,pass\nGtoysiss,233,608.2,139.9,pass\nMean_gray_valoe,67,441.4,141.2,pass\nNoise45,0,0,0,0\n",
+    "image_metadata.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\n1jgpq_75,4,404.3,195.4,pass\nCenter_of_mass,144,506.5,164.6,pass\nGtoysiss,233,608.2,139.9,pass\nMean_gray_valoe,67,441.4,141.2,pass\nNoise52,0,0,0,0\n1jgpq_75,4,404.3,195.4,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/imagej_roi_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status",
+        "1jgpq_75,4,404.3,195.4,pass",
+        "Center_of_mass,144,506.5,164.6,pass",
+        "Gtoysiss,233,608.2,139.9,pass",
+        "Mean_gray_valoe,67,441.4,141.2,pass"
+      ],
+      "must_contain": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2",
+        "Mean_Intensity",
+        "QC_Status",
+        "1jgpq_75",
+        "Center_of_mass",
+        "Gtoysiss"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "ROI_Summary": [
+          [
+            "Sample",
+            "ROI_Count",
+            "Area_um2",
+            "Mean_Intensity",
+            "QC_Status"
+          ],
+          [
+            "1jgpq_75",
+            "4",
+            "404.3",
+            "195.4",
+            "pass"
+          ],
+          [
+            "Center_of_mass",
+            "144",
+            "506.5",
+            "164.6",
+            "pass"
+          ],
+          [
+            "Gtoysiss",
+            "233",
+            "608.2",
+            "139.9",
+            "pass"
+          ],
+          [
+            "Mean_gray_valoe",
+            "67",
+            "441.4",
+            "141.2",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "ROI_Summary",
+      "chart": false,
+      "must_contain": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2",
+        "Mean_Intensity",
+        "QC_Status",
+        "1jgpq_75",
+        "Center_of_mass",
+        "Gtoysiss"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "ImageJ 图像分割与 ROI 定量测量｜ImageJ 软件 测量图片灰度值 gray",
+        "sections": [
+          [
+            "Objective",
+            [
+              "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：ImageJ 软件 测量图片灰度值 gray value 直方图 像素。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Modal_gajvalue / Center_of_mass / Perimeter / Bounding_rectangle / WP5开工季金员买1年1个月`定位视频中演示的菜单、面板或按钮。",
+              "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1jgpq_75 / Mean_gray_valoe / ROI_Count / Area_um2 / Center_of_mass。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "1jgpq_75; Mean_gray_valoe; ROI_Count; Area_um2; Center_of_mass"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sample",
+            "ROI_Count",
+            "Area_um2",
+            "Mean_Intensity",
+            "QC_Status"
+          ],
+          [
+            "1jgpq_75",
+            "4",
+            "404.3",
+            "195.4",
+            "pass"
+          ],
+          [
+            "Center_of_mass",
+            "144",
+            "506.5",
+            "164.6",
+            "pass"
+          ],
+          [
+            "Gtoysiss",
+            "233",
+            "608.2",
+            "139.9",
+            "pass"
+          ],
+          [
+            "Mean_gray_valoe",
+            "67",
+            "441.4",
+            "141.2",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "1jgpq_75",
+        "Mean_gray_valoe",
+        "ROI_Count",
+        "Area_um2",
+        "Center_of_mass"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "ImageJ 图像分割与 ROI 定量测量｜ImageJ 软件 测量图片灰度值 gray",
+      "labels": [
+        "1jgpq_75",
+        "Mean_gray_valoe",
+        "ROI_Count",
+        "Area_um2",
+        "Center_of_mass"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "1jgpq_75",
+    "Mean_gray_valoe",
+    "ROI_Count",
+    "Area_um2",
+    "Center_of_mass"
+  ],
+  "evidence": {
+    "timestamps": [
+      24.6,
+      171.9,
+      282.5
+    ],
+    "ocr_excerpt": [
+      "t=24.6s: 1euc4RnNo78ULEGrb-Q77wjpg7.61K,7402708素, 1/2 | 【WP5开工季】金员买1年1个月 | &尺 | 之间进行分布 | Q搜索 | L | W | 买拼",
+      "t=171.9s: 芋卷biili | Gtysisy | BP (FfF Is Just) Imegel | File Edt Image Process Analyze Plugins Window Help | QOA | x=714, y28, val=150 | (%5,) 04[s | sy Set Measunements",
+      "t=282.5s: 5 | 芋卷bili | Gayaiss | B Ff s Jast Image) | Fie | EdtImaoeProcessAnabze | Window | 自动保关）"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Sj421Z7WT",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Sj421Z7WT/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Sj421Z7WT.json"
+  }
+}

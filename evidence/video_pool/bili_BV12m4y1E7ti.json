@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV12m4y1E7ti",
+ "platform": "bilibili",
+ "platform_id": "BV12m4y1E7ti",
+ "source_url": "https://www.bilibili.com/video/BV12m4y1E7ti/",
+ "title": "【GEO官网教程】使用GEO2R在线分析GEO中的RNA-seq数据",
+ "channel": "微生信课堂",
+ "language": "zh",
+ "duration_s": 375.0,
+ "query": "GEO2R 差异表达 分析",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:13+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://youtu.be/9RyWjzSnaE0\nGEO2R更新，可以直接在线分析GEO中的RNA-seq数据，包括：差异分析，注释，可视化。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【GEO官网教程】使用GEO2R在线分析GEO中的RNA-seq数据",
+    "https://youtu.be/9RyWjzSnaE0"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 168.8,
+   "frac": 0.45,
+   "lines": [
+    "https://youtu.be/9RyWjzSnaE0",
+    "GEO2R更新，可以直接在线分析GEO中的RNA-seq数据，包括：差异分析，注释，可视化"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 374.0,
+   "frac": 0.9,
+   "lines": [
+    "GEO2R更新，可以直接在线分析GEO中的RNA-seq数据，包括：差异分析，注释，可视化",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

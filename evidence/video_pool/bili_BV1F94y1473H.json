@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1F94y1473H",
+ "platform": "bilibili",
+ "platform_id": "BV1F94y1473H",
+ "source_url": "https://www.bilibili.com/video/BV1F94y1473H/",
+ "title": "ImageJ自动细胞细胞计数和计算细胞核面积-操作过程",
+ "channel": "小马啊小马啊",
+ "language": "zh",
+ "duration_s": 194.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "静音，只有操作过程",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ImageJ自动细胞细胞计数和计算细胞核面积-操作过程",
+    "静音，只有操作过程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 87.3,
+   "frac": 0.45,
+   "lines": [
+    "静音，只有操作过程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 193.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "ImageJ自动细胞细胞计数和计算细胞核面积-操作过程 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

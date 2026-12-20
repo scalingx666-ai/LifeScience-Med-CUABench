@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV16e4y187Lp",
+ "platform": "bilibili",
+ "platform_id": "BV16e4y187Lp",
+ "source_url": "https://www.bilibili.com/video/BV16e4y187Lp/",
+ "title": "Flowjo为何无法导入文件|Flowjo工作页面每个图标的涵义是什么",
+ "channel": "浩南1009",
+ "language": "zh",
+ "duration_s": 468.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "大家对于Flowjo有什么样的问题，我们可以一起讨论",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Flowjo为何无法导入文件|Flowjo工作页面每个图标的涵义是什么",
+    "大家对于Flowjo有什么样的问题，我们可以一起讨论"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 210.6,
+   "frac": 0.45,
+   "lines": [
+    "大家对于Flowjo有什么样的问题，我们可以一起讨论",
+    "Flowjo为何无法导入文件"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 467.0,
+   "frac": 0.9,
+   "lines": [
+    "Flowjo为何无法导入文件",
+    "Flowjo工作页面每个图标的涵义是什么"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

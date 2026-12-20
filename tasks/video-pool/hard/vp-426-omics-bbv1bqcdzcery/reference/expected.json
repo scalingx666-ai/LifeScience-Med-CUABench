@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-426-omics-bbv1bqcdzcery",
+  "title": "GEO/Seurat 组学结果整理与报告｜单细胞虚拟扰动 scFOCAL",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「单细胞虚拟扰动 scFOCAL」（https://www.bilibili.com/video/BV1bQcDzCErY/，作者/频道：科研牛马成长日记，时长约 282.2s，证据类型：frame_ocr，证据时间点：22.6, 158.0, 259.6s）。\n任务目标：复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：单细胞虚拟扰动 scFOCAL。\n输入位于 /home/cua/data/：\n- `/home/cua/data/enrichment_results_raw.csv`: 表格（7 行数据；列：Marker, Log2FC, Adjusted_P, Cluster, Regulation）\n- `/home/cua/data/expression_matrix.csv`: 表格（7 行数据；列：Marker, Log2FC, Adjusted_P, Cluster, Regulation）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。\n2. 启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`Au.ns.oos.st / new.bioc / character_enpty / me55agpen-接告 / 5.环城验证与`定位视频中演示的菜单、面板或按钮。\n3. 按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。\n4. 对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。\n5. 检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Conpleodeatmap / OCALR / Log2FC / Adjusted_P。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1bQcDzCErY` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/enrichment_results.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：Conpleodeatmap、OCALR、Log2FC、Adjusted_P。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：单细胞虚拟扰动 scFOCAL。",
+  "steps": [
+    "打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。",
+    "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`Au.ns.oos.st / new.bioc / character_enpty / me55agpen-接告 / 5.环城验证与`定位视频中演示的菜单、面板或按钮。",
+    "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+    "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+    "检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Conpleodeatmap / OCALR / Log2FC / Adjusted_P。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1bQcDzCErY` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice",
+  "category": "omics",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1bQcDzCErY",
+    "platform": "bilibili",
+    "platform_id": "BV1bQcDzCErY",
+    "url": "https://www.bilibili.com/video/BV1bQcDzCErY/",
+    "title": "单细胞虚拟扰动 scFOCAL",
+    "channel": "科研牛马成长日记",
+    "duration_s": 282.2,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      22.6,
+      158.0,
+      259.6
+    ],
+    "ocr_excerpt": [
+      "t=22.6s: Hile | Ede | VewPoeSesionBuildDebug PoleIooHelp | 科研牛车 | OCALR | Sourcr on Save | H | 42",
+      "t=158.0s: Hlle | Ede Code | Build Cebx | 科研牛车 | OCR | Sc | x onSave | 始有任关子",
+      "t=259.6s: Ide Code | Build Debx | E/R43OCAUNiny-Sny | 大科研牛车 | OCAR | Sox | oror onSve | 知集您弃关于包的任务意见和理"
+    ]
+  },
+  "inputs": {
+    "enrichment_results_raw.csv": "Marker,Log2FC,Adjusted_P,Cluster,Regulation\nNoise28,0,0,0,0\nConpleodeatmap,3.03,0.0241,KO,Up\nConpleodeatmap,3.03,0.0241,KO,Up\nhttps,0.5,0.0004,WT,Up\nJbraryScFOCAL,-0.66,0.0131,Treated,Up\nmessage,0.75,0.0014,WT,Up\nOCALR,0.46,0.0003,WT,Up\n",
+    "expression_matrix.csv": "Marker,Log2FC,Adjusted_P,Cluster,Regulation\nConpleodeatmap,3.03,0.0241,KO,Up\nhttps,0.5,0.0004,WT,Up\nJbraryScFOCAL,-0.66,0.0131,Treated,Up\nmessage,0.75,0.0014,WT,Up\nOCALR,0.46,0.0003,WT,Up\nNoise80,0,0,0,0\nConpleodeatmap,3.03,0.0241,KO,Up\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/enrichment_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Marker,Log2FC,Adjusted_P,Cluster,Regulation",
+        "Conpleodeatmap,3.03,0.0241,KO,Up",
+        "https,0.5,0.0004,WT,Up",
+        "JbraryScFOCAL,-0.66,0.0131,Treated,Up",
+        "message,0.75,0.0014,WT,Up",
+        "OCALR,0.46,0.0003,WT,Up"
+      ],
+      "must_contain": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P",
+        "Cluster",
+        "Regulation",
+        "Conpleodeatmap",
+        "https",
+        "JbraryScFOCAL"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Omics": [
+          [
+            "Marker",
+            "Log2FC",
+            "Adjusted_P",
+            "Cluster",
+            "Regulation"
+          ],
+          [
+            "Conpleodeatmap",
+            "3.03",
+            "0.0241",
+            "KO",
+            "Up"
+          ],
+          [
+            "https",
+            "0.5",
+            "0.0004",
+            "WT",
+            "Up"
+          ],
+          [
+            "JbraryScFOCAL",
+            "-0.66",
+            "0.0131",
+            "Treated",
+            "Up"
+          ],
+          [
+            "message",
+            "0.75",
+            "0.0014",
+            "WT",
+            "Up"
+          ],
+          [
+            "OCALR",
+            "0.46",
+            "0.0003",
+            "WT",
+            "Up"
+          ]
+        ]
+      },
+      "sheet_name": "Omics",
+      "chart": true,
+      "must_contain": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P",
+        "Cluster",
+        "Regulation",
+        "Conpleodeatmap",
+        "https",
+        "JbraryScFOCAL"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "GEO/Seurat 组学结果整理与报告｜单细胞虚拟扰动 scFOCAL",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：单细胞虚拟扰动 scFOCAL。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。",
+              "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`Au.ns.oos.st / new.bioc / character_enpty / me55agpen-接告 / 5.环城验证与`定位视频中演示的菜单、面板或按钮。",
+              "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+              "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+              "检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Conpleodeatmap / OCALR / Log2FC / Adjusted_P。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1bQcDzCErY` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Conpleodeatmap; OCALR; Log2FC; Adjusted_P"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Marker",
+            "Log2FC",
+            "Adjusted_P",
+            "Cluster",
+            "Regulation"
+          ],
+          [
+            "Conpleodeatmap",
+            "3.03",
+            "0.0241",
+            "KO",
+            "Up"
+          ],
+          [
+            "https",
+            "0.5",
+            "0.0004",
+            "WT",
+            "Up"
+          ],
+          [
+            "JbraryScFOCAL",
+            "-0.66",
+            "0.0131",
+            "Treated",
+            "Up"
+          ],
+          [
+            "message",
+            "0.75",
+            "0.0014",
+            "WT",
+            "Up"
+          ],
+          [
+            "OCALR",
+            "0.46",
+            "0.0003",
+            "WT",
+            "Up"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Conpleodeatmap",
+        "OCALR",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "GEO/Seurat 组学结果整理与报告｜单细胞虚拟扰动 scFOCAL",
+      "labels": [
+        "Conpleodeatmap",
+        "OCALR",
+        "Log2FC",
+        "Adjusted_P"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1bQcDzCErY\", \"fields\": [\"Marker\", \"Log2FC\", \"Adjusted_P\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    }
+  ],
+  "must_contain": [
+    "Conpleodeatmap",
+    "OCALR",
+    "Log2FC",
+    "Adjusted_P"
+  ],
+  "evidence": {
+    "timestamps": [
+      22.6,
+      158.0,
+      259.6
+    ],
+    "ocr_excerpt": [
+      "t=22.6s: Hile | Ede | VewPoeSesionBuildDebug PoleIooHelp | 科研牛车 | OCALR | Sourcr on Save | H | 42",
+      "t=158.0s: Hlle | Ede Code | Build Cebx | 科研牛车 | OCR | Sc | x onSave | 始有任关子",
+      "t=259.6s: Ide Code | Build Debx | E/R43OCAUNiny-Sny | 大科研牛车 | OCAR | Sox | oror onSve | 知集您弃关于包的任务意见和理"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1bQcDzCErY",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1bQcDzCErY/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1bQcDzCErY.json"
+  }
+}

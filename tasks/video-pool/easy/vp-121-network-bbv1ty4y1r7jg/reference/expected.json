@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-121-network-bbv1ty4y1r7jg",
+  "title": "蛋白互作网络筛选与模块分析｜【公益科普教程】预测蛋白质互作关系（Stri",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【公益科普教程】预测蛋白质互作关系（String网站版）」（https://www.bilibili.com/video/BV1tY4y1R7JG/，作者/频道：朱墨老师，时长约 197.2s，证据类型：frame_ocr，证据时间点：15.8, 110.5, 181.5s）。\n任务目标：复现视频中的网络导入、样式映射与 hub 筛选流程，输出网络统计表、ODS、报告和网络图。 视频主题：【公益科普教程】预测蛋白质互作关系（String网站版）。\n输入位于 /home/cua/data/：\n- `/home/cua/data/hub_genes_raw.csv`: 表格（5 行数据；列：Hub_Gene, Degree, Closeness, Score, QC_Status）\n- `/home/cua/data/edges.csv`: 表格（5 行数据；列：Hub_Gene, Degree, Closeness, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/hub_genes_raw.csv`，核对表头（Hub_Gene, Degree, Closeness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Hub_Gene` 升序整理。\n2. 启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`KORI / AT1G30814.4pepchroe / 比如说找一个这个三二么么零 / IUA_MS / 此写页力美页需洋`定位视频中演示的菜单、面板或按钮。\n3. 应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。\n4. 使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。\n5. 按连通度/评分筛选核心子网络，删除孤立节点并检查网络连通性。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/hub_genes.csv`（CSV，列顺序为 Hub_Gene, Degree, Closeness, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/hub_genes_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：AT5G16970.1pep_chro / 第一个呢就是输入我们的蛋白质的名称 / Degree / Closeness。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/hub_genes.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：AT5G16970.1pep_chro、第一个呢就是输入我们的蛋白质的名称、Degree、Closeness。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的网络导入、样式映射与 hub 筛选流程，输出网络统计表、ODS、报告和网络图。 视频主题：【公益科普教程】预测蛋白质互作关系（String网站版）。",
+  "steps": [
+    "打开 `/home/cua/data/hub_genes_raw.csv`，核对表头（Hub_Gene, Degree, Closeness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Hub_Gene` 升序整理。",
+    "启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`KORI / AT1G30814.4pepchroe / 比如说找一个这个三二么么零 / IUA_MS / 此写页力美页需洋`定位视频中演示的菜单、面板或按钮。",
+    "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+    "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+    "按连通度/评分筛选核心子网络，删除孤立节点并检查网络连通性。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/hub_genes.csv`（CSV，列顺序为 Hub_Gene, Degree, Closeness, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/hub_genes_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：AT5G16970.1pep_chro / 第一个呢就是输入我们的蛋白质的名称 / Degree / Closeness。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Cytoscape / STRING + LibreOffice",
+  "category": "network",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1tY4y1R7JG",
+    "platform": "bilibili",
+    "platform_id": "BV1tY4y1R7JG",
+    "url": "https://www.bilibili.com/video/BV1tY4y1R7JG/",
+    "title": "【公益科普教程】预测蛋白质互作关系（String网站版）",
+    "channel": "朱墨老师",
+    "duration_s": 197.2,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      15.8,
+      110.5,
+      181.5
+    ],
+    "ocr_excerpt": [
+      "t=15.8s: OO7AD8 | 12 | STRING | Help | MyDuta | SEARCH | Single Probein by Name / dentifx | NFO",
+      "t=110.5s: 此页为美页，是需要洋？ | STRING | SEARCH | UF 1095Ir",
+      "t=181.5s: 口 | 此页为美，是需要？ | STRING | SEARCH | 然后这里啊批量的这个蛋白质序列，"
+    ]
+  },
+  "inputs": {
+    "hub_genes_raw.csv": "Hub_Gene,Degree,Closeness,Score,QC_Status\nAT5G16970.1pep_chro,2,0.046,0.974,pass\nAT5G16970.1pep_chro,2,0.046,0.974,pass\nIUA_MS,33,0.18,0.963,review\n第一个呢就是输入我们的蛋白质的名称,2,0.588,0.569,pass\nNoise84,0,0,0,0\n",
+    "edges.csv": "Hub_Gene,Degree,Closeness,Score,QC_Status\nAT5G16970.1pep_chro,2,0.046,0.974,pass\nIUA_MS,33,0.18,0.963,review\n第一个呢就是输入我们的蛋白质的名称,2,0.588,0.569,pass\nNoise80,0,0,0,0\nAT5G16970.1pep_chro,2,0.046,0.974,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/hub_genes.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Hub_Gene,Degree,Closeness,Score,QC_Status",
+        "AT5G16970.1pep_chro,2,0.046,0.974,pass",
+        "IUA_MS,33,0.18,0.963,review",
+        "第一个呢就是输入我们的蛋白质的名称,2,0.588,0.569,pass"
+      ],
+      "must_contain": [
+        "Hub_Gene",
+        "Degree",
+        "Closeness",
+        "Score",
+        "QC_Status",
+        "AT5G16970.1pep_chro",
+        "IUA_MS",
+        "第一个呢就是输入我们的蛋白质的名称"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Hub_Gene",
+        "Degree",
+        "Closeness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "蛋白互作网络筛选与模块分析｜【公益科普教程】预测蛋白质互作关系（Stri",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的网络导入、样式映射与 hub 筛选流程，输出网络统计表、ODS、报告和网络图。 视频主题：【公益科普教程】预测蛋白质互作关系（String网站版）。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/hub_genes_raw.csv`，核对表头（Hub_Gene, Degree, Closeness, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Hub_Gene` 升序整理。",
+              "启动 Cytoscape / STRING + LibreOffice；对照视频 OCR 关键界面/字段：`KORI / AT1G30814.4pepchroe / 比如说找一个这个三二么么零 / IUA_MS / 此写页力美页需洋`定位视频中演示的菜单、面板或按钮。",
+              "应用 Style 映射（degree、color、size），选择合适布局并合并重叠节点。",
+              "使用 Analyze Network / CytoHubba 计算 Degree、Betweenness 与核心 hub 节点。",
+              "按连通度/评分筛选核心子网络，删除孤立节点并检查网络连通性。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/hub_genes.csv`（CSV，列顺序为 Hub_Gene, Degree, Closeness, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/hub_genes_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：AT5G16970.1pep_chro / 第一个呢就是输入我们的蛋白质的名称 / Degree / Closeness。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "AT5G16970.1pep_chro; 第一个呢就是输入我们的蛋白质的名称; Degree; Closeness"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Hub_Gene",
+            "Degree",
+            "Closeness",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "AT5G16970.1pep_chro",
+            "2",
+            "0.046",
+            "0.974",
+            "pass"
+          ],
+          [
+            "IUA_MS",
+            "33",
+            "0.18",
+            "0.963",
+            "review"
+          ],
+          [
+            "第一个呢就是输入我们的蛋白质的名称",
+            "2",
+            "0.588",
+            "0.569",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "AT5G16970.1pep_chro",
+        "第一个呢就是输入我们的蛋白质的名称",
+        "Degree",
+        "Closeness"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "蛋白互作网络筛选与模块分析｜【公益科普教程】预测蛋白质互作关系（Stri",
+      "labels": [
+        "AT5G16970.1pep_chro",
+        "第一个呢就是输入我们的蛋白质的名称",
+        "Degree",
+        "Closeness"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "AT5G16970.1pep_chro",
+    "第一个呢就是输入我们的蛋白质的名称",
+    "Degree",
+    "Closeness"
+  ],
+  "evidence": {
+    "timestamps": [
+      15.8,
+      110.5,
+      181.5
+    ],
+    "ocr_excerpt": [
+      "t=15.8s: OO7AD8 | 12 | STRING | Help | MyDuta | SEARCH | Single Probein by Name / dentifx | NFO",
+      "t=110.5s: 此页为美页，是需要洋？ | STRING | SEARCH | UF 1095Ir",
+      "t=181.5s: 口 | 此页为美，是需要？ | STRING | SEARCH | 然后这里啊批量的这个蛋白质序列，"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1tY4y1R7JG",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1tY4y1R7JG/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1tY4y1R7JG.json"
+  }
+}

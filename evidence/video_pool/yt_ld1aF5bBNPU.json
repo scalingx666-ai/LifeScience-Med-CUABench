@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_ld1aF5bBNPU",
+ "platform": "youtube",
+ "platform_id": "ld1aF5bBNPU",
+ "source_url": "https://www.youtube.com/watch?v=ld1aF5bBNPU",
+ "title": "How to Perform Molecular Docking Using PyRx? - Complete Demonstration / Step by Step Guide #docking",
+ "channel": "Biotecnika",
+ "language": "en",
+ "duration_s": 858.0,
+ "query": "PyRx virtual screening tutorial",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:34:13+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to Perform Molecular Docking Using PyRx? - Complete Demonstration / Step by Step Guide #docking",
+    "Channel: Biotecnika",
+    "Search query: PyRx virtual screening tutorial",
+    "Software family: docking",
+    "Language: en",
+    "How to Perform Molecular Docking Using PyRx?",
+    "Complete Demonstration",
+    "Step by Step Guide #docking"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 386.1,
+   "frac": 0.45,
+   "lines": [
+    "How to Perform Molecular Docking Using PyRx? - Complete Demonstration / Step by Step Guide #docking",
+    "Channel: Biotecnika",
+    "Search query: PyRx virtual screening tutorial",
+    "Software family: docking"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 857.0,
+   "frac": 0.9,
+   "lines": [
+    "How to Perform Molecular Docking Using PyRx? - Complete Demonstration / Step by Step Guide #docking",
+    "Channel: Biotecnika",
+    "Search query: PyRx virtual screening tutorial",
+    "Software family: docking"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

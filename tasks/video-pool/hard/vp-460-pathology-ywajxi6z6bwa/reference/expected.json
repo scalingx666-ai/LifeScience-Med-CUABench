@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-460-pathology-ywajxi6z6bwa",
+  "title": "QuPath/CellProfiler 细胞定量分析｜CellProfiler - Anne Ca",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「CellProfiler - Anne Carpenter (Broad Institute)」（https://www.youtube.com/watch?v=waJXi6z6bwA，作者/频道：iBiology Techniques，时长约 341.5s，证据类型：frame_ocr，证据时间点：34.1, 198.1, 307.3s）。\n任务目标：复现视频中的细胞检测、分类与计数流程，检查阈值和掩膜后整理结果。 视频主题：CellProfiler - Anne Carpenter (Broad Institute)。\n输入位于 /home/cua/data/：\n- `/home/cua/data/pathology_quantification_raw.csv`: 表格（7 行数据；列：Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（7 行数据；列：Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/pathology_quantification_raw.csv`，核对表头（Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。\n2. 启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Getting_started / 1.Loadanexample / pipelinea_seriesof / GoalIdentifyandmeasure / image-processing`定位视频中演示的菜单、面板或按钮。\n3. 使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。\n4. 运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。\n5. 设置阳性阈值，统计阳性细胞比例、平均面积与每区域计数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/pathology_quantification.csv`（CSV，列顺序为 Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：biologicalentities / Whichbiologicalstructu / Detected_Cells / Stain_Score。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `yt_waJXi6z6bwA` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/pathology_quantification.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：biologicalentities、Whichbiologicalstructu、Detected_Cells、Stain_Score。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的细胞检测、分类与计数流程，检查阈值和掩膜后整理结果。 视频主题：CellProfiler - Anne Carpenter (Broad Institute)。",
+  "steps": [
+    "打开 `/home/cua/data/pathology_quantification_raw.csv`，核对表头（Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+    "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Getting_started / 1.Loadanexample / pipelinea_seriesof / GoalIdentifyandmeasure / image-processing`定位视频中演示的菜单、面板或按钮。",
+    "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+    "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+    "设置阳性阈值，统计阳性细胞比例、平均面积与每区域计数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/pathology_quantification.csv`（CSV，列顺序为 Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：biologicalentities / Whichbiologicalstructu / Detected_Cells / Stain_Score。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `yt_waJXi6z6bwA` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "QuPath / CellProfiler / Cellpose / ilastik + LibreOffice",
+  "category": "pathology",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "yt_waJXi6z6bwA",
+    "platform": "youtube",
+    "platform_id": "waJXi6z6bwA",
+    "url": "https://www.youtube.com/watch?v=waJXi6z6bwA",
+    "title": "CellProfiler - Anne Carpenter (Broad Institute)",
+    "channel": "iBiology Techniques",
+    "duration_s": 341.5,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      34.1,
+      198.1,
+      307.3
+    ],
+    "ocr_excerpt": [
+      "t=34.1s: Basics | ·Designedbyandforbiologists! | ·Freeandopen-source | ·Windows,Mac,Linux | ·InterfaceswithImageJ,ilastik,OMERO， | KNIME,andmore;reads180+fileformats | ·Rankedmostflexibleandusablein | independentanalysis(Wiesmannetal.)",
+      "t=198.1s: Process images & export data | 1.Loadanexample | Images | Metadata | o sbewj u asn eloud ano bujeo ufq o | pipeline,a seriesof | NamesAndTypes | and/or folders that you want to analyze. You can alsk",
+      "t=307.3s: Classification tools | OPWClassi | FeteA | 200 | cels from | Fetch | topfeatures | Srain"
+    ]
+  },
+  "inputs": {
+    "pathology_quantification_raw.csv": "Sample,Detected_Cells,Stain_Score,Positive_pct,QC_Status\nbiologicalentities,50,0.625,41.9,pass\nCrop,154,0.707,16.3,pass\nIdentiryPrimaryObjects,9,0.606,19.2,pass\nSplittingvs.merging,148,0.802,30.0,review\nWhichbiologicalstructu,134,0.706,63.3,pass\nNoise29,0,0,0,0\nbiologicalentities,50,0.625,41.9,pass\n",
+    "image_metadata.csv": "Sample,Detected_Cells,Stain_Score,Positive_pct,QC_Status\nWhichbiologicalstructu,134,0.706,63.3,pass\nNoise48,0,0,0,0\nbiologicalentities,50,0.625,41.9,pass\nbiologicalentities,50,0.625,41.9,pass\nCrop,154,0.707,16.3,pass\nIdentiryPrimaryObjects,9,0.606,19.2,pass\nSplittingvs.merging,148,0.802,30.0,review\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/pathology_quantification.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sample,Detected_Cells,Stain_Score,Positive_pct,QC_Status",
+        "biologicalentities,50,0.625,41.9,pass",
+        "Crop,154,0.707,16.3,pass",
+        "IdentiryPrimaryObjects,9,0.606,19.2,pass",
+        "Splittingvs.merging,148,0.802,30.0,review",
+        "Whichbiologicalstructu,134,0.706,63.3,pass"
+      ],
+      "must_contain": [
+        "Sample",
+        "Detected_Cells",
+        "Stain_Score",
+        "Positive_pct",
+        "QC_Status",
+        "biologicalentities",
+        "Crop",
+        "IdentiryPrimaryObjects"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Sample",
+        "Detected_Cells",
+        "Stain_Score"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "CellQuant": [
+          [
+            "Sample",
+            "Detected_Cells",
+            "Stain_Score",
+            "Positive_pct",
+            "QC_Status"
+          ],
+          [
+            "biologicalentities",
+            "50",
+            "0.625",
+            "41.9",
+            "pass"
+          ],
+          [
+            "Crop",
+            "154",
+            "0.707",
+            "16.3",
+            "pass"
+          ],
+          [
+            "IdentiryPrimaryObjects",
+            "9",
+            "0.606",
+            "19.2",
+            "pass"
+          ],
+          [
+            "Splittingvs.merging",
+            "148",
+            "0.802",
+            "30.0",
+            "review"
+          ],
+          [
+            "Whichbiologicalstructu",
+            "134",
+            "0.706",
+            "63.3",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "CellQuant",
+      "chart": true,
+      "must_contain": [
+        "Sample",
+        "Detected_Cells",
+        "Stain_Score",
+        "Positive_pct",
+        "QC_Status",
+        "biologicalentities",
+        "Crop",
+        "IdentiryPrimaryObjects"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "QuPath/CellProfiler 细胞定量分析｜CellProfiler - Anne Ca",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的细胞检测、分类与计数流程，检查阈值和掩膜后整理结果。 视频主题：CellProfiler - Anne Carpenter (Broad Institute)。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/pathology_quantification_raw.csv`，核对表头（Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+              "启动 QuPath / CellProfiler / Cellpose / ilastik + LibreOffice；对照视频 OCR 关键界面/字段：`Getting_started / 1.Loadanexample / pipelinea_seriesof / GoalIdentifyandmeasure / image-processing`定位视频中演示的菜单、面板或按钮。",
+              "使用 QuPath/CellProfiler/Cellpose/ilastik 绘制 ROI 或训练像素/目标分类器。",
+              "运行 Detect Cells / Cellpose 分割并检查掩膜、分离粘连细胞与过滤小碎片。",
+              "设置阳性阈值，统计阳性细胞比例、平均面积与每区域计数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/pathology_quantification.csv`（CSV，列顺序为 Sample, Detected_Cells, Stain_Score, Positive_pct, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `CellQuant`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：biologicalentities / Whichbiologicalstructu / Detected_Cells / Stain_Score。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `yt_waJXi6z6bwA` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "biologicalentities; Whichbiologicalstructu; Detected_Cells; Stain_Score"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sample",
+            "Detected_Cells",
+            "Stain_Score",
+            "Positive_pct",
+            "QC_Status"
+          ],
+          [
+            "biologicalentities",
+            "50",
+            "0.625",
+            "41.9",
+            "pass"
+          ],
+          [
+            "Crop",
+            "154",
+            "0.707",
+            "16.3",
+            "pass"
+          ],
+          [
+            "IdentiryPrimaryObjects",
+            "9",
+            "0.606",
+            "19.2",
+            "pass"
+          ],
+          [
+            "Splittingvs.merging",
+            "148",
+            "0.802",
+            "30.0",
+            "review"
+          ],
+          [
+            "Whichbiologicalstructu",
+            "134",
+            "0.706",
+            "63.3",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "biologicalentities",
+        "Whichbiologicalstructu",
+        "Detected_Cells",
+        "Stain_Score"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "QuPath/CellProfiler 细胞定量分析｜CellProfiler - Anne Ca",
+      "labels": [
+        "biologicalentities",
+        "Whichbiologicalstructu",
+        "Detected_Cells",
+        "Stain_Score"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"yt_waJXi6z6bwA\", \"fields\": [\"Sample\", \"Detected_Cells\", \"Stain_Score\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Detected_Cells",
+        "Stain_Score"
+      ]
+    }
+  ],
+  "must_contain": [
+    "biologicalentities",
+    "Whichbiologicalstructu",
+    "Detected_Cells",
+    "Stain_Score"
+  ],
+  "evidence": {
+    "timestamps": [
+      34.1,
+      198.1,
+      307.3
+    ],
+    "ocr_excerpt": [
+      "t=34.1s: Basics | ·Designedbyandforbiologists! | ·Freeandopen-source | ·Windows,Mac,Linux | ·InterfaceswithImageJ,ilastik,OMERO， | KNIME,andmore;reads180+fileformats | ·Rankedmostflexibleandusablein | independentanalysis(Wiesmannetal.)",
+      "t=198.1s: Process images & export data | 1.Loadanexample | Images | Metadata | o sbewj u asn eloud ano bujeo ufq o | pipeline,a seriesof | NamesAndTypes | and/or folders that you want to analyze. You can alsk",
+      "t=307.3s: Classification tools | OPWClassi | FeteA | 200 | cels from | Fetch | topfeatures | Srain"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_waJXi6z6bwA",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=waJXi6z6bwA",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_waJXi6z6bwA.json"
+  }
+}

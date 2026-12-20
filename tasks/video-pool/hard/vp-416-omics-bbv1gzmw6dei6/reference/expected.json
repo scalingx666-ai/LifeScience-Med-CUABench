@@ -1,0 +1,297 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-416-omics-bbv1gzmw6dei6",
+  "title": "GEO/Seurat 组学结果整理与报告｜肿瘤多组学整合分析平台cBioPortal",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「肿瘤多组学整合分析平台cBioPortal」（https://www.bilibili.com/video/BV1GZMw6DEi6/，作者/频道：AI4Biology，时长约 670.3s，证据类型：frame_ocr，证据时间点：67.0, 388.8, 603.3s）。\n任务目标：复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：肿瘤多组学整合分析平台cBioPortal。\n输入位于 /home/cua/data/：\n- `/home/cua/data/enrichment_results_raw.csv`: 表格（7 行数据；列：Marker, Log2FC, Adjusted_P, Cluster, Regulation）\n- `/home/cua/data/expression_matrix.csv`: 表格（7 行数据；列：Marker, Log2FC, Adjusted_P, Cluster, Regulation）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。\n2. 启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`评估临床相关性 / MC_NO_201 / 01引言肿瘤研究的时代挑战 / 在精准医疗时代肿瘤研究已全面进入多组学时代我 / 们有基因组转录组蛋白质组等海量数据然而这`定位视频中演示的菜单、面板或按钮。\n3. 按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。\n4. 对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。\n5. 检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：USER / 终结果的可视化中 / Log2FC / Adjusted_P。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1GZMw6DEi6` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/enrichment_results.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：USER、终结果的可视化中、Log2FC、Adjusted_P。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：肿瘤多组学整合分析平台cBioPortal。",
+  "steps": [
+    "打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。",
+    "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`评估临床相关性 / MC_NO_201 / 01引言肿瘤研究的时代挑战 / 在精准医疗时代肿瘤研究已全面进入多组学时代我 / 们有基因组转录组蛋白质组等海量数据然而这`定位视频中演示的菜单、面板或按钮。",
+    "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+    "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+    "检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：USER / 终结果的可视化中 / Log2FC / Adjusted_P。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1GZMw6DEi6` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice",
+  "category": "omics",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV1GZMw6DEi6",
+    "platform": "bilibili",
+    "platform_id": "BV1GZMw6DEi6",
+    "url": "https://www.bilibili.com/video/BV1GZMw6DEi6/",
+    "title": "肿瘤多组学整合分析平台cBioPortal",
+    "channel": "AI4Biology",
+    "duration_s": 670.3,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      67.0,
+      388.8,
+      603.3
+    ],
+    "ocr_excerpt": [
+      "t=67.0s: 01引言：肿瘤研究的时代挑战 | 在精准医疗时代，肿瘤研究已全面进入多组学时代，我 | 们有基因组、转录组、蛋白质组等海量数据。然而，这 | US4R | TABLE | AUTH | TABLE | 些资源分散在全球各地的数据库中，难以连接、无法互",
+      "t=388.8s: 分析结果：OncoPrint | 本图为TCGA-STAD队列中440例胃癌患者的PTEN基因改变谱。结果显示，PTEN在胃癌中的整体改变率为12%，主要包括拷贝数深度缺失、截断突变、 | 错义突变和剪接突变四大类。其中，拷贝数深度缺失是最主要的改变类型，其次为截断突变，两者均会直接导致PTEN抑癌功能的丧失，提示PTEN失 | 活在置婷的发生发中扮演着重要角色。",
+      "t=603.3s: 结论与应用价值 | 结论 | 分子特征：PTEN基因在胃癌中存在显著的功能失活事件，整体改变率为12%，以拷贝数深度缺失和断突变为主要形式 | 表达水平：PTEN在胃癌组织中表达普遍下调，且伴随深度缺失的样本表达水平显答更低，提示拷贝数改变是其表达下调的关键驱动因素。 | 临床预后：PTEN低表达与胃癌患者不良预后显著相关，低表达组总生存期明显短于高表达组（Log-rankp=0.0088，HR=0.75），提示 | PTEN表达水平可作为胃癌患者预后评估的潜在标惠物。 | 应用价值 | 临床应用：PTEN有望成为"
+    ]
+  },
+  "inputs": {
+    "enrichment_results_raw.csv": "Marker,Log2FC,Adjusted_P,Cluster,Regulation\nNoise46,0,0,0,0\nUSER,-1.55,0.0001,WT,Down\nUSER,-1.55,0.0001,WT,Down\n其他生物信息学工具,-1.19,0.0039,Case,Down\n利用OncoPrint滋布图,-3.15,0.0003,Case,Down\n在线的分析工具,0.78,0.0127,Control,Up\n终结果的可视化中,1.91,0.002,WT,Up\n",
+    "expression_matrix.csv": "Marker,Log2FC,Adjusted_P,Cluster,Regulation\nUSER,-1.55,0.0001,WT,Down\n其他生物信息学工具,-1.19,0.0039,Case,Down\n利用OncoPrint滋布图,-3.15,0.0003,Case,Down\n在线的分析工具,0.78,0.0127,Control,Up\n终结果的可视化中,1.91,0.002,WT,Up\nNoise96,0,0,0,0\nUSER,-1.55,0.0001,WT,Down\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/enrichment_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Marker,Log2FC,Adjusted_P,Cluster,Regulation",
+        "USER,-1.55,0.0001,WT,Down",
+        "其他生物信息学工具,-1.19,0.0039,Case,Down",
+        "利用OncoPrint滋布图,-3.15,0.0003,Case,Down",
+        "在线的分析工具,0.78,0.0127,Control,Up",
+        "终结果的可视化中,1.91,0.002,WT,Up"
+      ],
+      "must_contain": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P",
+        "Cluster",
+        "Regulation",
+        "USER",
+        "其他生物信息学工具",
+        "利用OncoPrint滋布图"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Omics": [
+          [
+            "Marker",
+            "Log2FC",
+            "Adjusted_P",
+            "Cluster",
+            "Regulation"
+          ],
+          [
+            "USER",
+            "-1.55",
+            "0.0001",
+            "WT",
+            "Down"
+          ],
+          [
+            "其他生物信息学工具",
+            "-1.19",
+            "0.0039",
+            "Case",
+            "Down"
+          ],
+          [
+            "利用OncoPrint滋布图",
+            "-3.15",
+            "0.0003",
+            "Case",
+            "Down"
+          ],
+          [
+            "在线的分析工具",
+            "0.78",
+            "0.0127",
+            "Control",
+            "Up"
+          ],
+          [
+            "终结果的可视化中",
+            "1.91",
+            "0.002",
+            "WT",
+            "Up"
+          ]
+        ]
+      },
+      "sheet_name": "Omics",
+      "chart": true,
+      "must_contain": [
+        "Marker",
+        "Log2FC",
+        "Adjusted_P",
+        "Cluster",
+        "Regulation",
+        "USER",
+        "其他生物信息学工具",
+        "利用OncoPrint滋布图"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "GEO/Seurat 组学结果整理与报告｜肿瘤多组学整合分析平台cBioPortal",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的组学 GUI 操作（GEO2R/Seurat/GSEA/Galaxy），核对阈值与基因列表后导出结果。 视频主题：肿瘤多组学整合分析平台cBioPortal。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/enrichment_results_raw.csv`，核对表头（Marker, Log2FC, Adjusted_P, Cluster, Regulation）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Marker` 升序整理。",
+              "启动 RStudio / Seurat / GSEA / GEO2R / Galaxy / cBioPortal + LibreOffice；对照视频 OCR 关键界面/字段：`评估临床相关性 / MC_NO_201 / 01引言肿瘤研究的时代挑战 / 在精准医疗时代肿瘤研究已全面进入多组学时代我 / 们有基因组转录组蛋白质组等海量数据然而这`定位视频中演示的菜单、面板或按钮。",
+              "按 |log2FC| 与 adj.P.Val 阈值筛选差异基因/标记基因并检查火山图或热图。",
+              "对目标基因列表运行 GO/KEGG/GSEA 富集或通路排序，记录通路名与校正 P 值。",
+              "检查聚类/降维图（UMAP/t-SNE/PCA）的标签与分组颜色，调整显示参数。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/enrichment_results.csv`（CSV，列顺序为 Marker, Log2FC, Adjusted_P, Cluster, Regulation，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Omics`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：USER / 终结果的可视化中 / Log2FC / Adjusted_P。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV1GZMw6DEi6` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "USER; 终结果的可视化中; Log2FC; Adjusted_P"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Marker",
+            "Log2FC",
+            "Adjusted_P",
+            "Cluster",
+            "Regulation"
+          ],
+          [
+            "USER",
+            "-1.55",
+            "0.0001",
+            "WT",
+            "Down"
+          ],
+          [
+            "其他生物信息学工具",
+            "-1.19",
+            "0.0039",
+            "Case",
+            "Down"
+          ],
+          [
+            "利用OncoPrint滋布图",
+            "-3.15",
+            "0.0003",
+            "Case",
+            "Down"
+          ],
+          [
+            "在线的分析工具",
+            "0.78",
+            "0.0127",
+            "Control",
+            "Up"
+          ],
+          [
+            "终结果的可视化中",
+            "1.91",
+            "0.002",
+            "WT",
+            "Up"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "USER",
+        "终结果的可视化中",
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "GEO/Seurat 组学结果整理与报告｜肿瘤多组学整合分析平台cBioPortal",
+      "labels": [
+        "USER",
+        "终结果的可视化中",
+        "Log2FC",
+        "Adjusted_P"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV1GZMw6DEi6\", \"fields\": [\"Marker\", \"Log2FC\", \"Adjusted_P\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Log2FC",
+        "Adjusted_P"
+      ]
+    }
+  ],
+  "must_contain": [
+    "USER",
+    "终结果的可视化中",
+    "Log2FC",
+    "Adjusted_P"
+  ],
+  "evidence": {
+    "timestamps": [
+      67.0,
+      388.8,
+      603.3
+    ],
+    "ocr_excerpt": [
+      "t=67.0s: 01引言：肿瘤研究的时代挑战 | 在精准医疗时代，肿瘤研究已全面进入多组学时代，我 | 们有基因组、转录组、蛋白质组等海量数据。然而，这 | US4R | TABLE | AUTH | TABLE | 些资源分散在全球各地的数据库中，难以连接、无法互",
+      "t=388.8s: 分析结果：OncoPrint | 本图为TCGA-STAD队列中440例胃癌患者的PTEN基因改变谱。结果显示，PTEN在胃癌中的整体改变率为12%，主要包括拷贝数深度缺失、截断突变、 | 错义突变和剪接突变四大类。其中，拷贝数深度缺失是最主要的改变类型，其次为截断突变，两者均会直接导致PTEN抑癌功能的丧失，提示PTEN失 | 活在置婷的发生发中扮演着重要角色。",
+      "t=603.3s: 结论与应用价值 | 结论 | 分子特征：PTEN基因在胃癌中存在显著的功能失活事件，整体改变率为12%，以拷贝数深度缺失和断突变为主要形式 | 表达水平：PTEN在胃癌组织中表达普遍下调，且伴随深度缺失的样本表达水平显答更低，提示拷贝数改变是其表达下调的关键驱动因素。 | 临床预后：PTEN低表达与胃癌患者不良预后显著相关，低表达组总生存期明显短于高表达组（Log-rankp=0.0088，HR=0.75），提示 | PTEN表达水平可作为胃癌患者预后评估的潜在标惠物。 | 应用价值 | 临床应用：PTEN有望成为"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1GZMw6DEi6",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1GZMw6DEi6/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1GZMw6DEi6.json"
+  }
+}

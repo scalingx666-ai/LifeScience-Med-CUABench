@@ -1,0 +1,51 @@
+{
+ "video_id": "bili_BV1it9sYuEKd",
+ "platform": "bilibili",
+ "platform_id": "BV1it9sYuEKd",
+ "source_url": "https://www.bilibili.com/video/BV1it9sYuEKd/",
+ "title": "流式细胞术，流式数据分析，流式凋亡，流式周期，JC-1，ROS",
+ "channel": "Lab课题研究者james",
+ "language": "zh",
+ "duration_s": 177.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "流式细胞术，承接流式实验，快至一天出结果，原始数据，原始文件，真实卫衣",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "流式细胞术，流式数据分析，流式凋亡，流式周期，JC-1，ROS",
+    "流式细胞术，承接流式实验，快至一天出结果，原始数据，原始文件，真实卫衣"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 79.7,
+   "frac": 0.45,
+   "lines": [
+    "流式细胞术",
+    "流式数据分析",
+    "流式凋亡"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 176.0,
+   "frac": 0.9,
+   "lines": [
+    "流式周期",
+    "JC-1",
+    "ROS"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

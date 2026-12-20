@@ -1,0 +1,204 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-008-cloning-bbv1bh411v741",
+  "title": "序列比对、克隆构建与进化分析整理｜「SnapGene」用SnapGene模拟限",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning」（https://www.bilibili.com/video/BV1bh411v741/，作者/频道：基因编辑社，时长约 359.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 161.6, 358.0s）。\n任务目标：按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning。\n输入位于 /home/cua/data/：\n- `/home/cua/data/sequence_construct_summary_raw.csv`: 表格（5 行数据；列：Construct, Method, Length_bp, GC_pct, QC_Status）\n- `/home/cua/data/sequences.fasta`: FASTA 序列文件（2 条序列）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。\n2. 启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`科研软件教程 / YouTubeTTB`定位视频中演示的菜单、面板或按钮。\n3. 在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。\n4. 执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。\n5. 在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：CLON_v741_3 / 科研软件教程 / Method / Length_bp / YouTubeTTB。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/sequence_construct_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：CLON_v741_3、科研软件教程、Method、Length_bp、YouTubeTTB。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning。",
+  "steps": [
+    "打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。",
+    "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`科研软件教程 / YouTubeTTB`定位视频中演示的菜单、面板或按钮。",
+    "在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。",
+    "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+    "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：CLON_v741_3 / 科研软件教程 / Method / Length_bp / YouTubeTTB。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice",
+  "category": "cloning",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1bh411v741",
+    "platform": "bilibili",
+    "platform_id": "BV1bh411v741",
+    "url": "https://www.bilibili.com/video/BV1bh411v741/",
+    "title": "「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning",
+    "channel": "基因编辑社",
+    "duration_s": 359.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      161.6,
+      358.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning | YouTube：TTB",
+      "t=161.6s: YouTube：TTB | 科研软件教程",
+      "t=358.0s: 科研软件教程 | 「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning 操作步骤"
+    ]
+  },
+  "inputs": {
+    "sequence_construct_summary_raw.csv": "Construct,Method,Length_bp,GC_pct,QC_Status\n科研软件教程,MUSCLE,307,38.9,review\nNoise52,0,0,0,0\nCLON_v741_3,Gibson,2279,44.0,pass\nCLON_v741_3,Gibson,2279,44.0,pass\nYouTubeTTB,MUSCLE,2346,57.4,pass\n",
+    "sequences.fasta": ">seq_132 target_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDA\n>seq_133 reference_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDG\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/sequence_construct_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Construct,Method,Length_bp,GC_pct,QC_Status",
+        "CLON_v741_3,Gibson,2279,44.0,pass",
+        "YouTubeTTB,MUSCLE,2346,57.4,pass",
+        "科研软件教程,MUSCLE,307,38.9,review"
+      ],
+      "must_contain": [
+        "Construct",
+        "Method",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "CLON_v741_3",
+        "Gibson",
+        "YouTubeTTB"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Construct",
+        "Method",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "序列比对、克隆构建与进化分析整理｜「SnapGene」用SnapGene模拟限",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。",
+              "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`科研软件教程 / YouTubeTTB`定位视频中演示的菜单、面板或按钮。",
+              "在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。",
+              "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+              "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：CLON_v741_3 / 科研软件教程 / Method / Length_bp / YouTubeTTB。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "CLON_v741_3; 科研软件教程; Method; Length_bp; YouTubeTTB"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Construct",
+            "Method",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "CLON_v741_3",
+            "Gibson",
+            "2279",
+            "44.0",
+            "pass"
+          ],
+          [
+            "YouTubeTTB",
+            "MUSCLE",
+            "2346",
+            "57.4",
+            "pass"
+          ],
+          [
+            "科研软件教程",
+            "MUSCLE",
+            "307",
+            "38.9",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "CLON_v741_3",
+        "科研软件教程",
+        "Method",
+        "Length_bp",
+        "YouTubeTTB"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "序列比对、克隆构建与进化分析整理｜「SnapGene」用SnapGene模拟限",
+      "labels": [
+        "CLON_v741_3",
+        "科研软件教程",
+        "Method",
+        "Length_bp",
+        "YouTubeTTB"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "CLON_v741_3",
+    "科研软件教程",
+    "Method",
+    "Length_bp",
+    "YouTubeTTB"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      161.6,
+      358.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning | YouTube：TTB",
+      "t=161.6s: YouTube：TTB | 科研软件教程",
+      "t=358.0s: 科研软件教程 | 「SnapGene」用SnapGene模拟限制性酶切和DNA片段插入 Simulating Restriction And Insertion Cloning 操作步骤"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1bh411v741",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1bh411v741/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1bh411v741.json"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-342-cloning-bbv19m4y1h72u",
+  "title": "NCBI/BLAST+MEGA 序列检查与导出｜Snapgene软件破解版安装包及安装教程。",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Snapgene软件破解版安装包及安装教程。」（https://www.bilibili.com/video/BV19m4y1H72u/，作者/频道：甜瓜师兄，时长约 224.9s，证据类型：frame_ocr，证据时间点：18.0, 125.9, 206.9s）。\n任务目标：复现视频中的序列导入、比对与进化树/载体查看操作，汇总序列长度、GC 与评分结果。 视频主题：Snapgene软件破解版安装包及安装教程。。\n输入位于 /home/cua/data/：\n- `/home/cua/data/alignment_metrics_raw.csv`: 表格（7 行数据；列：Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）\n- `/home/cua/data/sequences.fasta`: FASTA 序列文件（2 条序列）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/alignment_metrics_raw.csv`，核对表头（Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sequence` 升序整理。\n2. 启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频 OCR 关键界面/字段：`辣序 / 4.1.8Win_中8R / R_ActivationCrack / SnapGene_4.1.8Win / 查看`定位视频中演示的菜单、面板或按钮。\n3. 执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。\n4. 在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。\n5. 构建或显示系统发育树/比对视图，调整分支/标签并记录 bootstrap 或相似度。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/alignment_metrics.csv`（CSV，列顺序为 Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status，至少 5 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Sequences`，放入清洗后的表格并插入一张柱状图。\n8. 在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1个项目 / SnapGene_41.8Win / Alignment_Score / Length_bp / 4.1.8Win_中8R。\n10. 创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV19m4y1H72u` 和关键字段。\n11. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/alignment_metrics.csv`（CSV，含表头与 5 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n- `/home/cua/out/qc_audit.json`（JSON 结构文件）\n关键结果/标注必须包含：1个项目、SnapGene_41.8Win、Alignment_Score、Length_bp、4.1.8Win_中8R。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的序列导入、比对与进化树/载体查看操作，汇总序列长度、GC 与评分结果。 视频主题：Snapgene软件破解版安装包及安装教程。。",
+  "steps": [
+    "打开 `/home/cua/data/alignment_metrics_raw.csv`，核对表头（Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sequence` 升序整理。",
+    "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频 OCR 关键界面/字段：`辣序 / 4.1.8Win_中8R / R_ActivationCrack / SnapGene_4.1.8Win / 查看`定位视频中演示的菜单、面板或按钮。",
+    "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+    "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+    "构建或显示系统发育树/比对视图，调整分支/标签并记录 bootstrap 或相似度。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/alignment_metrics.csv`（CSV，列顺序为 Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status，至少 5 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Sequences`，放入清洗后的表格并插入一张柱状图。",
+    "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1个项目 / SnapGene_41.8Win / Alignment_Score / Length_bp / 4.1.8Win_中8R。",
+    "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV19m4y1H72u` 和关键字段。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice",
+  "category": "cloning",
+  "difficulty": "hard",
+  "source_video": {
+    "video_id": "bili_BV19m4y1H72u",
+    "platform": "bilibili",
+    "platform_id": "BV19m4y1H72u",
+    "url": "https://www.bilibili.com/video/BV19m4y1H72u/",
+    "title": "Snapgene软件破解版安装包及安装教程。",
+    "channel": "甜瓜师兄",
+    "duration_s": 224.9,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      18.0,
+      125.9,
+      206.9
+    ],
+    "ocr_excerpt": [
+      "t=18.0s: SnapGene 4.1.8Win | G | 序 | 查看 | SnapGene 4.1.8Win | L1.8Win 中累 | 主文件爽 | 名称",
+      "t=125.9s: 口 | Vod yce ikepettE mys3? | 3nsc Gcnc .ex:* is eshe alree Cy patched or is of different version. | 查看 | WARNING: If it is a different version, the patch might render | the fie unusable. | ene | 在 SnapGene 中强累",
+      "t=206.9s: Seplae | UR9 | 054 | New DNAFle | 口 | Creste the follering sequenee: | EN | Eielile"
+    ]
+  },
+  "inputs": {
+    "alignment_metrics_raw.csv": "Sequence,Alignment_Score,Length_bp,GC_pct,QC_Status\nSnapGene_41.8Win,0.837,2059,44.6,pass\nNoise72,0,0,0,0\n1个项目,0.677,453,44.0,pass\n1个项目,0.677,453,44.0,pass\n4.1.8Win_中8R,0.914,2396,48.5,pass\nDocking,0.572,1028,55.4,pass\nL1.8Win_中累,0.766,1381,54.8,pass\n",
+    "sequences.fasta": ">seq_749 target_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDA\n>seq_750 reference_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDG\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/alignment_metrics.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sequence,Alignment_Score,Length_bp,GC_pct,QC_Status",
+        "1个项目,0.677,453,44.0,pass",
+        "4.1.8Win_中8R,0.914,2396,48.5,pass",
+        "Docking,0.572,1028,55.4,pass",
+        "L1.8Win_中累,0.766,1381,54.8,pass",
+        "SnapGene_41.8Win,0.837,2059,44.6,pass"
+      ],
+      "must_contain": [
+        "Sequence",
+        "Alignment_Score",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "1个项目",
+        "4.1.8Win_中8R",
+        "Docking"
+      ],
+      "min_rows": 5,
+      "required_columns": [
+        "Sequence",
+        "Alignment_Score",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Sequences": [
+          [
+            "Sequence",
+            "Alignment_Score",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "1个项目",
+            "0.677",
+            "453",
+            "44.0",
+            "pass"
+          ],
+          [
+            "4.1.8Win_中8R",
+            "0.914",
+            "2396",
+            "48.5",
+            "pass"
+          ],
+          [
+            "Docking",
+            "0.572",
+            "1028",
+            "55.4",
+            "pass"
+          ],
+          [
+            "L1.8Win_中累",
+            "0.766",
+            "1381",
+            "54.8",
+            "pass"
+          ],
+          [
+            "SnapGene_41.8Win",
+            "0.837",
+            "2059",
+            "44.6",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "Sequences",
+      "chart": true,
+      "must_contain": [
+        "Sequence",
+        "Alignment_Score",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "1个项目",
+        "4.1.8Win_中8R",
+        "Docking"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "NCBI/BLAST+MEGA 序列检查与导出｜Snapgene软件破解版安装包及安装教程。",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的序列导入、比对与进化树/载体查看操作，汇总序列长度、GC 与评分结果。 视频主题：Snapgene软件破解版安装包及安装教程。。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/alignment_metrics_raw.csv`，核对表头（Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sequence` 升序整理。",
+              "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频 OCR 关键界面/字段：`辣序 / 4.1.8Win_中8R / R_ActivationCrack / SnapGene_4.1.8Win / 查看`定位视频中演示的菜单、面板或按钮。",
+              "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+              "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+              "构建或显示系统发育树/比对视图，调整分支/标签并记录 bootstrap 或相似度。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/alignment_metrics.csv`（CSV，列顺序为 Sequence, Alignment_Score, Length_bp, GC_pct, QC_Status，至少 5 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Sequences`，放入清洗后的表格并插入一张柱状图。",
+              "在 LibreOffice Writer 中撰写含 Objective、Methods、Results、Conclusions 四节、结果表和来源视频说明的英文报告 `/home/cua/out/analysis_report.odt`。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：1个项目 / SnapGene_41.8Win / Alignment_Score / Length_bp / 4.1.8Win_中8R。",
+              "创建 JSON 审计文件 `/home/cua/out/qc_audit.json`，记录清洗后行数 5、原始 Noise 行 `Noise` 已删除、来源视频 ID `bili_BV19m4y1H72u` 和关键字段。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "1个项目; SnapGene_41.8Win; Alignment_Score; Length_bp; 4.1.8Win_中8R"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sequence",
+            "Alignment_Score",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "1个项目",
+            "0.677",
+            "453",
+            "44.0",
+            "pass"
+          ],
+          [
+            "4.1.8Win_中8R",
+            "0.914",
+            "2396",
+            "48.5",
+            "pass"
+          ],
+          [
+            "Docking",
+            "0.572",
+            "1028",
+            "55.4",
+            "pass"
+          ],
+          [
+            "L1.8Win_中累",
+            "0.766",
+            "1381",
+            "54.8",
+            "pass"
+          ],
+          [
+            "SnapGene_41.8Win",
+            "0.837",
+            "2059",
+            "44.6",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "1个项目",
+        "SnapGene_41.8Win",
+        "Alignment_Score",
+        "Length_bp",
+        "4.1.8Win_中8R"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "NCBI/BLAST+MEGA 序列检查与导出｜Snapgene软件破解版安装包及安装教程。",
+      "labels": [
+        "1个项目",
+        "SnapGene_41.8Win",
+        "Alignment_Score",
+        "Length_bp",
+        "4.1.8Win_中8R"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    },
+    {
+      "path": "/home/cua/out/qc_audit.json",
+      "kind": "json",
+      "weight": 1.0,
+      "lines": [
+        "{\"cleaned_rows\": 5, \"removed_noise\": \"Noise\", \"source_video\": \"bili_BV19m4y1H72u\", \"fields\": [\"Sequence\", \"Alignment_Score\", \"Length_bp\"], \"status\": \"complete\"}"
+      ],
+      "must_contain": [
+        "Alignment_Score",
+        "Length_bp"
+      ]
+    }
+  ],
+  "must_contain": [
+    "1个项目",
+    "SnapGene_41.8Win",
+    "Alignment_Score",
+    "Length_bp",
+    "4.1.8Win_中8R"
+  ],
+  "evidence": {
+    "timestamps": [
+      18.0,
+      125.9,
+      206.9
+    ],
+    "ocr_excerpt": [
+      "t=18.0s: SnapGene 4.1.8Win | G | 序 | 查看 | SnapGene 4.1.8Win | L1.8Win 中累 | 主文件爽 | 名称",
+      "t=125.9s: 口 | Vod yce ikepettE mys3? | 3nsc Gcnc .ex:* is eshe alree Cy patched or is of different version. | 查看 | WARNING: If it is a different version, the patch might render | the fie unusable. | ene | 在 SnapGene 中强累",
+      "t=206.9s: Seplae | UR9 | 054 | New DNAFle | 口 | Creste the follering sequenee: | EN | Eielile"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV19m4y1H72u",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV19m4y1H72u/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV19m4y1H72u.json"
+  }
+}

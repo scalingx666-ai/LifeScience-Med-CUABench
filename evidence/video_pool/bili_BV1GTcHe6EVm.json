@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1GTcHe6EVm",
+ "platform": "bilibili",
+ "platform_id": "BV1GTcHe6EVm",
+ "source_url": "https://www.bilibili.com/video/BV1GTcHe6EVm/",
+ "title": "手把手病理组学_病理组学特征提取软件",
+ "channel": "医影智慧谷",
+ "language": "zh",
+ "duration_s": 880.0,
+ "query": "QuPath 病理 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:42+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "手把手病理组学_病理组学特征提取软件",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "手把手病理组学_病理组学特征提取软件",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 396.0,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "手把手病理组学_病理组学特征提取软件 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 879.0,
+   "frac": 0.9,
+   "lines": [
+    "手把手病理组学_病理组学特征提取软件 操作步骤",
+    "手把手病理组学_病理组学特征提取软件 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

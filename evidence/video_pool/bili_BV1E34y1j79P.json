@@ -1,0 +1,51 @@
+{
+ "video_id": "bili_BV1E34y1j79P",
+ "platform": "bilibili",
+ "platform_id": "BV1E34y1j79P",
+ "source_url": "https://www.bilibili.com/video/BV1E34y1j79P/",
+ "title": "PyMOL蛋白质绘图教程 - 从零开始的PyMOL教程",
+ "channel": "AIDDPro",
+ "language": "zh",
+ "duration_s": 287.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:45+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "CADD交流QQ群：995026789\n\n『从零开始的PyMOL教程』系列视频：\n第1期 PyMOL开源版安装 BV1d34y1h7Fv\n第2期 PyMOL 界面与基础操作介绍 BV1E34y1j79P\n第3期 一键绘图插件 PyMOL ShortCuts BV13L4y1T7ku\n\nPyMOL是十分优秀的蛋白质结构绘图软件，是生物信息学与CADD等领域常用科研软件之一。本期视频将带领大家认识PyMol软件的操作界面，熟悉软件的基础操作与使用方法。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "PyMOL蛋白质绘图教程 - 从零开始的PyMOL教程",
+    "CADD交流QQ群：995026789"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 129.2,
+   "frac": 0.45,
+   "lines": [
+    "『从零开始的PyMOL教程』系列视频：",
+    "第1期 PyMOL开源版安装 BV1d34y1h7Fv",
+    "第2期 PyMOL 界面与基础操作介绍 BV1E34y1j79P"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 286.0,
+   "frac": 0.9,
+   "lines": [
+    "第3期 一键绘图插件 PyMOL ShortCuts BV13L4y1T7ku",
+    "PyMOL是十分优秀的蛋白质结构绘图软件，是生物信息学与CADD等领域常用科研软件之一",
+    "本期视频将带领大家认识PyMol软件的操作界面，熟悉软件的基础操作与使用方法"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

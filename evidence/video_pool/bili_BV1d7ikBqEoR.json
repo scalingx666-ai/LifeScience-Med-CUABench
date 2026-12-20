@@ -1,0 +1,71 @@
+{
+ "video_id": "bili_BV1d7ikBqEoR",
+ "platform": "bilibili",
+ "platform_id": "BV1d7ikBqEoR",
+ "source_url": "https://www.bilibili.com/video/BV1d7ikBqEoR/",
+ "title": "Zotero文献管理教程",
+ "channel": "天边的离人",
+ "language": "zh",
+ "duration_s": 1122.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "各位B站的小伙伴大家好，我是天边的离人。本期视频向大家分享一下如何使用 Zotero 对参考文献进行高效管理，并在论文中一键插入引用和参考文献列表。\n \n我之所以选择 Zotero，是因为它免费、开源、功能强大。相比市面上其他商业文献管理软件，Zotero 不仅完全免费，而且因为是开源项目，全球开发者不断为它贡献新功能和适配脚本，尤其对中文用户越来越友好。\n那我们就开始吧！\n\n主要内容：\n\n- 引言：为什么选择 Zotero？\n关键词：Zotero、免费开源、中文友好、文献管理\n\n- 安装与基础设置\n关键词：安装 Zotero、Zotero Connector、浏览器插件、界面介绍\n\n- 文献导入：网页抓取与 PDF 关联\n关键词：网页抓取、Zotero 图标识别、自动导入、PDF 下载、手动关联\n\n- 在 Word 中插入引用与参考文献\n关键词：Word 插件、插入引文、参考文献列表、多重引用、经典视图\n\n- 引文格式管理（含中文国标 GB/T 7714）\n关键词：引用样式、GB/T 7714、中文期刊、样式安装、格式切换\n\n- Translator 脚本更新（中英文支持）\n关键词：Translator、脚本更新、GitHub、translators_CN、知网万方支持\n\n- 高效组织文献：分类、去重与字段管理\n关键词：分类文件夹、重复检测、手动添加、作者格式、列显示设置\n\n- 特殊格式处理（斜体、下标等）\n关键词：HTML 标签、斜体、下标、标题格式、自动渲染\n\n- 智能语言识别：“et al.” vs “等”\n关键词：语言字段、自动切换、批量脚本、JavaScript、en/zh\n\n软件和插件下载地址：https://www.zotero.org/download/\nZotero translator：https://github.com/zotero/translators\nTranslator_CN：https://github.com/l0o0/translators_CN\nZotero中文社区样式下载：https://zotero-chinese.github.io/styles/\n语言字段修改：https://github.com/sch401/code/blob/main/zotero_language_modification",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Zotero文献管理教程",
+    "各位B站的小伙伴大家好，我是天边的离人",
+    "本期视频向大家分享一下如何使用 Zotero 对参考文献进行高效管理，并在论文中一键插入引用和参考文献列表",
+    "我之所以选择 Zotero，是因为它免费、开源、功能强大",
+    "那我们就开始吧！",
+    "主要内容：",
+    "引言：为什么选择 Zotero？",
+    "关键词：Zotero、免费开源、中文友好、文献管理",
+    "安装与基础设置"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 504.9,
+   "frac": 0.45,
+   "lines": [
+    "关键词：安装 Zotero、Zotero Connector、浏览器插件、界面介绍",
+    "文献导入：网页抓取与 PDF 关联",
+    "关键词：网页抓取、Zotero 图标识别、自动导入、PDF 下载、手动关联",
+    "在 Word 中插入引用与参考文献",
+    "关键词：Word 插件、插入引文、参考文献列表、多重引用、经典视图",
+    "引文格式管理（含中文国标 GB/T 7714）",
+    "关键词：引用样式、GB/T 7714、中文期刊、样式安装、格式切换",
+    "Translator 脚本更新（中英文支持）",
+    "关键词：Translator、脚本更新、GitHub、translators_CN、知网万方支持"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1121.0,
+   "frac": 0.9,
+   "lines": [
+    "高效组织文献：分类、去重与字段管理",
+    "关键词：分类文件夹、重复检测、手动添加、作者格式、列显示设置",
+    "特殊格式处理（斜体、下标等）",
+    "关键词：HTML 标签、斜体、下标、标题格式、自动渲染",
+    "智能语言识别：“et al.” vs “等”",
+    "关键词：语言字段、自动切换、批量脚本、JavaScript、en/zh",
+    "软件和插件下载地址：https://www.zotero.org/download",
+    "Zotero translator：https://github.com/zotero/translators",
+    "Translator_CN：https://github.com/l0o0/translators_CN",
+    "Zotero中文社区样式下载：https://zotero-chinese.github.io/styles"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

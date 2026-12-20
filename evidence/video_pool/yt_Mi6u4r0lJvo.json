@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_Mi6u4r0lJvo",
+ "platform": "youtube",
+ "platform_id": "Mi6u4r0lJvo",
+ "source_url": "https://www.youtube.com/watch?v=Mi6u4r0lJvo",
+ "title": "3 minute GSEA tutorial in R | RNAseq tutorials",
+ "channel": "Sanbomics",
+ "language": "en",
+ "duration_s": 185.0,
+ "query": "GSEA tutorial gene set enrichment",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:36:14+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "3 minute GSEA tutorial in R | RNAseq tutorials",
+    "Channel: Sanbomics",
+    "Search query: GSEA tutorial gene set enrichment",
+    "Software family: omics",
+    "Language: en",
+    "3 minute GSEA tutorial in R",
+    "RNAseq tutorials"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 83.2,
+   "frac": 0.45,
+   "lines": [
+    "3 minute GSEA tutorial in R | RNAseq tutorials",
+    "Channel: Sanbomics",
+    "Search query: GSEA tutorial gene set enrichment",
+    "Software family: omics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 184.0,
+   "frac": 0.9,
+   "lines": [
+    "3 minute GSEA tutorial in R | RNAseq tutorials",
+    "Channel: Sanbomics",
+    "Search query: GSEA tutorial gene set enrichment",
+    "Software family: omics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

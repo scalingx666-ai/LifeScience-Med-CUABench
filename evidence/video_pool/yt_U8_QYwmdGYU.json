@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_U8_QYwmdGYU",
+ "platform": "youtube",
+ "platform_id": "U8_QYwmdGYU",
+ "source_url": "https://www.youtube.com/watch?v=U8_QYwmdGYU",
+ "title": "Using the in-Silico PCR (isPCR) tool in the UCSC Genome Browser",
+ "channel": "UCSC Genome Browser",
+ "language": "en",
+ "duration_s": 482.0,
+ "query": "UCSC Genome Browser tutorial",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:53+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Using the in-Silico PCR (isPCR) tool in the UCSC Genome Browser",
+    "Channel: UCSC Genome Browser",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics",
+    "Language: en",
+    "Using the in",
+    "Silico PCR (isPCR) tool in the UCSC Genome Browser"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 216.9,
+   "frac": 0.45,
+   "lines": [
+    "Using the in-Silico PCR (isPCR) tool in the UCSC Genome Browser",
+    "Channel: UCSC Genome Browser",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 481.0,
+   "frac": 0.9,
+   "lines": [
+    "Using the in-Silico PCR (isPCR) tool in the UCSC Genome Browser",
+    "Channel: UCSC Genome Browser",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

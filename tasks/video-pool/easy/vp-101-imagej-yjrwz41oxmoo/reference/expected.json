@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-101-imagej-yjrwz41oxmoo",
+  "title": "ImageJ 图像分割与 ROI 定量测量｜FIJI (ImageJ): Morphol",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「FIJI (ImageJ): Morphology & Network Analysis of Mitochondria」（https://www.youtube.com/watch?v=jrwZ41oXmOo，作者/频道：Johanna M. Dela Cruz，时长约 644.7s，证据类型：frame_ocr，证据时间点：64.5, 374.0, 580.3s）。\n任务目标：在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：FIJI (ImageJ): Morphology & Network Analysis of Mitochondria。\n输入位于 /home/cua/data/：\n- `/home/cua/data/imagej_roi_summary_raw.csv`: 表格（5 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（5 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`PyerCe / A只 / 1.5x_Java_1.8.0_265_64 / The_first_step_of / MITOCHONDRIA`定位视频中演示的菜单、面板或按钮。\n3. 打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。\n4. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n5. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/imagej_roi_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：30Mita_RON / ANALIZER / ROI_Count / Area_um2。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/imagej_roi_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：30Mita_RON、ANALIZER、ROI_Count、Area_um2。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：FIJI (ImageJ): Morphology & Network Analysis of Mitochondria。",
+  "steps": [
+    "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`PyerCe / A只 / 1.5x_Java_1.8.0_265_64 / The_first_step_of / MITOCHONDRIA`定位视频中演示的菜单、面板或按钮。",
+    "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/imagej_roi_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：30Mita_RON / ANALIZER / ROI_Count / Area_um2。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "yt_jrwZ41oXmOo",
+    "platform": "youtube",
+    "platform_id": "jrwZ41oXmOo",
+    "url": "https://www.youtube.com/watch?v=jrwZ41oXmOo",
+    "title": "FIJI (ImageJ): Morphology & Network Analysis of Mitochondria",
+    "channel": "Johanna M. Dela Cruz",
+    "duration_s": 644.7,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      64.5,
+      374.0,
+      580.3
+    ],
+    "ocr_excerpt": [
+      "t=64.5s: Process Analyze Pugins Window | .+A只 | 2.9:0/1.5x Java 1.8.0_265 64-bi | The first step of | MITOCHONDRIA | ANALIZER | mitochondrial | 2D-C",
+      "t=374.0s: FieEotlnagoProcessAealyzePuginsWindow | QOGOA+A | sJ5）1mage/2.90/1.5xJava1.8.0_26564-0g | M9 (Ch/) 47.42v47 62 miorons (512x512) 8bt 2MD | AAUTOCHONDRIA | PyerCe | Fle Edt Fon | NALIZER",
+      "t=580.3s: Eot | nage Process Aeayze Pugins | A | Run | '2D | MITOCHONDRIA | (or3D) Batch | ANALLZER"
+    ]
+  },
+  "inputs": {
+    "imagej_roi_summary_raw.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\nNoise53,0,0,0,0\n30Mita_RON,117,421.8,69.0,pass\n30Mita_RON,117,421.8,69.0,pass\nAAUTOCHONDRIA,213,384.2,160.7,pass\nANALIZER,61,589.1,175.4,pass\n",
+    "image_metadata.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\nANALIZER,61,589.1,175.4,pass\nNoise17,0,0,0,0\n30Mita_RON,117,421.8,69.0,pass\n30Mita_RON,117,421.8,69.0,pass\nAAUTOCHONDRIA,213,384.2,160.7,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/imagej_roi_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status",
+        "30Mita_RON,117,421.8,69.0,pass",
+        "AAUTOCHONDRIA,213,384.2,160.7,pass",
+        "ANALIZER,61,589.1,175.4,pass"
+      ],
+      "must_contain": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2",
+        "Mean_Intensity",
+        "QC_Status",
+        "30Mita_RON",
+        "AAUTOCHONDRIA",
+        "ANALIZER"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "ImageJ 图像分割与 ROI 定量测量｜FIJI (ImageJ): Morphol",
+        "sections": [
+          [
+            "Objective",
+            [
+              "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：FIJI (ImageJ): Morphology & Network Analysis of Mitochondria。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`PyerCe / A只 / 1.5x_Java_1.8.0_265_64 / The_first_step_of / MITOCHONDRIA`定位视频中演示的菜单、面板或按钮。",
+              "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/imagej_roi_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：30Mita_RON / ANALIZER / ROI_Count / Area_um2。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "30Mita_RON; ANALIZER; ROI_Count; Area_um2"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sample",
+            "ROI_Count",
+            "Area_um2",
+            "Mean_Intensity",
+            "QC_Status"
+          ],
+          [
+            "30Mita_RON",
+            "117",
+            "421.8",
+            "69.0",
+            "pass"
+          ],
+          [
+            "AAUTOCHONDRIA",
+            "213",
+            "384.2",
+            "160.7",
+            "pass"
+          ],
+          [
+            "ANALIZER",
+            "61",
+            "589.1",
+            "175.4",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "30Mita_RON",
+        "ANALIZER",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "ImageJ 图像分割与 ROI 定量测量｜FIJI (ImageJ): Morphol",
+      "labels": [
+        "30Mita_RON",
+        "ANALIZER",
+        "ROI_Count",
+        "Area_um2"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "30Mita_RON",
+    "ANALIZER",
+    "ROI_Count",
+    "Area_um2"
+  ],
+  "evidence": {
+    "timestamps": [
+      64.5,
+      374.0,
+      580.3
+    ],
+    "ocr_excerpt": [
+      "t=64.5s: Process Analyze Pugins Window | .+A只 | 2.9:0/1.5x Java 1.8.0_265 64-bi | The first step of | MITOCHONDRIA | ANALIZER | mitochondrial | 2D-C",
+      "t=374.0s: FieEotlnagoProcessAealyzePuginsWindow | QOGOA+A | sJ5）1mage/2.90/1.5xJava1.8.0_26564-0g | M9 (Ch/) 47.42v47 62 miorons (512x512) 8bt 2MD | AAUTOCHONDRIA | PyerCe | Fle Edt Fon | NALIZER",
+      "t=580.3s: Eot | nage Process Aeayze Pugins | A | Run | '2D | MITOCHONDRIA | (or3D) Batch | ANALLZER"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_jrwZ41oXmOo",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=jrwZ41oXmOo",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_jrwZ41oXmOo.json"
+  }
+}

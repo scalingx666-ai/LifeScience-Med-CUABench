@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_ZJaD_6C5nkQ",
+ "platform": "youtube",
+ "platform_id": "ZJaD_6C5nkQ",
+ "source_url": "https://www.youtube.com/watch?v=ZJaD_6C5nkQ",
+ "title": "Quantification of western blot using imageJ for beginners | western blot quantification | imagej |",
+ "channel": "Biology Lectures",
+ "language": "en",
+ "duration_s": 831.0,
+ "query": "ImageJ western blot densitometry tutorial",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:32:50+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Quantification of western blot using imageJ for beginners | western blot quantification | imagej |",
+    "Channel: Biology Lectures",
+    "Search query: ImageJ western blot densitometry tutorial",
+    "Software family: imagej",
+    "Language: en",
+    "Quantification of western blot using imageJ for beginners",
+    "western blot quantification",
+    "imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 373.9,
+   "frac": 0.45,
+   "lines": [
+    "Quantification of western blot using imageJ for beginners | western blot quantification | imagej |",
+    "Channel: Biology Lectures",
+    "Search query: ImageJ western blot densitometry tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 830.0,
+   "frac": 0.9,
+   "lines": [
+    "Quantification of western blot using imageJ for beginners | western blot quantification | imagej |",
+    "Channel: Biology Lectures",
+    "Search query: ImageJ western blot densitometry tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

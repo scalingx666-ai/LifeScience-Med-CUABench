@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_AHJPd2fi6MQ",
+ "platform": "youtube",
+ "platform_id": "AHJPd2fi6MQ",
+ "source_url": "https://www.youtube.com/watch?v=AHJPd2fi6MQ",
+ "title": "Descriptive Statistical Analysis Tutorial with JASP",
+ "channel": "Semesta Psikometrika",
+ "language": "en",
+ "duration_s": 336.0,
+ "query": "JASP tutorial statistics",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:37:49+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Descriptive Statistical Analysis Tutorial with JASP",
+    "Channel: Semesta Psikometrika",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 151.2,
+   "frac": 0.45,
+   "lines": [
+    "Descriptive Statistical Analysis Tutorial with JASP",
+    "Channel: Semesta Psikometrika",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 335.0,
+   "frac": 0.9,
+   "lines": [
+    "Descriptive Statistical Analysis Tutorial with JASP",
+    "Channel: Semesta Psikometrika",
+    "Search query: JASP tutorial statistics",
+    "Software family: statistics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,713 @@
+{
+ "video_id": "bili_BV1tZ4y137VB",
+ "platform": "bilibili",
+ "platform_id": "BV1tZ4y137VB",
+ "source_url": "https://www.bilibili.com/video/BV1tZ4y137VB/",
+ "title": "Pymol - 分析蛋白-蛋白相互作用界面",
+ "channel": "",
+ "language": "zh",
+ "duration_s": 787.7,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T01:22:24+0800",
+ "frames": [
+  {
+   "t": 63.0,
+   "frac": 0.08,
+   "lines": [
+    "PyMOLWiki",
+    "InterfaceResidues",
+    "Contents[hide]",
+    "1Overview",
+    "2Usage",
+    "3Examples",
+    "3.1 Simple Example",
+    "3.2More ComplexExample",
+    "4TheCode",
+    "Overview",
+    "The red residues were detected as being in the",
+    "This script finds interface residues between two proteins or chains,using the following concept.First, we",
+    "interface of the two proteins. This is PDB 1H4G from",
+    "the Example below.",
+    "take the area of the complex. Then, we split the complex into two pieces, one for each chain. Next, we",
+    "calculate the chain-only surface area.Lastly.we take the difference between the comeplex-based areas",
+    "Usage",
+    "interfaceResidue complexNamel,CA=fir",
+    "tChainName[,cB=secondChainName[,cutoff=dAsaCutoff[,",
+    "selName=selectionNameToReturn",
+    "EOT"
+   ],
+   "boxes": [
+    [
+     374,
+     10,
+     516,
+     48,
+     1.0
+    ],
+    [
+     15,
+     52,
+     216,
+     77,
+     1.0
+    ],
+    [
+     62,
+     101,
+     148,
+     121,
+     0.98
+    ],
+    [
+     18,
+     123,
+     86,
+     141,
+     0.99
+    ],
+    [
+     18,
+     142,
+     71,
+     161,
+     0.99
+    ],
+    [
+     18,
+     161,
+     88,
+     180,
+     0.98
+    ],
+    [
+     43,
+     181,
+     153,
+     197,
+     0.95
+    ],
+    [
+     42,
+     198,
+     192,
+     217,
+     0.97
+    ],
+    [
+     19,
+     219,
+     88,
+     236,
+     0.98
+    ],
+    [
+     14,
+     271,
+     108,
+     294,
+     0.99
+    ],
+    [
+     621,
+     286,
+     849,
+     300,
+     0.96
+    ],
+    [
+     13,
+     305,
+     580,
+     322,
+     0.96
+    ],
+    [
+     621,
+     300,
+     876,
+     316,
+     0.95
+    ],
+    [
+     621,
+     316,
+     717,
+     329,
+     0.98
+    ],
+    [
+     13,
+     326,
+     569,
+     342,
+     0.98
+    ],
+    [
+     14,
+     344,
+     577,
+     361,
+     0.96
+    ],
+    [
+     11,
+     404,
+     79,
+     434,
+     1.0
+    ],
+    [
+     29,
+     454,
+     333,
+     474,
+     0.95
+    ],
+    [
+     335,
+     455,
+     768,
+     471,
+     0.96
+    ],
+    [
+     32,
+     472,
+     273,
+     488,
+     0.93
+    ],
+    [
+     414,
+     470,
+     434,
+     480,
+     0.83
+    ]
+   ]
+  },
+  {
+   "t": 157.5,
+   "frac": 0.2,
+   "lines": [
+    "08d-0et401:",
+    "oetctse",
+    "17",
+    "VDX ETS SLE OING POTIX",
+    "ickCeseectRockCe View",
+    "MCea",
+    "O"
+   ],
+   "boxes": [
+    [
+     53,
+     56,
+     93,
+     63,
+     0.52
+    ],
+    [
+     92,
+     56,
+     123,
+     63,
+     0.71
+    ],
+    [
+     125,
+     56,
+     141,
+     61,
+     0.51
+    ],
+    [
+     169,
+     47,
+     283,
+     56,
+     0.55
+    ],
+    [
+     773,
+     52,
+     877,
+     63,
+     0.75
+    ],
+    [
+     837,
+     63,
+     876,
+     72,
+     0.83
+    ],
+    [
+     346,
+     217,
+     378,
+     249,
+     0.6
+    ]
+   ]
+  },
+  {
+   "t": 252.1,
+   "frac": 0.32,
+   "lines": [
+    "Fle Eot Buld Movie Dplay",
+    "LaecstimLaa DetailiDetectedmCIF",
+    "Cod:loosed n*Lhg.",
+    "RL[sterfaciunidve IhMg. cain A, chain",
+    "n0v Ln /ome/]iany",
+    "Denktopvpyeol_unterface",
+    "ickCeselectRockCetView",
+    "SopPlayMCer"
+   ],
+   "boxes": [
+    [
+     16,
+     30,
+     132,
+     41,
+     0.75
+    ],
+    [
+     19,
+     39,
+     144,
+     50,
+     0.59
+    ],
+    [
+     21,
+     46,
+     108,
+     57,
+     0.51
+    ],
+    [
+     24,
+     60,
+     174,
+     72,
+     0.72
+    ],
+    [
+     31,
+     54,
+     96,
+     64,
+     0.63
+    ],
+    [
+     99,
+     52,
+     180,
+     63,
+     0.78
+    ],
+    [
+     773,
+     52,
+     878,
+     63,
+     0.79
+    ],
+    [
+     785,
+     63,
+     877,
+     74,
+     0.63
+    ]
+   ]
+  },
+  {
+   "t": 346.6,
+   "frac": 0.44,
+   "lines": [
+    "RoLsisterfacehesise",
+    "Ig.",
+    "thaiA A,",
+    "cheis I",
+    "pickOeelectRockCet View",
+    "ayMCe",
+    "TAB:",
+    "Cetthelist fag",
+    "PyMOL color7",
+    "Read tDhe onlne elgfora com",
+    "PyMOLshelpcolor",
+    "uodwithNp\":",
+    "yeTA）(wil wtocmpleteelo）)"
+   ],
+   "boxes": [
+    [
+     23,
+     41,
+     93,
+     48,
+     0.72
+    ],
+    [
+     92,
+     40,
+     112,
+     50,
+     0.6
+    ],
+    [
+     113,
+     49,
+     143,
+     56,
+     0.58
+    ],
+    [
+     144,
+     41,
+     169,
+     49,
+     0.7
+    ],
+    [
+     770,
+     52,
+     879,
+     63,
+     0.8
+    ],
+    [
+     801,
+     63,
+     877,
+     74,
+     0.75
+    ],
+    [
+     440,
+     111,
+     464,
+     118,
+     0.71
+    ],
+    [
+     332,
+     125,
+     389,
+     135,
+     0.77
+    ],
+    [
+     332,
+     134,
+     383,
+     143,
+     0.85
+    ],
+    [
+     331,
+     148,
+     428,
+     160,
+     0.76
+    ],
+    [
+     332,
+     158,
+     392,
+     168,
+     0.77
+    ],
+    [
+     432,
+     150,
+     486,
+     159,
+     0.63
+    ],
+    [
+     372,
+     180,
+     506,
+     193,
+     0.58
+    ]
+   ]
+  },
+  {
+   "t": 441.1,
+   "frac": 0.56,
+   "lines": [
+    "Scete",
+    "Moune wicard PluginHeg",
+    "Cirterfactlesleaes1*7h)",
+    "”.cef.75，sexeserface_a）",
+    "ZomOrDry",
+    "bg.gset towhine",
+    "pickDeelectRockCet View",
+    "SoayMCle"
+   ],
+   "boxes": [
+    [
+     163,
+     31,
+     188,
+     41,
+     0.81
+    ],
+    [
+     183,
+     30,
+     293,
+     42,
+     0.79
+    ],
+    [
+     25,
+     48,
+     115,
+     57,
+     0.59
+    ],
+    [
+     182,
+     40,
+     322,
+     51,
+     0.55
+    ],
+    [
+     764,
+     41,
+     873,
+     52,
+     0.58
+    ],
+    [
+     46,
+     54,
+     116,
+     65,
+     0.65
+    ],
+    [
+     770,
+     52,
+     879,
+     63,
+     0.78
+    ],
+    [
+     772,
+     63,
+     877,
+     74,
+     0.74
+    ]
+   ]
+  },
+  {
+   "t": 535.6,
+   "frac": 0.68,
+   "lines": [
+    "Scese Mouse Wicard PluginHelp",
+    "OirterfacelesibvesI\"ihg",
+    "cAn't.",
+    "tB+*. S*.",
+    "cveff.75.saae²aterface_°)",
+    "etting",
+    "21x.9) 145 (4/°6",
+    "cveff.73,sekase*aerface_ac°)",
+    "pickDeselectRockCe View",
+    "soep",
+    "Hey",
+    "MClea"
+   ],
+   "boxes": [
+    [
+     162,
+     30,
+     293,
+     42,
+     0.74
+    ],
+    [
+     27,
+     47,
+     115,
+     56,
+     0.66
+    ],
+    [
+     125,
+     42,
+     145,
+     49,
+     0.59
+    ],
+    [
+     163,
+     49,
+     200,
+     56,
+     0.58
+    ],
+    [
+     196,
+     40,
+     322,
+     51,
+     0.55
+    ],
+    [
+     22,
+     54,
+     46,
+     63,
+     0.65
+    ],
+    [
+     48,
+     54,
+     116,
+     65,
+     0.59
+    ],
+    [
+     196,
+     46,
+     322,
+     57,
+     0.59
+    ],
+    [
+     773,
+     52,
+     878,
+     63,
+     0.73
+    ],
+    [
+     787,
+     65,
+     804,
+     72,
+     0.52
+    ],
+    [
+     807,
+     65,
+     827,
+     72,
+     0.67
+    ],
+    [
+     837,
+     63,
+     876,
+     73,
+     0.85
+    ]
+   ]
+  },
+  {
+   "t": 630.1,
+   "frac": 0.8,
+   "lines": [
+    "FleEot Bold Movie Dioplay Settling Scene",
+    "PUZM",
+    "Heig",
+    "Tey（t50ed0t4r_y9a/9500/9/95/1/51",
+    "ickDeselectRockCetView",
+    "ey",
+    "MClea"
+   ],
+   "boxes": [
+    [
+     16,
+     30,
+     187,
+     41,
+     0.72
+    ],
+    [
+     219,
+     32,
+     244,
+     39,
+     0.62
+    ],
+    [
+     271,
+     32,
+     290,
+     40,
+     0.61
+    ],
+    [
+     19,
+     45,
+     170,
+     58,
+     0.56
+    ],
+    [
+     773,
+     52,
+     878,
+     63,
+     0.78
+    ],
+    [
+     807,
+     65,
+     827,
+     72,
+     0.89
+    ],
+    [
+     837,
+     63,
+     876,
+     73,
+     0.79
+    ]
+   ]
+  },
+  {
+   "t": 724.7,
+   "frac": 0.92,
+   "lines": [
+    "Heig",
+    "Cetered 1 ebjet.",
+    "pickDeselectRockCet View"
+   ],
+   "boxes": [
+    [
+     274,
+     32,
+     289,
+     40,
+     0.54
+    ],
+    [
+     54,
+     60,
+     115,
+     71,
+     0.62
+    ],
+    [
+     773,
+     52,
+     877,
+     63,
+     0.75
+    ]
+   ]
+  }
+ ],
+ "n_frames": 8
+}

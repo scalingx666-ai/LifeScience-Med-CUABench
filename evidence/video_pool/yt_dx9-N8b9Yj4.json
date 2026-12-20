@@ -1,0 +1,56 @@
+{
+ "video_id": "yt_dx9-N8b9Yj4",
+ "platform": "youtube",
+ "platform_id": "dx9-N8b9Yj4",
+ "source_url": "https://www.youtube.com/watch?v=dx9-N8b9Yj4",
+ "title": "IGV | RNA-Seq Data Advanced | Alternative Splicing, Sashimi Plots",
+ "channel": "IGV",
+ "language": "en",
+ "duration_s": 252.0,
+ "query": "IGV RNA-seq track tutorial",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:41+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "IGV | RNA-Seq Data Advanced | Alternative Splicing, Sashimi Plots",
+    "Channel: IGV",
+    "Search query: IGV RNA-seq track tutorial",
+    "Software family: genomics",
+    "Language: en",
+    "IGV",
+    "RNA",
+    "Seq Data Advanced"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 113.4,
+   "frac": 0.45,
+   "lines": [
+    "Alternative Splicing",
+    "Sashimi Plots"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 251.0,
+   "frac": 0.9,
+   "lines": [
+    "IGV | RNA-Seq Data Advanced | Alternative Splicing, Sashimi Plots",
+    "Channel: IGV",
+    "Search query: IGV RNA-seq track tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

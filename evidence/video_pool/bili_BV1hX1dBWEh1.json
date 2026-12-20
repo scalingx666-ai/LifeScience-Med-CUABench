@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1hX1dBWEh1",
+ "platform": "bilibili",
+ "platform_id": "BV1hX1dBWEh1",
+ "source_url": "https://www.bilibili.com/video/BV1hX1dBWEh1/",
+ "title": "ImageJ测定特定区域荧光强度",
+ "channel": "胖哥儿教你做科研",
+ "language": "zh",
+ "duration_s": 188.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Analysis -> tools -> ROI manager",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ImageJ测定特定区域荧光强度",
+    "Analysis -> tools -> ROI manager"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 84.6,
+   "frac": 0.45,
+   "lines": [
+    "Analysis -> tools -> ROI manager",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 187.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "ImageJ测定特定区域荧光强度 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

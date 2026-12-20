@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-006-cloning-bbv1wygnzaedb",
+  "title": "序列比对、克隆构建与进化分析整理｜【保姆级教程】Snapgene 入门！三期吃",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene」（https://www.bilibili.com/video/BV1WYgNzaEdB/，作者/频道：搬砖小陈聊病毒，时长约 280.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 126.0, 279.0s）。\n任务目标：按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene。\n输入位于 /home/cua/data/：\n- `/home/cua/data/sequence_construct_summary_raw.csv`: 表格（5 行数据；列：Construct, Method, Length_bp, GC_pct, QC_Status）\n- `/home/cua/data/sequences.fasta`: FASTA 序列文件（2 条序列）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。\n2. 启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`MAP / Sequence_切换图谱和序列 / 上方功能区 / 导入_NCBI_序列保存带标注文件 / 三序列编辑小技巧`定位视频中演示的菜单、面板或按钮。\n3. 在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。\n4. 执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。\n5. 在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Snapgene / 附_PDF / Method / Length_bp。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/sequence_construct_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Snapgene、附_PDF、Method、Length_bp。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene。",
+  "steps": [
+    "打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。",
+    "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`MAP / Sequence_切换图谱和序列 / 上方功能区 / 导入_NCBI_序列保存带标注文件 / 三序列编辑小技巧`定位视频中演示的菜单、面板或按钮。",
+    "在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。",
+    "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+    "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Snapgene / 附_PDF / Method / Length_bp。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice",
+  "category": "cloning",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1WYgNzaEdB",
+    "platform": "bilibili",
+    "platform_id": "BV1WYgNzaEdB",
+    "url": "https://www.bilibili.com/video/BV1WYgNzaEdB/",
+    "title": "【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene",
+    "channel": "搬砖小陈聊病毒",
+    "duration_s": 280.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      126.0,
+      279.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene | 大家好～ 今天开始带大家系统学习分子生物学必备软件 Snapgene，分三期从界面到实操，新手也能轻松上手！ | 一、软件版本与初始界面 | 免费版（Viewer）：只能看序列，无设计功能 | 付费版（带版本号）：功能完整，新手选基础版即可 | 初始界面 3 个常用按钮： | 直接输入序列（支持从 addgene 导入载体，自动识别功能元件） | 打开",
+      "t=126.0s: ▪️ 左侧功能区（高频操作）： | 酶切位点：选 Unique/Dual Cutters 找载体酶切位点，Noncutters 查片段不含的酶 | 翻译区：Frame +1 Only 可固定编码框，改氨基酸超方便 | 支持切换氨基酸密码子显示形式 | ▪️ 下方功能区： | MAP/Sequence 切换图谱和序列 | Ctrl+F 搜索：验证引物、靶点匹配度，查酶切位点超高效（举例：验证 TP53 引物、EGFP 抗原序列） | ▪️ 上方功能区：",
+      "t=279.0s: 三、序列编辑小技巧 | 删改、插入碱基直接用键盘操作，Ctrl+Z 多次撤回，新手也不怕出错～ | 如果对你有帮助的话麻烦帮学长点赞，转发，投个币啦！ | 找学长：GENECHEM_H | 【保姆级教程】Snapgene 入门！三期吃透序列操作 | 分子设计不求人 | 附 PDF | 大牛软件 Snapgene 入门"
+    ]
+  },
+  "inputs": {
+    "sequence_construct_summary_raw.csv": "Construct,Method,Length_bp,GC_pct,QC_Status\nNoise38,0,0,0,0\nSnapgene,Gibson,1574,39.4,pass\nSnapgene,Gibson,1574,39.4,pass\n支持切换氨基酸密码子显示形式,GoldenGate,2079,58.4,pass\n附_PDF,BLAST,1929,36.2,review\n",
+    "sequences.fasta": ">seq_300 target_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDA\n>seq_301 reference_sequence\nMKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDG\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/sequence_construct_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Construct,Method,Length_bp,GC_pct,QC_Status",
+        "Snapgene,Gibson,1574,39.4,pass",
+        "支持切换氨基酸密码子显示形式,GoldenGate,2079,58.4,pass",
+        "附_PDF,BLAST,1929,36.2,review"
+      ],
+      "must_contain": [
+        "Construct",
+        "Method",
+        "Length_bp",
+        "GC_pct",
+        "QC_Status",
+        "Snapgene",
+        "Gibson",
+        "支持切换氨基酸密码子显示形式"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Construct",
+        "Method",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "序列比对、克隆构建与进化分析整理｜【保姆级教程】Snapgene 入门！三期吃",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在序列/克隆 GUI 中检查 FASTA、执行比对或克隆模拟，整理序列特征表并输出 ODS、报告和 PNG 图。 视频主题：【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/sequence_construct_summary_raw.csv`，核对表头（Construct, Method, Length_bp, GC_pct, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Construct` 升序整理。",
+              "启动 SnapGene / Benchling / MEGA / BLAST / Jalview + LibreOffice；对照视频标题/简介元数据关键词：`MAP / Sequence_切换图谱和序列 / 上方功能区 / 导入_NCBI_序列保存带标注文件 / 三序列编辑小技巧`定位视频中演示的菜单、面板或按钮。",
+              "在 SnapGene/Benchling/MEGA/Jalview 中导入 /home/cua/data/sequences.fasta 并查看序列名称与长度。",
+              "执行 Alignment（ClustalW/MUSCLE）或 BLAST 搜索，检查保守位点、gap 与匹配区域。",
+              "在克隆编辑器/载体图中定位酶切位点与插入片段，核对构建长度和方向。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/sequence_construct_summary.csv`（CSV，列顺序为 Construct, Method, Length_bp, GC_pct, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/sequence_construct_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：Snapgene / 附_PDF / Method / Length_bp。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Snapgene; 附_PDF; Method; Length_bp"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Construct",
+            "Method",
+            "Length_bp",
+            "GC_pct",
+            "QC_Status"
+          ],
+          [
+            "Snapgene",
+            "Gibson",
+            "1574",
+            "39.4",
+            "pass"
+          ],
+          [
+            "支持切换氨基酸密码子显示形式",
+            "GoldenGate",
+            "2079",
+            "58.4",
+            "pass"
+          ],
+          [
+            "附_PDF",
+            "BLAST",
+            "1929",
+            "36.2",
+            "review"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Snapgene",
+        "附_PDF",
+        "Method",
+        "Length_bp"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "序列比对、克隆构建与进化分析整理｜【保姆级教程】Snapgene 入门！三期吃",
+      "labels": [
+        "Snapgene",
+        "附_PDF",
+        "Method",
+        "Length_bp"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Snapgene",
+    "附_PDF",
+    "Method",
+    "Length_bp"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      126.0,
+      279.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: 【保姆级教程】Snapgene 入门！三期吃透序列操作，分子设计不求人（附 PDF） 大牛软件 Snapgene 入门|Snapgene教程 |Snapgene | 大家好～ 今天开始带大家系统学习分子生物学必备软件 Snapgene，分三期从界面到实操，新手也能轻松上手！ | 一、软件版本与初始界面 | 免费版（Viewer）：只能看序列，无设计功能 | 付费版（带版本号）：功能完整，新手选基础版即可 | 初始界面 3 个常用按钮： | 直接输入序列（支持从 addgene 导入载体，自动识别功能元件） | 打开",
+      "t=126.0s: ▪️ 左侧功能区（高频操作）： | 酶切位点：选 Unique/Dual Cutters 找载体酶切位点，Noncutters 查片段不含的酶 | 翻译区：Frame +1 Only 可固定编码框，改氨基酸超方便 | 支持切换氨基酸密码子显示形式 | ▪️ 下方功能区： | MAP/Sequence 切换图谱和序列 | Ctrl+F 搜索：验证引物、靶点匹配度，查酶切位点超高效（举例：验证 TP53 引物、EGFP 抗原序列） | ▪️ 上方功能区：",
+      "t=279.0s: 三、序列编辑小技巧 | 删改、插入碱基直接用键盘操作，Ctrl+Z 多次撤回，新手也不怕出错～ | 如果对你有帮助的话麻烦帮学长点赞，转发，投个币啦！ | 找学长：GENECHEM_H | 【保姆级教程】Snapgene 入门！三期吃透序列操作 | 分子设计不求人 | 附 PDF | 大牛软件 Snapgene 入门"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1WYgNzaEdB",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1WYgNzaEdB/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1WYgNzaEdB.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1fVLh6ZE5H",
+ "platform": "bilibili",
+ "platform_id": "BV1fVLh6ZE5H",
+ "source_url": "https://www.bilibili.com/video/BV1fVLh6ZE5H/",
+ "title": "Aurally Sound Prism 1.1.01 安装教程&免费下载",
+ "channel": "优音公益",
+ "language": "zh",
+ "duration_s": 164.0,
+ "query": "GraphPad Prism 教程",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:47:26+08:00",
+ "processed_at": "2026-12-21T03:04:49+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "MIDI扒谱插件\n\n下载：https://pan.baidu.com/s/1l8OCLAJv29LZcS18DtZ-BQ?pwd=0013",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Aurally Sound Prism 1.1.01 安装教程&免费下载",
+    "MIDI扒谱插件"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 73.8,
+   "frac": 0.45,
+   "lines": [
+    "MIDI扒谱插件",
+    "下载：https://pan.baidu.com/s/1l8OCLAJv29LZcS18DtZ-BQ?pwd=0013"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 163.0,
+   "frac": 0.9,
+   "lines": [
+    "下载：https://pan.baidu.com/s/1l8OCLAJv29LZcS18DtZ-BQ?pwd=0013",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

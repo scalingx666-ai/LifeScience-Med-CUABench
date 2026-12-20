@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1gq4y1u7YX",
+ "platform": "bilibili",
+ "platform_id": "BV1gq4y1u7YX",
+ "source_url": "https://www.bilibili.com/video/BV1gq4y1u7YX/",
+ "title": "虚拟筛选/批量分子对接Discovery studio使用教程",
+ "channel": "cool土豆蛋",
+ "language": "zh",
+ "duration_s": 2374.0,
+ "query": "PyRx 虚拟筛选 教程",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:47:03+08:00",
+ "processed_at": "2026-12-21T03:04:42+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "在基于结构的虚拟筛选(SBVS)和分子动力学(MD)等计算机方法中，模拟对于分子筛选与识别针对病毒活性位点的抗病毒抑制剂重要。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "虚拟筛选/批量分子对接Discovery studio使用教程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1068.3,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "虚拟筛选/批量分子对接Discovery studio使用教程 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 2373.0,
+   "frac": 0.9,
+   "lines": [
+    "虚拟筛选/批量分子对接Discovery studio使用教程 操作步骤",
+    "虚拟筛选/批量分子对接Discovery studio使用教程 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

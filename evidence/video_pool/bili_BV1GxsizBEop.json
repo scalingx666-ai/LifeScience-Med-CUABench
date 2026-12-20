@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1GxsizBEop",
+ "platform": "bilibili",
+ "platform_id": "BV1GxsizBEop",
+ "source_url": "https://www.bilibili.com/video/BV1GxsizBEop/",
+ "title": "用Alphaphod进行分子对接以及PyMol可视化",
+ "channel": "见贤思齐医学助研",
+ "language": "zh",
+ "duration_s": 891.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:51+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "今日为大家呈上超实用内容：用Alphaphod进行分子对接以及PyMol可视化，从蛋白结构查找下载到应用Alphaphod对接实战，再到对接结果可视化的操作示范，带来保姆级教程，助力大家轻松掌握分子对接软件操作，提升科研作图效率！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "用Alphaphod进行分子对接以及PyMol可视化",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 400.9,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "用Alphaphod进行分子对接以及PyMol可视化 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 890.0,
+   "frac": 0.9,
+   "lines": [
+    "用Alphaphod进行分子对接以及PyMol可视化 操作步骤",
+    "用Alphaphod进行分子对接以及PyMol可视化 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

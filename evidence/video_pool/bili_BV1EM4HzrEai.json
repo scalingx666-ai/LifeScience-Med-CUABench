@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1EM4HzrEai",
+ "platform": "bilibili",
+ "platform_id": "BV1EM4HzrEai",
+ "source_url": "https://www.bilibili.com/video/BV1EM4HzrEai/",
+ "title": "Image J分析多色免疫荧光平均荧光强度比值及批量分析脚本",
+ "channel": "Jingle进哥",
+ "language": "zh",
+ "duration_s": 579.0,
+ "query": "ImageJ 荧光强度 分析 教程",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:23+08:00",
+ "processed_at": "2026-12-21T03:04:47+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "在进行免疫荧光多重荧光分析时，有时候需要分析两个荧光信号的比值。其实单个图片分析的方法很简单，基本逻辑就是通道拆分à分别对两个荧光图进行平均荧光强度分析à计算比值。\n脚本查看：https://www.jingege.wang/2025/10/10/image-j%e6%89%b9%e9%87%8f%e5%88%86%e6%9e%90%e5%a4%9a%e8%89%b2%e5%85%8d%e7%96%ab%e8%8d%a7%e5%85%89%e5%b9%b3%e5%9d%87%e8%8d%a7%e5%85%89%e5%bc%ba%e5%ba%a6%e6%af%94%e5%80%bc/",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Image J分析多色免疫荧光平均荧光强度比值及批量分析脚本",
+    "在进行免疫荧光多重荧光分析时，有时候需要分析两个荧光信号的比值"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 260.6,
+   "frac": 0.45,
+   "lines": [
+    "在进行免疫荧光多重荧光分析时，有时候需要分析两个荧光信号的比值",
+    "其实单个图片分析的方法很简单，基本逻辑就是通道拆分à分别对两个荧光图进行平均荧光强度分析à计算比值"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 578.0,
+   "frac": 0.9,
+   "lines": [
+    "其实单个图片分析的方法很简单，基本逻辑就是通道拆分à分别对两个荧光图进行平均荧光强度分析à计算比值",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

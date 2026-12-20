@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1PK411s7UA",
+ "platform": "bilibili",
+ "platform_id": "BV1PK411s7UA",
+ "source_url": "https://www.bilibili.com/video/BV1PK411s7UA/",
+ "title": "病理学切片开源处理软件QuPath官方教程 6 - The Object hierarchy",
+ "channel": "Noalibis",
+ "language": "zh",
+ "duration_s": 188.0,
+ "query": "QuPath 病理 教程",
+ "software": "pathology",
+ "harvested_at": "2026-12-21T00:46:42+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://www.youtube.com/watch?v=EdL-NUKW0AA&list=PL4ta8RxZklWkPB_pwW-ZDVAGPGktAlE5Y&index=6",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "病理学切片开源处理软件QuPath官方教程 6 - The Object hierarchy",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 84.6,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "病理学切片开源处理软件QuPath官方教程 6 - The Object hierarchy 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 187.0,
+   "frac": 0.9,
+   "lines": [
+    "病理学切片开源处理软件QuPath官方教程 6 - The Object hierarchy 操作步骤",
+    "病理学切片开源处理软件QuPath官方教程 6 - The Object hierarchy 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

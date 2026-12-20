@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_dk3ETh8oSX0",
+ "platform": "youtube",
+ "platform_id": "dk3ETh8oSX0",
+ "source_url": "https://www.youtube.com/watch?v=dk3ETh8oSX0",
+ "title": "FIJI (ImageJ): Measuring Colocalization [JACoP BIOP Version]",
+ "channel": "Johanna M. Dela Cruz",
+ "language": "en",
+ "duration_s": 389.0,
+ "query": "ImageJ colocalization analysis tutorial",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:32:44+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "FIJI (ImageJ): Measuring Colocalization [JACoP BIOP Version]",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ colocalization analysis tutorial",
+    "Software family: imagej",
+    "Language: en",
+    "FIJI (ImageJ)",
+    "Measuring Colocalization [JACoP BIOP Version]"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 175.1,
+   "frac": 0.45,
+   "lines": [
+    "FIJI (ImageJ): Measuring Colocalization [JACoP BIOP Version]",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ colocalization analysis tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 388.0,
+   "frac": 0.9,
+   "lines": [
+    "FIJI (ImageJ): Measuring Colocalization [JACoP BIOP Version]",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ colocalization analysis tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

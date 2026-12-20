@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1yS4y1t7y1",
+ "platform": "bilibili",
+ "platform_id": "BV1yS4y1t7y1",
+ "source_url": "https://www.bilibili.com/video/BV1yS4y1t7y1/",
+ "title": "基于AutoDock Vina软件实现分子的半柔性对接教程！",
+ "channel": "科研那点事儿",
+ "language": "zh",
+ "duration_s": 632.0,
+ "query": "AutoDock Vina 教程",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:47:00+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "基于AutoDock Vina软件实现分子的半柔性对接教程！",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 284.4,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "基于AutoDock Vina软件实现分子的半柔性对接教程！ 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 631.0,
+   "frac": 0.9,
+   "lines": [
+    "基于AutoDock Vina软件实现分子的半柔性对接教程！ 操作步骤",
+    "基于AutoDock Vina软件实现分子的半柔性对接教程！ 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

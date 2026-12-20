@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1kf4y117c7",
+ "platform": "bilibili",
+ "platform_id": "BV1kf4y117c7",
+ "source_url": "https://www.bilibili.com/video/BV1kf4y117c7/",
+ "title": "The cBioPortal and OncoKB",
+ "channel": "cbioportal",
+ "language": "zh",
+ "duration_s": 1537.0,
+ "query": "cBioPortal 教程",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:16+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "此视频是来自MSKCC的高建炯博士在美国癌症研究协会(AACR)2020年会上所做的关于cBioPortal和OncoKB的报告。报告的原标题是“The cBioPortal and OncoKB: Making complex cancer genomics data accessible and interpretable”。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "The cBioPortal and OncoKB",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 691.6,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "The cBioPortal and OncoKB 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1536.0,
+   "frac": 0.9,
+   "lines": [
+    "The cBioPortal and OncoKB 操作步骤",
+    "The cBioPortal and OncoKB 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

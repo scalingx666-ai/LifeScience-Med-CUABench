@@ -1,0 +1,51 @@
+{
+ "video_id": "bili_BV1Upbu6JEkM",
+ "platform": "bilibili",
+ "platform_id": "BV1Upbu6JEkM",
+ "source_url": "https://www.bilibili.com/video/BV1Upbu6JEkM/",
+ "title": "05.ASV/OTU网络图绘制（microeco+Gephi）",
+ "channel": "地上飞猪",
+ "language": "zh",
+ "duration_s": 1173.0,
+ "query": "Cytoscape 教程 网络",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:47:20+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "感谢大家观看本期视频，图文版本教程可以在知乎、CSDN与视频标题同名的文章中查看，可能用到的网页：\n工具链接：https://www.biodatatools.cn/\n脚本及示例链接：https://github.com/shueho/BioDataTools/blob/master/Toy/network.zip\nGephi下载链接：https://gephi.org/\nAdobe Illustrator常用操作：BV1ut4y197xg\n\n后续会有更多关于生物信息学分析的逐步教程或代码的分享。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "05.ASV/OTU网络图绘制（microeco+Gephi）",
+    "感谢大家观看本期视频，图文版本教程可以在知乎、CSDN与视频标题同名的文章中查看，可能用到的网页："
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 527.9,
+   "frac": 0.45,
+   "lines": [
+    "工具链接：https://www.biodatatools.cn",
+    "Gephi下载链接：https://gephi.org",
+    "Adobe Illustrator常用操作：BV1ut4y197xg"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1172.0,
+   "frac": 0.9,
+   "lines": [
+    "后续会有更多关于生物信息学分析的逐步教程或代码的分享",
+    "05.ASV/OTU网络图绘制",
+    "microeco+Gephi"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

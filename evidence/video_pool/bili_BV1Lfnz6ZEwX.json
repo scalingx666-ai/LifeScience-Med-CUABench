@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Lfnz6ZEwX",
+ "platform": "bilibili",
+ "platform_id": "BV1Lfnz6ZEwX",
+ "source_url": "https://www.bilibili.com/video/BV1Lfnz6ZEwX/",
+ "title": "PyMOL入门｜蛋白可视化软件的基础使用",
+ "channel": "nomov",
+ "language": "zh",
+ "duration_s": 594.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "包括内容：pymol的基础界面、氢键的显示、同源蛋白对齐、氨基酸突变模拟、模拟静电势、疏水性\n（中秋就录好了，现在才剪，我太懒了）",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "PyMOL入门｜蛋白可视化软件的基础使用",
+    "包括内容：pymol的基础界面、氢键的显示、同源蛋白对齐、氨基酸突变模拟、模拟静电势、疏水性"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 267.3,
+   "frac": 0.45,
+   "lines": [
+    "包括内容：pymol的基础界面、氢键的显示、同源蛋白对齐、氨基酸突变模拟、模拟静电势、疏水性",
+    "（中秋就录好了，现在才剪，我太懒了）"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 593.0,
+   "frac": 0.9,
+   "lines": [
+    "PyMOL入门",
+    "蛋白可视化软件的基础使用"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-041-flow-bbv1tq4y1o7mr",
+  "title": "流式门控策略与群体比例统计｜[菜鸟博士分享]美天旎 MACSQuant",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面」（https://www.bilibili.com/video/BV1tQ4y1o7Mr/，作者/频道：沐研枫语仪器分析学苑，时长约 922.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 414.9, 921.0s）。\n任务目标：按视频演示在流式分析软件中完成散射门、双联体排除与荧光门控，整理群体比例表并输出工作簿、报告和图件。 视频主题：[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面。\n输入位于 /home/cua/data/：\n- `/home/cua/data/flow_gating_summary_raw.csv`: 表格（5 行数据；列：Sample, Gate, Cell_pct, Events, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（5 行数据；列：Sample, Gate, Cell_pct, Events, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/flow_gating_summary_raw.csv`，核对表头（Sample, Gate, Cell_pct, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。\n2. 启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频标题/简介元数据关键词：`中国药科大学流式细胞术培训 / 科研软件教程`定位视频中演示的菜单、面板或按钮。\n3. 导入流式样本，打开 FSC/SSC 散点图并设置淋巴细胞/目标群体的多边形门。\n4. 在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。\n5. 打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/flow_gating_summary.csv`（CSV，列顺序为 Sample, Gate, Cell_pct, Events, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/flow_gating_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FLOW_o7Mr_3 / 科研软件教程 / Gate / Cell_pct / 中国药科大学流式细胞术培训。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/flow_gating_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：FLOW_o7Mr_3、科研软件教程、Gate、Cell_pct、中国药科大学流式细胞术培训。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在流式分析软件中完成散射门、双联体排除与荧光门控，整理群体比例表并输出工作簿、报告和图件。 视频主题：[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面。",
+  "steps": [
+    "打开 `/home/cua/data/flow_gating_summary_raw.csv`，核对表头（Sample, Gate, Cell_pct, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+    "启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频标题/简介元数据关键词：`中国药科大学流式细胞术培训 / 科研软件教程`定位视频中演示的菜单、面板或按钮。",
+    "导入流式样本，打开 FSC/SSC 散点图并设置淋巴细胞/目标群体的多边形门。",
+    "在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。",
+    "打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/flow_gating_summary.csv`（CSV，列顺序为 Sample, Gate, Cell_pct, Events, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/flow_gating_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FLOW_o7Mr_3 / 科研软件教程 / Gate / Cell_pct / 中国药科大学流式细胞术培训。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "FlowJo / 流式分析 GUI + LibreOffice",
+  "category": "flow",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1tQ4y1o7Mr",
+    "platform": "bilibili",
+    "platform_id": "BV1tQ4y1o7Mr",
+    "url": "https://www.bilibili.com/video/BV1tQ4y1o7Mr/",
+    "title": "[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面",
+    "channel": "沐研枫语仪器分析学苑",
+    "duration_s": 922.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      414.9,
+      921.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: [菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面 | 中国药科大学流式细胞术培训",
+      "t=414.9s: 中国药科大学流式细胞术培训 | 科研软件教程",
+      "t=921.0s: 科研软件教程 | [菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面 操作步骤"
+    ]
+  },
+  "inputs": {
+    "flow_gating_summary_raw.csv": "Sample,Gate,Cell_pct,Events,QC_Status\nFLOW_o7Mr_3,60.28,19.0,138,pass\nFLOW_o7Mr_3,60.28,19.0,138,pass\n中国药科大学流式细胞术培训,58.66,60.4,213,pass\n科研软件教程,32.81,40.4,41,pass\nNoise74,0,0,0,0\n",
+    "image_metadata.csv": "Sample,Gate,Cell_pct,Events,QC_Status\n中国药科大学流式细胞术培训,58.66,60.4,213,pass\n科研软件教程,32.81,40.4,41,pass\nNoise16,0,0,0,0\nFLOW_o7Mr_3,60.28,19.0,138,pass\nFLOW_o7Mr_3,60.28,19.0,138,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/flow_gating_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sample,Gate,Cell_pct,Events,QC_Status",
+        "FLOW_o7Mr_3,60.28,19.0,138,pass",
+        "中国药科大学流式细胞术培训,58.66,60.4,213,pass",
+        "科研软件教程,32.81,40.4,41,pass"
+      ],
+      "must_contain": [
+        "Sample",
+        "Gate",
+        "Cell_pct",
+        "Events",
+        "QC_Status",
+        "FLOW_o7Mr_3",
+        "中国药科大学流式细胞术培训",
+        "科研软件教程"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Sample",
+        "Gate",
+        "Cell_pct"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "流式门控策略与群体比例统计｜[菜鸟博士分享]美天旎 MACSQuant",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在流式分析软件中完成散射门、双联体排除与荧光门控，整理群体比例表并输出工作簿、报告和图件。 视频主题：[菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/flow_gating_summary_raw.csv`，核对表头（Sample, Gate, Cell_pct, Events, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+              "启动 FlowJo / 流式分析 GUI + LibreOffice；对照视频标题/简介元数据关键词：`中国药科大学流式细胞术培训 / 科研软件教程`定位视频中演示的菜单、面板或按钮。",
+              "导入流式样本，打开 FSC/SSC 散点图并设置淋巴细胞/目标群体的多边形门。",
+              "在 FSC-A/FSC-H 图中排除双联体，检查单细胞群体比例。",
+              "打开荧光通道散点/直方图，设置阴阳性门并检查补偿矩阵。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/flow_gating_summary.csv`（CSV，列顺序为 Sample, Gate, Cell_pct, Events, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/flow_gating_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：FLOW_o7Mr_3 / 科研软件教程 / Gate / Cell_pct / 中国药科大学流式细胞术培训。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "FLOW_o7Mr_3; 科研软件教程; Gate; Cell_pct; 中国药科大学流式细胞术培训"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sample",
+            "Gate",
+            "Cell_pct",
+            "Events",
+            "QC_Status"
+          ],
+          [
+            "FLOW_o7Mr_3",
+            "60.28",
+            "19.0",
+            "138",
+            "pass"
+          ],
+          [
+            "中国药科大学流式细胞术培训",
+            "58.66",
+            "60.4",
+            "213",
+            "pass"
+          ],
+          [
+            "科研软件教程",
+            "32.81",
+            "40.4",
+            "41",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "FLOW_o7Mr_3",
+        "科研软件教程",
+        "Gate",
+        "Cell_pct",
+        "中国药科大学流式细胞术培训"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "流式门控策略与群体比例统计｜[菜鸟博士分享]美天旎 MACSQuant",
+      "labels": [
+        "FLOW_o7Mr_3",
+        "科研软件教程",
+        "Gate",
+        "Cell_pct",
+        "中国药科大学流式细胞术培训"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "FLOW_o7Mr_3",
+    "科研软件教程",
+    "Gate",
+    "Cell_pct",
+    "中国药科大学流式细胞术培训"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      414.9,
+      921.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: [菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面 | 中国药科大学流式细胞术培训",
+      "t=414.9s: 中国药科大学流式细胞术培训 | 科研软件教程",
+      "t=921.0s: 科研软件教程 | [菜鸟博士分享]美天旎 MACSQuant 流式细胞术培训 1.流式界面 操作步骤"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1tQ4y1o7Mr",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1tQ4y1o7Mr/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1tQ4y1o7Mr.json"
+  }
+}

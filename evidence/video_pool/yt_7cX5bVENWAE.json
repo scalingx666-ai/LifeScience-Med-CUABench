@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_7cX5bVENWAE",
+ "platform": "youtube",
+ "platform_id": "7cX5bVENWAE",
+ "source_url": "https://www.youtube.com/watch?v=7cX5bVENWAE",
+ "title": "Protein Visualization Tool | PyMOL Tutorial for Beginners",
+ "channel": "Sanket Bapat",
+ "language": "en",
+ "duration_s": 856.0,
+ "query": "PyMOL tutorial protein structure",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:33:57+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Protein Visualization Tool | PyMOL Tutorial for Beginners",
+    "Channel: Sanket Bapat",
+    "Search query: PyMOL tutorial protein structure",
+    "Software family: structural",
+    "Language: en",
+    "Protein Visualization Tool",
+    "PyMOL Tutorial for Beginners"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 385.2,
+   "frac": 0.45,
+   "lines": [
+    "Protein Visualization Tool | PyMOL Tutorial for Beginners",
+    "Channel: Sanket Bapat",
+    "Search query: PyMOL tutorial protein structure",
+    "Software family: structural"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 855.0,
+   "frac": 0.9,
+   "lines": [
+    "Protein Visualization Tool | PyMOL Tutorial for Beginners",
+    "Channel: Sanket Bapat",
+    "Search query: PyMOL tutorial protein structure",
+    "Software family: structural"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

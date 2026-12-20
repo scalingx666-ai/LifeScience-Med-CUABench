@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1fp4y1o72u",
+ "platform": "bilibili",
+ "platform_id": "BV1fp4y1o72u",
+ "source_url": "https://www.bilibili.com/video/BV1fp4y1o72u/",
+ "title": "Imagej 细胞计数 多通道计数 软件 图像处理",
+ "channel": "芋卷",
+ "language": "zh",
+ "duration_s": 308.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "在生物学和医学研究中，细胞计数是一项常见的实验操作，用于评估细胞培养、组织样本或流体中的细胞数量。多通道计数则是指使用不同的荧光标记同时识别和计数不同类型的细胞。这种方法在免疫荧光染色、流式细胞术以及多色荧光显微镜成像中尤为常见。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Imagej 细胞计数 多通道计数 软件 图像处理",
+    "在生物学和医学研究中，细胞计数是一项常见的实验操作，用于评估细胞培养、组织样本或流体中的细胞数量"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 138.6,
+   "frac": 0.45,
+   "lines": [
+    "在生物学和医学研究中，细胞计数是一项常见的实验操作，用于评估细胞培养、组织样本或流体中的细胞数量",
+    "多通道计数则是指使用不同的荧光标记同时识别和计数不同类型的细胞"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 307.0,
+   "frac": 0.9,
+   "lines": [
+    "多通道计数则是指使用不同的荧光标记同时识别和计数不同类型的细胞",
+    "这种方法在免疫荧光染色、流式细胞术以及多色荧光显微镜成像中尤为常见"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

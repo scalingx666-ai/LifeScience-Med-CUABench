@@ -1,0 +1,50 @@
+{
+ "video_id": "bili_BV1YGWVe1Eov",
+ "platform": "bilibili",
+ "platform_id": "BV1YGWVe1Eov",
+ "source_url": "https://www.bilibili.com/video/BV1YGWVe1Eov/",
+ "title": "Zotero使用指北系列（十二）Debug小经验记录：Zotero突然很卡，导不进去文献怎么办",
+ "channel": "阿分不秃头",
+ "language": "zh",
+ "duration_s": 301.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:51+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "如果你的Zotero很卡可以试一下禁用插件和去掉自动更新\n详细的看这个文章：https://gitee.com/zotero-chinese/zotero-chinese/issues/I5S620",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Zotero使用指北系列（十二）Debug小经验记录：Zotero突然很卡，导不进去文献怎么办",
+    "如果你的Zotero很卡可以试一下禁用插件和去掉自动更新"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 135.5,
+   "frac": 0.45,
+   "lines": [
+    "Zotero使用指北系列",
+    "十二"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 300.0,
+   "frac": 0.9,
+   "lines": [
+    "Debug小经验记录",
+    "Zotero突然很卡",
+    "导不进去文献怎么办"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

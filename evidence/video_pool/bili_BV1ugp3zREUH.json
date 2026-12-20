@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1ugp3zREUH",
+ "platform": "bilibili",
+ "platform_id": "BV1ugp3zREUH",
+ "source_url": "https://www.bilibili.com/video/BV1ugp3zREUH/",
+ "title": "2. Pymol软件处理蛋白结构",
+ "channel": "捡星星ギ",
+ "language": "zh",
+ "duration_s": 406.0,
+ "query": "PyMOL 教程 蛋白",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:51+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "pymol软件对蛋白结构的简单处理",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "2. Pymol软件处理蛋白结构",
+    "pymol软件对蛋白结构的简单处理"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 182.7,
+   "frac": 0.45,
+   "lines": [
+    "pymol软件对蛋白结构的简单处理",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 405.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "2. Pymol软件处理蛋白结构 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

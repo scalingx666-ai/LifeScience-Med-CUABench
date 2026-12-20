@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Pe4y1X7Bf",
+ "platform": "bilibili",
+ "platform_id": "BV1Pe4y1X7Bf",
+ "source_url": "https://www.bilibili.com/video/BV1Pe4y1X7Bf/",
+ "title": "F26-4 如何用 Pymol 测量分子对接氢键长度，原子间距测量？【零基础，半天学会中药复方网络药理学与分子对接】",
+ "channel": "生信A计划",
+ "language": "zh",
+ "duration_s": 338.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "F26-4 如何用 Pymol 测量分子对接氢键长度，原子间距测量？【零基础，半天学会中药复方网络药理学与分子对接】",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "F26-4 如何用 Pymol 测量分子对接氢键长度，原子间距测量？【零基础，半天学会中药复方网络药理学与分子对接】",
+    "F26-4 如何用 Pymol 测量分子对接氢键长度"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 152.1,
+   "frac": 0.45,
+   "lines": [
+    "F26-4 如何用 Pymol 测量分子对接氢键长度",
+    "原子间距测量？【零基础"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 337.0,
+   "frac": 0.9,
+   "lines": [
+    "原子间距测量？【零基础",
+    "半天学会中药复方网络药理学与分子对接】"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

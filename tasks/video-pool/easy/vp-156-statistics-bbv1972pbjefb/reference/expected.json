@@ -1,0 +1,200 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-156-statistics-bbv1972pbjefb",
+  "title": "生物统计数据清洗、检验与图表导出｜转录组-代谢组-联合分析：1.教程介绍\\准备",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「转录组-代谢组-联合分析：1.教程介绍\\准备数据」（https://www.bilibili.com/video/BV1972PBJEFB/，作者/频道：未知，时长约 498.4s，证据类型：frame_ocr，证据时间点：39.9, 279.1, 458.6s）。\n任务目标：复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：转录组-代谢组-联合分析：1.教程介绍\\准备数据。\n输入位于 /home/cua/data/：\n- `/home/cua/data/group_comparison_results_raw.csv`: 表格（5 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（5 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`treetaeot / 本填必是m在上c在下单调不费 / 编细了 / cretrs1 / 代和设的用一份m_gp表即样本名称`定位视频中演示的菜单、面板或按钮。\n3. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n4. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n5. 检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/group_comparison_results_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：1.村天分 / 到代谢不转录组才能保关联分析 / N / Mean_SD。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/group_comparison_results.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：1.村天分、到代谢不转录组才能保关联分析、N、Mean_SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：转录组-代谢组-联合分析：1.教程介绍\\准备数据。",
+  "steps": [
+    "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`treetaeot / 本填必是m在上c在下单调不费 / 编细了 / cretrs1 / 代和设的用一份m_gp表即样本名称`定位视频中演示的菜单、面板或按钮。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/group_comparison_results_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：1.村天分 / 到代谢不转录组才能保关联分析 / N / Mean_SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1972PBJEFB",
+    "platform": "bilibili",
+    "platform_id": "BV1972PBJEFB",
+    "url": "https://www.bilibili.com/video/BV1972PBJEFB/",
+    "title": "转录组-代谢组-联合分析：1.教程介绍\\准备数据",
+    "channel": "",
+    "duration_s": 498.4,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      39.9,
+      279.1,
+      458.6
+    ],
+    "ocr_excerpt": [
+      "t=39.9s: Cb | 92 | -xa | 1.村天分 | 1 | 添加联系方式购买即本 | cytoscape官网：https:llcytoscape.org | 所题周的绘制市法，请看下面视细的第13分钟~36分钟",
+      "t=279.1s: K1.ZA3 | KR | TAA | DEX | 4.21I1 | kv 13",
+      "t=458.6s: ER: | Et"
+    ]
+  },
+  "inputs": {
+    "group_comparison_results_raw.csv": "Comparison,N,Mean_SD,P_Value,Significance\n到代谢不转录组才能保关联分析,33,52.55,0.0083,**\nNoise97,0,0,0,0\n1.村天分,10,47.5,0.0019,**\n1.村天分,10,47.5,0.0019,**\n2.TC列属于处理组的样本填e属于对国的的样,50,0.9,0.0037,**\n",
+    "replicate_measurements.csv": "Comparison,N,Mean_SD,P_Value,Significance\n1.村天分,10,47.5,0.0019,**\n1.村天分,10,47.5,0.0019,**\n2.TC列属于处理组的样本填e属于对国的的样,50,0.9,0.0037,**\n到代谢不转录组才能保关联分析,33,52.55,0.0083,**\nNoise14,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/group_comparison_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Comparison,N,Mean_SD,P_Value,Significance",
+        "1.村天分,10,47.5,0.0019,**",
+        "2.TC列属于处理组的样本填e属于对国的的样,50,0.9,0.0037,**",
+        "到代谢不转录组才能保关联分析,33,52.55,0.0083,**"
+      ],
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "1.村天分",
+        "2.TC列属于处理组的样本填e属于对国的的样",
+        "到代谢不转录组才能保关联分析"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Comparison",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物统计数据清洗、检验与图表导出｜转录组-代谢组-联合分析：1.教程介绍\\准备",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：转录组-代谢组-联合分析：1.教程介绍\\准备数据。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`treetaeot / 本填必是m在上c在下单调不费 / 编细了 / cretrs1 / 代和设的用一份m_gp表即样本名称`定位视频中演示的菜单、面板或按钮。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/group_comparison_results_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：1.村天分 / 到代谢不转录组才能保关联分析 / N / Mean_SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "1.村天分; 到代谢不转录组才能保关联分析; N; Mean_SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "1.村天分",
+            "10",
+            "47.5",
+            "0.0019",
+            "**"
+          ],
+          [
+            "2.TC列属于处理组的样本填e属于对国的的样",
+            "50",
+            "0.9",
+            "0.0037",
+            "**"
+          ],
+          [
+            "到代谢不转录组才能保关联分析",
+            "33",
+            "52.55",
+            "0.0083",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "1.村天分",
+        "到代谢不转录组才能保关联分析",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物统计数据清洗、检验与图表导出｜转录组-代谢组-联合分析：1.教程介绍\\准备",
+      "labels": [
+        "1.村天分",
+        "到代谢不转录组才能保关联分析",
+        "N",
+        "Mean_SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "1.村天分",
+    "到代谢不转录组才能保关联分析",
+    "N",
+    "Mean_SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      39.9,
+      279.1,
+      458.6
+    ],
+    "ocr_excerpt": [
+      "t=39.9s: Cb | 92 | -xa | 1.村天分 | 1 | 添加联系方式购买即本 | cytoscape官网：https:llcytoscape.org | 所题周的绘制市法，请看下面视细的第13分钟~36分钟",
+      "t=279.1s: K1.ZA3 | KR | TAA | DEX | 4.21I1 | kv 13",
+      "t=458.6s: ER: | Et"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1972PBJEFB",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1972PBJEFB/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1972PBJEFB.json"
+  }
+}

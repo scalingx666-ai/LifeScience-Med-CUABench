@@ -1,0 +1,52 @@
+{
+ "video_id": "bili_BV1W7F9z6EjU",
+ "platform": "bilibili",
+ "platform_id": "BV1W7F9z6EjU",
+ "source_url": "https://www.bilibili.com/video/BV1W7F9z6EjU/",
+ "title": "ImageJ更换免疫荧光伪彩",
+ "channel": "胖哥儿教你做科研",
+ "language": "zh",
+ "duration_s": 167.0,
+ "query": "ImageJ WB 灰度分析",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:30+08:00",
+ "processed_at": "2026-12-21T03:04:52+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "1）在Image j中 Open自己的荧光图；\n2）image-color-split channels；\n3）删除非红色荧光的另外图层；\n4）image-type-RGB color；\n5）image-color-channel tools；\n6）随便勾掉一个对勾；\n7）勾上自己想要的对应channel，点击more，选择convert to RGB；\n8）保存图片。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "ImageJ更换免疫荧光伪彩",
+    "1）在Image j中 Open自己的荧光图",
+    "2）image-color-split channels"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 75.2,
+   "frac": 0.45,
+   "lines": [
+    "3）删除非红色荧光的另外图层",
+    "4）image-type-RGB color",
+    "5）image-color-channel tools"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 166.0,
+   "frac": 0.9,
+   "lines": [
+    "6）随便勾掉一个对勾",
+    "7）勾上自己想要的对应channel，点击more，选择convert to RGB",
+    "8）保存图片"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

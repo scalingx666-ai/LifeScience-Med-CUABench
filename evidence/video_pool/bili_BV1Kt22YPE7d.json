@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Kt22YPE7d",
+ "platform": "bilibili",
+ "platform_id": "BV1Kt22YPE7d",
+ "source_url": "https://www.bilibili.com/video/BV1Kt22YPE7d/",
+ "title": "uniprot蛋白数据库的使用（生物信息学）",
+ "channel": "ransetibianyi",
+ "language": "zh",
+ "duration_s": 1539.0,
+ "query": "UniProt 数据库 教程",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:23+08:00",
+ "processed_at": "2026-12-21T03:04:42+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "详细教程：教你如何使用uniprot蛋白数据库！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "uniprot蛋白数据库的使用（生物信息学）",
+    "详细教程：教你如何使用uniprot蛋白数据库！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 692.6,
+   "frac": 0.45,
+   "lines": [
+    "详细教程：教你如何使用uniprot蛋白数据库！",
+    "uniprot蛋白数据库的使用"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 1538.0,
+   "frac": 0.9,
+   "lines": [
+    "uniprot蛋白数据库的使用",
+    "生物信息学"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

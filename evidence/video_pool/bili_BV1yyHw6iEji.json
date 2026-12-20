@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1yyHw6iEji",
+ "platform": "bilibili",
+ "platform_id": "BV1yyHw6iEji",
+ "source_url": "https://www.bilibili.com/video/BV1yyHw6iEji/",
+ "title": "告别一条条复制粘贴！批量NCBI的BLAST比对鉴定工具！",
+ "channel": "想要逆转的辰辰",
+ "language": "zh",
+ "duration_s": 195.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "做物种鉴定的时候，最烦的就是把测序结果一条一条复制到BLAST里面，所以用AI把自动化脚本包装成了软件，自动的进行在ncbi的blast比对序列，希望可以帮助到大家~",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "告别一条条复制粘贴！批量NCBI的BLAST比对鉴定工具！",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 87.8,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "告别一条条复制粘贴！批量NCBI的BLAST比对鉴定工具！ 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 194.0,
+   "frac": 0.9,
+   "lines": [
+    "告别一条条复制粘贴！批量NCBI的BLAST比对鉴定工具！ 操作步骤",
+    "告别一条条复制粘贴！批量NCBI的BLAST比对鉴定工具！ 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

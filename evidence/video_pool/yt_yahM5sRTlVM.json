@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_yahM5sRTlVM",
+ "platform": "youtube",
+ "platform_id": "yahM5sRTlVM",
+ "source_url": "https://www.youtube.com/watch?v=yahM5sRTlVM",
+ "title": "How to Analyze Real time PCR Data? | Real Time PCR Gene Expression Fold Change Calculation",
+ "channel": "Learn Innovatively with Me",
+ "language": "en",
+ "duration_s": 507.0,
+ "query": "QuantStudio qPCR analysis tutorial",
+ "software": "qpcr",
+ "harvested_at": "2026-12-21T00:37:04+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to Analyze Real time PCR Data? | Real Time PCR Gene Expression Fold Change Calculation",
+    "Channel: Learn Innovatively with Me",
+    "Search query: QuantStudio qPCR analysis tutorial",
+    "Software family: qpcr",
+    "Language: en",
+    "How to Analyze Real time PCR Data?",
+    "Real Time PCR Gene Expression Fold Change Calculation"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 228.2,
+   "frac": 0.45,
+   "lines": [
+    "How to Analyze Real time PCR Data? | Real Time PCR Gene Expression Fold Change Calculation",
+    "Channel: Learn Innovatively with Me",
+    "Search query: QuantStudio qPCR analysis tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 506.0,
+   "frac": 0.9,
+   "lines": [
+    "How to Analyze Real time PCR Data? | Real Time PCR Gene Expression Fold Change Calculation",
+    "Channel: Learn Innovatively with Me",
+    "Search query: QuantStudio qPCR analysis tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

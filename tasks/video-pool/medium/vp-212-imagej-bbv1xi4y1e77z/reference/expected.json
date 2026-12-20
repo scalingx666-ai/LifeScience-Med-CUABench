@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-212-imagej-bbv1xi4y1e77z",
+  "title": "ImageJ 图像分割与 ROI 定量测量｜Imagej平均荧光强度，荧光面积分析",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Imagej平均荧光强度，荧光面积分析」（https://www.bilibili.com/video/BV1Xi4y1e77Z/，作者/频道：瑞瑞大大呀，时长约 297.8s，证据类型：frame_ocr，证据时间点：23.8, 166.8, 274.0s）。\n任务目标：在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：Imagej平均荧光强度，荧光面积分析。\n输入位于 /home/cua/data/：\n- `/home/cua/data/imagej_roi_summary_raw.csv`: 表格（6 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n- `/home/cua/data/image_metadata.csv`: 表格（6 行数据；列：Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。\n2. 启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Threshold / Triangle / Oont_reset_rangeRawval / AutoAoplyResetSet / 图片工具`定位视频中演示的菜单、面板或按钮。\n3. 打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。\n4. 在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。\n5. 在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：C2-Rat_Hippo / 打开 / ROI_Count / Area_um2。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/imagej_roi_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：C2-Rat_Hippo、打开、ROI_Count、Area_um2。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：Imagej平均荧光强度，荧光面积分析。",
+  "steps": [
+    "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+    "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Threshold / Triangle / Oont_reset_rangeRawval / AutoAoplyResetSet / 图片工具`定位视频中演示的菜单、面板或按钮。",
+    "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+    "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+    "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：C2-Rat_Hippo / 打开 / ROI_Count / Area_um2。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "ImageJ/Fiji + LibreOffice Calc/Writer",
+  "category": "imagej",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1Xi4y1e77Z",
+    "platform": "bilibili",
+    "platform_id": "BV1Xi4y1e77Z",
+    "url": "https://www.bilibili.com/video/BV1Xi4y1e77Z/",
+    "title": "Imagej平均荧光强度，荧光面积分析",
+    "channel": "瑞瑞大大呀",
+    "duration_s": 297.8,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      23.8,
+      166.8,
+      274.0
+    ],
+    "ocr_excerpt": [
+      "t=23.8s: Rat_Hippocampal_Neuron.tif | 口 | ? | 1/4:81.92x81.92μm(512x512):16-bit:2MB | 它是有这个四个通道",
+      "t=166.8s: FileEditImage Process Analyze PliuginsWindow Help | 0））0x | FeEdtForn | Intermodes Threshold not found after 10000 iterations. | MinimumThresholdnotfoundafter 10000iteration | Threshold | C2-Rat, Hippocampal_ Neuron.ti (75%) | 口",
+      "t=274.0s: Window Help | AO | CSck here to search | FseEdtForn | Intermodes Threshold not found afler 10000 iterations | Minimum Thresholdnotfound after 10000iterations. | C2-Rat,_Hippocampal_ Neuron.ti (75%) | 口"
+    ]
+  },
+  "inputs": {
+    "imagej_roi_summary_raw.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\nC2-Rat_Hippo,88,484.8,210.9,review\nC2-Rat_Hippo,88,484.8,210.9,review\nConbrast,23,613.9,116.3,pass\n它是有这个四个通道,152,474.2,105.4,pass\n打开,51,430.8,194.1,pass\nNoise99,0,0,0,0\n",
+    "image_metadata.csv": "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status\nNoise80,0,0,0,0\nC2-Rat_Hippo,88,484.8,210.9,review\nC2-Rat_Hippo,88,484.8,210.9,review\nConbrast,23,613.9,116.3,pass\n它是有这个四个通道,152,474.2,105.4,pass\n打开,51,430.8,194.1,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/imagej_roi_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Sample,ROI_Count,Area_um2,Mean_Intensity,QC_Status",
+        "C2-Rat_Hippo,88,484.8,210.9,review",
+        "Conbrast,23,613.9,116.3,pass",
+        "它是有这个四个通道,152,474.2,105.4,pass",
+        "打开,51,430.8,194.1,pass"
+      ],
+      "must_contain": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2",
+        "Mean_Intensity",
+        "QC_Status",
+        "C2-Rat_Hippo",
+        "Conbrast",
+        "它是有这个四个通道"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "ROI_Summary": [
+          [
+            "Sample",
+            "ROI_Count",
+            "Area_um2",
+            "Mean_Intensity",
+            "QC_Status"
+          ],
+          [
+            "C2-Rat_Hippo",
+            "88",
+            "484.8",
+            "210.9",
+            "review"
+          ],
+          [
+            "Conbrast",
+            "23",
+            "613.9",
+            "116.3",
+            "pass"
+          ],
+          [
+            "它是有这个四个通道",
+            "152",
+            "474.2",
+            "105.4",
+            "pass"
+          ],
+          [
+            "打开",
+            "51",
+            "430.8",
+            "194.1",
+            "pass"
+          ]
+        ]
+      },
+      "sheet_name": "ROI_Summary",
+      "chart": false,
+      "must_contain": [
+        "Sample",
+        "ROI_Count",
+        "Area_um2",
+        "Mean_Intensity",
+        "QC_Status",
+        "C2-Rat_Hippo",
+        "Conbrast",
+        "它是有这个四个通道"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "ImageJ 图像分割与 ROI 定量测量｜Imagej平均荧光强度，荧光面积分析",
+        "sections": [
+          [
+            "Objective",
+            [
+              "在 ImageJ/Fiji 中复现视频演示的图像预处理、阈值分割与 ROI 测量流程，清洗输入测量表并产出统计表、工作簿、报告和示意图。 视频主题：Imagej平均荧光强度，荧光面积分析。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/imagej_roi_summary_raw.csv`，核对表头（Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Sample` 升序整理。",
+              "启动 ImageJ/Fiji + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`Threshold / Triangle / Oont_reset_rangeRawval / AutoAoplyResetSet / 图片工具`定位视频中演示的菜单、面板或按钮。",
+              "打开图像，执行 Image > Adjust > Threshold 调整阈值并用 Analyze Particles / ROI Manager 提取目标。",
+              "在 Analyze > Set Measurements 中勾选 Area、Mean、Shape descriptors 并应用到目标图像。",
+              "在 Analyze > Measure 或 Results 窗口中汇总测量值，按样本标签整理 ROI 计数与面积。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/imagej_roi_summary.csv`（CSV，列顺序为 Sample, ROI_Count, Area_um2, Mean_Intensity, QC_Status，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `ROI_Summary`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：C2-Rat_Hippo / 打开 / ROI_Count / Area_um2。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "C2-Rat_Hippo; 打开; ROI_Count; Area_um2"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Sample",
+            "ROI_Count",
+            "Area_um2",
+            "Mean_Intensity",
+            "QC_Status"
+          ],
+          [
+            "C2-Rat_Hippo",
+            "88",
+            "484.8",
+            "210.9",
+            "review"
+          ],
+          [
+            "Conbrast",
+            "23",
+            "613.9",
+            "116.3",
+            "pass"
+          ],
+          [
+            "它是有这个四个通道",
+            "152",
+            "474.2",
+            "105.4",
+            "pass"
+          ],
+          [
+            "打开",
+            "51",
+            "430.8",
+            "194.1",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "C2-Rat_Hippo",
+        "打开",
+        "ROI_Count",
+        "Area_um2"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "ImageJ 图像分割与 ROI 定量测量｜Imagej平均荧光强度，荧光面积分析",
+      "labels": [
+        "C2-Rat_Hippo",
+        "打开",
+        "ROI_Count",
+        "Area_um2"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "C2-Rat_Hippo",
+    "打开",
+    "ROI_Count",
+    "Area_um2"
+  ],
+  "evidence": {
+    "timestamps": [
+      23.8,
+      166.8,
+      274.0
+    ],
+    "ocr_excerpt": [
+      "t=23.8s: Rat_Hippocampal_Neuron.tif | 口 | ? | 1/4:81.92x81.92μm(512x512):16-bit:2MB | 它是有这个四个通道",
+      "t=166.8s: FileEditImage Process Analyze PliuginsWindow Help | 0））0x | FeEdtForn | Intermodes Threshold not found after 10000 iterations. | MinimumThresholdnotfoundafter 10000iteration | Threshold | C2-Rat, Hippocampal_ Neuron.ti (75%) | 口",
+      "t=274.0s: Window Help | AO | CSck here to search | FseEdtForn | Intermodes Threshold not found afler 10000 iterations | Minimum Thresholdnotfound after 10000iterations. | C2-Rat,_Hippocampal_ Neuron.ti (75%) | 口"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Xi4y1e77Z",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Xi4y1e77Z/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Xi4y1e77Z.json"
+  }
+}

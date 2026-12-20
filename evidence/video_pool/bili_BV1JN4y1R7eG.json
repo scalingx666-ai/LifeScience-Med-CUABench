@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1JN4y1R7eG",
+ "platform": "bilibili",
+ "platform_id": "BV1JN4y1R7eG",
+ "source_url": "https://www.bilibili.com/video/BV1JN4y1R7eG/",
+ "title": "Zotero+ResearchRabbit  最强科研文献管理联合",
+ "channel": "spartacus117",
+ "language": "zh",
+ "duration_s": 205.0,
+ "query": "Zotero 教程 文献管理",
+ "software": "reference",
+ "harvested_at": "2026-12-21T00:47:39+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Zotero+ResearchRabbit  最强科研文献管理联合",
+    "最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 92.2,
+   "frac": 0.45,
+   "lines": [
+    "最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 204.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "Zotero+ResearchRabbit  最强科研文献管理联合 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

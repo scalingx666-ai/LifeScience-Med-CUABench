@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1Tv4y1j791",
+ "platform": "bilibili",
+ "platform_id": "BV1Tv4y1j791",
+ "source_url": "https://www.bilibili.com/video/BV1Tv4y1j791/",
+ "title": "数细胞数量-imagej软件的操作",
+ "channel": "爱喝怡宝和阔落",
+ "language": "zh",
+ "duration_s": 358.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:44+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "-封面打错字了，我去",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "数细胞数量-imagej软件的操作",
+    "封面打错字了，我去"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 161.1,
+   "frac": 0.45,
+   "lines": [
+    "封面打错字了，我去",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 357.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "数细胞数量-imagej软件的操作 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

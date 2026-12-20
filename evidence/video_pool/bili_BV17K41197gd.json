@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV17K41197gd",
+ "platform": "bilibili",
+ "platform_id": "BV17K41197gd",
+ "source_url": "https://www.bilibili.com/video/BV17K41197gd/",
+ "title": "单细胞备样实验操作流程",
+ "channel": "帕诺米克",
+ "language": "zh",
+ "duration_s": 213.0,
+ "query": "Seurat 单细胞 教程",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:08+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "单细胞备样实验操作流程",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 95.9,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "单细胞备样实验操作流程 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 212.0,
+   "frac": 0.9,
+   "lines": [
+    "单细胞备样实验操作流程 操作步骤",
+    "单细胞备样实验操作流程 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

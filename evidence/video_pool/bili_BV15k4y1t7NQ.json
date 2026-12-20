@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV15k4y1t7NQ",
+ "platform": "bilibili",
+ "platform_id": "BV15k4y1t7NQ",
+ "source_url": "https://www.bilibili.com/video/BV15k4y1t7NQ/",
+ "title": "Image J测量单个细胞直径长度及面积",
+ "channel": "想看雪的瓜",
+ "language": "zh",
+ "duration_s": 197.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:43+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "关注我，并私信\" image j\"可获得安装包！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Image J测量单个细胞直径长度及面积",
+    "关注我，并私信\" image j\"可获得安装包！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 88.7,
+   "frac": 0.45,
+   "lines": [
+    "关注我，并私信\" image j\"可获得安装包！",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 196.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "Image J测量单个细胞直径长度及面积 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

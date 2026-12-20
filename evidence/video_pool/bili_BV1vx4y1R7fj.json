@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1vx4y1R7fj",
+ "platform": "bilibili",
+ "platform_id": "BV1vx4y1R7fj",
+ "source_url": "https://www.bilibili.com/video/BV1vx4y1R7fj/",
+ "title": "Image J批量处理细胞计数",
+ "channel": "甘草一粒",
+ "language": "zh",
+ "duration_s": 359.0,
+ "query": "ImageJ 教程 细胞计数",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:46:17+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Image J批量进行多图片的自动细胞计数",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Image J批量处理细胞计数",
+    "Image J批量进行多图片的自动细胞计数"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 161.6,
+   "frac": 0.45,
+   "lines": [
+    "Image J批量进行多图片的自动细胞计数",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 358.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "Image J批量处理细胞计数 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

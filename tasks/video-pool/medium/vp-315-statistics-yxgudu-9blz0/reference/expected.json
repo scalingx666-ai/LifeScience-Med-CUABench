@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-315-statistics-yxgudu-9blz0",
+  "title": "统计软件组间比较与显著性报告｜How to Analyze Questio",
+  "description": "你是一名生命科学研究员。本任务取材自 youtube 真实科研软件教程「How to Analyze Questionnaire Data in SPSS (Step-by-Step Tutorial)」（https://www.youtube.com/watch?v=xgUDU-9bLZ0，作者/频道：Data Monarch，时长约 656.1s，证据类型：frame_ocr，证据时间点：65.6, 380.6, 590.5s）。\n任务目标：按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：How to Analyze Questionnaire Data in SPSS (Step-by-Step Tutorial)。\n输入位于 /home/cua/data/：\n- `/home/cua/data/statistics_summary_raw.csv`: 表格（6 行数据；列：Group, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（6 行数据；列：Group, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`Agree / Agre / Agee / Neutra / begfuons`定位视频中演示的菜单、面板或按钮。\n3. 在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。\n4. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n5. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Disagree / Q4_PriceFa / N / Mean_SD。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/statistics_summary.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：Disagree、Q4_PriceFa、N、Mean_SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：How to Analyze Questionnaire Data in SPSS (Step-by-Step Tutorial)。",
+  "steps": [
+    "打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`Agree / Agre / Agee / Neutra / begfuons`定位视频中演示的菜单、面板或按钮。",
+    "在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Disagree / Q4_PriceFa / N / Mean_SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "yt_xgUDU-9bLZ0",
+    "platform": "youtube",
+    "platform_id": "xgUDU-9bLZ0",
+    "url": "https://www.youtube.com/watch?v=xgUDU-9bLZ0",
+    "title": "How to Analyze Questionnaire Data in SPSS (Step-by-Step Tutorial)",
+    "channel": "Data Monarch",
+    "duration_s": 656.1,
+    "language": "en",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      65.6,
+      380.6,
+      590.5
+    ],
+    "ocr_excerpt": [
+      "t=65.6s: Ele | Edt | Data | Eransl | Help | Gender | Q1_Sevice | Q2_Satistaction",
+      "t=380.6s: Ele | Edt | Data | Jnsert | Bnalyze | Eytensions | Window | Help",
+      "t=590.5s: AutoSaee | - | Search | File | Home | Insert | Draw | Design"
+    ]
+  },
+  "inputs": {
+    "statistics_summary_raw.csv": "Group,N,Mean_SD,P_Value,Significance\nNoise14,0,0,0,0\nDisagree,99,39.02,0.0227,*\nDisagree,99,39.02,0.0227,*\nQ1_Senice,166,88.08,0.0009,**\nQ3_Recommen,41,88.31,0.0169,*\nQ4_PriceFa,157,83.75,0.0261,*\n",
+    "replicate_measurements.csv": "Group,N,Mean_SD,P_Value,Significance\nDisagree,99,39.02,0.0227,*\nQ1_Senice,166,88.08,0.0009,**\nQ3_Recommen,41,88.31,0.0169,*\nQ4_PriceFa,157,83.75,0.0261,*\nNoise40,0,0,0,0\nDisagree,99,39.02,0.0227,*\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/statistics_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Group,N,Mean_SD,P_Value,Significance",
+        "Disagree,99,39.02,0.0227,*",
+        "Q1_Senice,166,88.08,0.0009,**",
+        "Q3_Recommen,41,88.31,0.0169,*",
+        "Q4_PriceFa,157,83.75,0.0261,*"
+      ],
+      "must_contain": [
+        "Group",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "Disagree",
+        "Q1_Senice",
+        "Q3_Recommen",
+        "Q4_PriceFa"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Group",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Statistics": [
+          [
+            "Group",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "Disagree",
+            "99",
+            "39.02",
+            "0.0227",
+            "*"
+          ],
+          [
+            "Q1_Senice",
+            "166",
+            "88.08",
+            "0.0009",
+            "**"
+          ],
+          [
+            "Q3_Recommen",
+            "41",
+            "88.31",
+            "0.0169",
+            "*"
+          ],
+          [
+            "Q4_PriceFa",
+            "157",
+            "83.75",
+            "0.0261",
+            "*"
+          ]
+        ]
+      },
+      "sheet_name": "Statistics",
+      "chart": false,
+      "must_contain": [
+        "Group",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "Disagree",
+        "Q1_Senice",
+        "Q3_Recommen",
+        "Q4_PriceFa"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "统计软件组间比较与显著性报告｜How to Analyze Questio",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在统计 GUI 软件中完成数据清洗、描述统计与组间检验，并把结果整理为统计表、ODS、英文报告和示意图。 视频主题：How to Analyze Questionnaire Data in SPSS (Step-by-Step Tutorial)。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/statistics_summary_raw.csv`，核对表头（Group, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Group` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`Agree / Agre / Agee / Neutra / begfuons`定位视频中演示的菜单、面板或按钮。",
+              "在数据编辑器中核对分组变量与因变量，设置 Control 与 Treated 组并检查缺失值。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/statistics_summary.csv`（CSV，列顺序为 Group, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：Disagree / Q4_PriceFa / N / Mean_SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "Disagree; Q4_PriceFa; N; Mean_SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Group",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "Disagree",
+            "99",
+            "39.02",
+            "0.0227",
+            "*"
+          ],
+          [
+            "Q1_Senice",
+            "166",
+            "88.08",
+            "0.0009",
+            "**"
+          ],
+          [
+            "Q3_Recommen",
+            "41",
+            "88.31",
+            "0.0169",
+            "*"
+          ],
+          [
+            "Q4_PriceFa",
+            "157",
+            "83.75",
+            "0.0261",
+            "*"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "Disagree",
+        "Q4_PriceFa",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "统计软件组间比较与显著性报告｜How to Analyze Questio",
+      "labels": [
+        "Disagree",
+        "Q4_PriceFa",
+        "N",
+        "Mean_SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "Disagree",
+    "Q4_PriceFa",
+    "N",
+    "Mean_SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      65.6,
+      380.6,
+      590.5
+    ],
+    "ocr_excerpt": [
+      "t=65.6s: Ele | Edt | Data | Eransl | Help | Gender | Q1_Sevice | Q2_Satistaction",
+      "t=380.6s: Ele | Edt | Data | Jnsert | Bnalyze | Eytensions | Window | Help",
+      "t=590.5s: AutoSaee | - | Search | File | Home | Insert | Draw | Design"
+    ]
+  },
+  "provenance": {
+    "video_id": "yt_xgUDU-9bLZ0",
+    "platform": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=xgUDU-9bLZ0",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/yt_xgUDU-9bLZ0.json"
+  }
+}

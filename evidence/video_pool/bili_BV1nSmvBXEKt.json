@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1nSmvBXEKt",
+ "platform": "bilibili",
+ "platform_id": "BV1nSmvBXEKt",
+ "source_url": "https://www.bilibili.com/video/BV1nSmvBXEKt/",
+ "title": "单细胞01 | 数据导入与Seurat对象介绍",
+ "channel": "小简生信",
+ "language": "zh",
+ "duration_s": 616.0,
+ "query": "Seurat 单细胞 教程",
+ "software": "omics",
+ "harvested_at": "2026-12-21T00:48:08+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "想做单细胞分析内容，不懂有没有人看",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "单细胞01 | 数据导入与Seurat对象介绍",
+    "想做单细胞分析内容，不懂有没有人看"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 277.2,
+   "frac": 0.45,
+   "lines": [
+    "想做单细胞分析内容，不懂有没有人看",
+    "单细胞01"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 615.0,
+   "frac": 0.9,
+   "lines": [
+    "单细胞01",
+    "数据导入与Seurat对象介绍"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

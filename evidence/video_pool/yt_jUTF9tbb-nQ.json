@@ -1,0 +1,81 @@
+{
+ "video_id": "yt_jUTF9tbb-nQ",
+ "platform": "youtube",
+ "platform_id": "jUTF9tbb-nQ",
+ "source_url": "https://www.youtube.com/watch?v=jUTF9tbb-nQ",
+ "title": "STRING enrichment analysis: Brief introduction to the gene set enrichment functionality of STRING",
+ "channel": "Lars Juhl Jensen",
+ "language": "en",
+ "duration_s": 269.6,
+ "query": "STRING database tutorial protein interaction",
+ "software": "network",
+ "harvested_at": "2026-12-21T00:34:57+08:00",
+ "processed_at": "2026-12-21T03:08:10+0800",
+ "frames": [
+  {
+   "t": 27.0,
+   "frac": 0.1,
+   "lines": [
+    "gene sets"
+   ],
+   "boxes": [
+    [
+     150,
+     110,
+     306,
+     151,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": 70.1,
+   "frac": 0.26,
+   "lines": [
+    "global STRING network"
+   ],
+   "boxes": [
+    [
+     57,
+     108,
+     401,
+     149,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t": 199.5,
+   "frac": 0.74,
+   "lines": [
+    "STRING",
+    "My Da",
+    "SEARCH"
+   ],
+   "boxes": [
+    [
+     45,
+     10,
+     108,
+     28,
+     0.98
+    ],
+    [
+     381,
+     14,
+     406,
+     24,
+     0.86
+    ],
+    [
+     154,
+     52,
+     196,
+     65,
+     0.99
+    ]
+   ]
+  }
+ ],
+ "n_frames": 3
+}

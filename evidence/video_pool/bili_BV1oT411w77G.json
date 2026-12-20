@@ -1,0 +1,50 @@
+{
+ "video_id": "bili_BV1oT411w77G",
+ "platform": "bilibili",
+ "platform_id": "BV1oT411w77G",
+ "source_url": "https://www.bilibili.com/video/BV1oT411w77G/",
+ "title": "作者视角解读 | Immunity：利用飞行时间流式细胞术(CyTOF)研究免疫代谢",
+ "channel": "Guomics",
+ "language": "zh",
+ "duration_s": 500.0,
+ "query": "流式细胞术 门控 分析",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:36+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Immunometabolism the CyTOF way",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "作者视角解读 | Immunity：利用飞行时间流式细胞术(CyTOF)研究免疫代谢",
+    "Immunometabolism the CyTOF way"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 225.0,
+   "frac": 0.45,
+   "lines": [
+    "作者视角解读",
+    "Immunity"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 499.0,
+   "frac": 0.9,
+   "lines": [
+    "利用飞行时间流式细胞术",
+    "CyTOF",
+    "研究免疫代谢"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

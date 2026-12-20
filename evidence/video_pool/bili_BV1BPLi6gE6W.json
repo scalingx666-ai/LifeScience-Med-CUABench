@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1BPLi6gE6W",
+ "platform": "bilibili",
+ "platform_id": "BV1BPLi6gE6W",
+ "source_url": "https://www.bilibili.com/video/BV1BPLi6gE6W/",
+ "title": "新手也会！蛋白组差异分析 + 绘图代码一步不落",
+ "channel": "科研张嘴说",
+ "language": "zh",
+ "duration_s": 704.0,
+ "query": "GEO2R 差异表达 分析",
+ "software": "statistics",
+ "harvested_at": "2026-12-21T00:48:13+08:00",
+ "processed_at": "2026-12-21T03:04:53+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "蛋白组学差异分析还在手动点软件？这期直接上R 语言 dep 包完整代码实操！从数据导入、缺失值处理、差异分析，到 PCA 图、热图、火山图一键出图，全程保姆级跟着跑，零代码基础也能学会。看完直接拿到可写 SCI 的分析结果，科研效率拉满～ 快进来抄作业！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "新手也会！蛋白组差异分析 + 绘图代码一步不落",
+    "看完直接拿到可写 SCI 的分析结果，科研效率拉满～ 快进来抄作业！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 316.8,
+   "frac": 0.45,
+   "lines": [
+    "看完直接拿到可写 SCI 的分析结果，科研效率拉满～ 快进来抄作业！",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 703.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "新手也会！蛋白组差异分析 + 绘图代码一步不落 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

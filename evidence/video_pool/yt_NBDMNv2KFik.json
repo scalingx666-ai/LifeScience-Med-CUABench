@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_NBDMNv2KFik",
+ "platform": "youtube",
+ "platform_id": "NBDMNv2KFik",
+ "source_url": "https://www.youtube.com/watch?v=NBDMNv2KFik",
+ "title": "UCSC Genome Browser Basics.  Part 1:  Getting around in the Browser",
+ "channel": "UCSC Genome Browser",
+ "language": "en",
+ "duration_s": 956.0,
+ "query": "UCSC Genome Browser tutorial",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:53+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "UCSC Genome Browser Basics.  Part 1:  Getting around in the Browser",
+    "Channel: UCSC Genome Browser",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics",
+    "Language: en",
+    "UCSC Genome Browser Basics.  Part 1",
+    "Getting around in the Browser"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 430.2,
+   "frac": 0.45,
+   "lines": [
+    "UCSC Genome Browser Basics.  Part 1:  Getting around in the Browser",
+    "Channel: UCSC Genome Browser",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 955.0,
+   "frac": 0.9,
+   "lines": [
+    "UCSC Genome Browser Basics.  Part 1:  Getting around in the Browser",
+    "Channel: UCSC Genome Browser",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

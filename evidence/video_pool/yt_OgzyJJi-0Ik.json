@@ -1,0 +1,58 @@
+{
+ "video_id": "yt_OgzyJJi-0Ik",
+ "platform": "youtube",
+ "platform_id": "OgzyJJi-0Ik",
+ "source_url": "https://www.youtube.com/watch?v=OgzyJJi-0Ik",
+ "title": "FIJI (ImageJ): Analysis of Scratch Assays, Wound Healing & Cell Migration [Wound Healing Size Tool]",
+ "channel": "Johanna M. Dela Cruz",
+ "language": "en",
+ "duration_s": 402.0,
+ "query": "ImageJ wound healing assay analysis",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:32:54+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "FIJI (ImageJ): Analysis of Scratch Assays, Wound Healing & Cell Migration [Wound Healing Size Tool]",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ wound healing assay analysis",
+    "Software family: imagej",
+    "Language: en",
+    "FIJI (ImageJ)",
+    "Analysis of Scratch Assays",
+    "Wound Healing & Cell Migration [Wound Healing Size Tool]"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 180.9,
+   "frac": 0.45,
+   "lines": [
+    "FIJI (ImageJ): Analysis of Scratch Assays, Wound Healing & Cell Migration [Wound Healing Size Tool]",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ wound healing assay analysis",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 401.0,
+   "frac": 0.9,
+   "lines": [
+    "FIJI (ImageJ): Analysis of Scratch Assays, Wound Healing & Cell Migration [Wound Healing Size Tool]",
+    "Channel: Johanna M. Dela Cruz",
+    "Search query: ImageJ wound healing assay analysis",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

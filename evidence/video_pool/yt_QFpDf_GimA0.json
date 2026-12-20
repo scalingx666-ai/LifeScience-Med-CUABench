@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_QFpDf_GimA0",
+ "platform": "youtube",
+ "platform_id": "QFpDf_GimA0",
+ "source_url": "https://www.youtube.com/watch?v=QFpDf_GimA0",
+ "title": "Using Multiwfn and VMD to easily plot electrostatic potential colored molecular vdW surface map",
+ "channel": "sobereva",
+ "language": "en",
+ "duration_s": 651.0,
+ "query": "VMD molecular dynamics visualization tutorial",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:36:57+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Using Multiwfn and VMD to easily plot electrostatic potential colored molecular vdW surface map",
+    "Channel: sobereva",
+    "Search query: VMD molecular dynamics visualization tutorial",
+    "Software family: structural",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 292.9,
+   "frac": 0.45,
+   "lines": [
+    "Using Multiwfn and VMD to easily plot electrostatic potential colored molecular vdW surface map",
+    "Channel: sobereva",
+    "Search query: VMD molecular dynamics visualization tutorial",
+    "Software family: structural"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 650.0,
+   "frac": 0.9,
+   "lines": [
+    "Using Multiwfn and VMD to easily plot electrostatic potential colored molecular vdW surface map",
+    "Channel: sobereva",
+    "Search query: VMD molecular dynamics visualization tutorial",
+    "Software family: structural"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

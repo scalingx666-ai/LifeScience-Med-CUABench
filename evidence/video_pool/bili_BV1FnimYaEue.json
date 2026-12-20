@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1FnimYaEue",
+ "platform": "bilibili",
+ "platform_id": "BV1FnimYaEue",
+ "source_url": "https://www.bilibili.com/video/BV1FnimYaEue/",
+ "title": "FlowJo Tutorials_11_UMAP",
+ "channel": "CasualAbsurdism",
+ "language": "zh",
+ "duration_s": 365.0,
+ "query": "FlowJo 流式细胞 教程",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:47:32+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "https://www.youtube.com/playlist?list=PLonl5DIJ0E5_8v5ExGmL9KsUW_57JBnYj\n原作者：Aja Rieger\n尊重视频原作者的知识版权，此视频仅供从学习使用，不含任何商业信息",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "FlowJo Tutorials_11_UMAP",
+    "原作者：Aja Rieger"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 164.2,
+   "frac": 0.45,
+   "lines": [
+    "原作者：Aja Rieger",
+    "尊重视频原作者的知识版权，此视频仅供从学习使用，不含任何商业信息"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 364.0,
+   "frac": 0.9,
+   "lines": [
+    "尊重视频原作者的知识版权，此视频仅供从学习使用，不含任何商业信息",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1kK411W7h3",
+ "platform": "bilibili",
+ "platform_id": "BV1kK411W7h3",
+ "source_url": "https://www.bilibili.com/video/BV1kK411W7h3/",
+ "title": "本地blast的操作",
+ "channel": "Betula_davurica",
+ "language": "zh",
+ "duration_s": 192.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "老师演示本地blast。",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "本地blast的操作",
+    "老师演示本地blast"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 86.4,
+   "frac": 0.45,
+   "lines": [
+    "老师演示本地blast",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 191.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "本地blast的操作 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

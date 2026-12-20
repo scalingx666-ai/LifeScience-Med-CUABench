@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_P7OnR_SOUo0",
+ "platform": "youtube",
+ "platform_id": "P7OnR_SOUo0",
+ "source_url": "https://www.youtube.com/watch?v=P7OnR_SOUo0",
+ "title": "GET STARTED WITH THE UCSC GENOME BROWSER - What you need to know",
+ "channel": "Genomics Gurus",
+ "language": "en",
+ "duration_s": 458.0,
+ "query": "UCSC Genome Browser tutorial",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:53+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "GET STARTED WITH THE UCSC GENOME BROWSER - What you need to know",
+    "Channel: Genomics Gurus",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics",
+    "Language: en",
+    "GET STARTED WITH THE UCSC GENOME BROWSER",
+    "What you need to know"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 206.1,
+   "frac": 0.45,
+   "lines": [
+    "GET STARTED WITH THE UCSC GENOME BROWSER - What you need to know",
+    "Channel: Genomics Gurus",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 457.0,
+   "frac": 0.9,
+   "lines": [
+    "GET STARTED WITH THE UCSC GENOME BROWSER - What you need to know",
+    "Channel: Genomics Gurus",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

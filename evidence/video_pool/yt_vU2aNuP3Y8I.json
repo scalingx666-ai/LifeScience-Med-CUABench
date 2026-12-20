@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_vU2aNuP3Y8I",
+ "platform": "youtube",
+ "platform_id": "vU2aNuP3Y8I",
+ "source_url": "https://www.youtube.com/watch?v=vU2aNuP3Y8I",
+ "title": "Molecular Docking Tutorial: AUTODOCK VINA - PART 2 | Beginners to Advanced",
+ "channel": "Sanket Bapat",
+ "language": "en",
+ "duration_s": 876.0,
+ "query": "AutoDock Vina tutorial docking",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:34:09+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Molecular Docking Tutorial: AUTODOCK VINA - PART 2 | Beginners to Advanced",
+    "Channel: Sanket Bapat",
+    "Search query: AutoDock Vina tutorial docking",
+    "Software family: docking",
+    "Language: en",
+    "Molecular Docking Tutorial",
+    "AUTODOCK VINA",
+    "PART 2"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 394.2,
+   "frac": 0.45,
+   "lines": [
+    "Beginners to Advanced"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 875.0,
+   "frac": 0.9,
+   "lines": [
+    "Molecular Docking Tutorial: AUTODOCK VINA - PART 2 | Beginners to Advanced",
+    "Channel: Sanket Bapat",
+    "Search query: AutoDock Vina tutorial docking",
+    "Software family: docking"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

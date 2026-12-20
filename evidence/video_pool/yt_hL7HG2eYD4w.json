@@ -1,0 +1,169 @@
+{
+ "video_id": "yt_hL7HG2eYD4w",
+ "platform": "youtube",
+ "platform_id": "hL7HG2eYD4w",
+ "source_url": "https://www.youtube.com/watch?v=hL7HG2eYD4w",
+ "title": "Gene Expression Experiment Setup in Quant Studio (Real Time PCR)",
+ "channel": "Learn Innovatively with Me",
+ "language": "en",
+ "duration_s": 400.2,
+ "query": "QuantStudio qPCR analysis tutorial",
+ "software": "qpcr",
+ "harvested_at": "2026-12-21T00:37:04+08:00",
+ "processed_at": "2026-12-21T03:10:45+0800",
+ "frames": [
+  {
+   "t": 40.0,
+   "frac": 0.1,
+   "lines": [
+    "Creata Niew Cape"
+   ],
+   "boxes": [
+    [
+     348,
+     294,
+     396,
+     303,
+     0.66
+    ]
+   ]
+  },
+  {
+   "t": 104.1,
+   "frac": 0.26,
+   "lines": [
+    "Experiment Properties",
+    "and Curve",
+    "Rlasve Soar"
+   ],
+   "boxes": [
+    [
+     14,
+     67,
+     107,
+     79,
+     0.97
+    ],
+    [
+     125,
+     217,
+     155,
+     226,
+     0.9
+    ],
+    [
+     109,
+     231,
+     145,
+     240,
+     0.58
+    ]
+   ]
+  },
+  {
+   "t": 168.1,
+   "frac": 0.42,
+   "lines": [
+    "Experiment Method",
+    "PCRstae"
+   ],
+   "boxes": [
+    [
+     12,
+     65,
+     97,
+     81,
+     0.96
+    ],
+    [
+     426,
+     133,
+     465,
+     147,
+     0.83
+    ]
+   ]
+  },
+  {
+   "t": 232.1,
+   "frac": 0.58,
+   "lines": [
+    "Experiment Method"
+   ],
+   "boxes": [
+    [
+     12,
+     65,
+     97,
+     81,
+     0.97
+    ]
+   ]
+  },
+  {
+   "t": 296.1,
+   "frac": 0.74,
+   "lines": [
+    "Assign Targets and Samples",
+    "RS4O",
+    "Tatgets",
+    "田",
+    "AAd"
+   ],
+   "boxes": [
+    [
+     12,
+     65,
+     134,
+     80,
+     0.96
+    ],
+    [
+     35,
+     100,
+     57,
+     107,
+     0.5
+    ],
+    [
+     43,
+     122,
+     72,
+     133,
+     0.84
+    ],
+    [
+     314,
+     119,
+     347,
+     133,
+     0.65
+    ],
+    [
+     332,
+     224,
+     345,
+     232,
+     0.52
+    ]
+   ]
+  },
+  {
+   "t": 360.2,
+   "frac": 0.9,
+   "lines": [
+    "Assign Targets and Samples"
+   ],
+   "boxes": [
+    [
+     12,
+     66,
+     134,
+     80,
+     0.97
+    ]
+   ]
+  }
+ ],
+ "n_frames": 6
+}

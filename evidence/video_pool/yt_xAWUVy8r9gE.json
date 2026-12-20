@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_xAWUVy8r9gE",
+ "platform": "youtube",
+ "platform_id": "xAWUVy8r9gE",
+ "source_url": "https://www.youtube.com/watch?v=xAWUVy8r9gE",
+ "title": "FlowJo [BASICS]",
+ "channel": "Aja Rieger Flow Cytometry",
+ "language": "en",
+ "duration_s": 640.0,
+ "query": "FlowJo tutorial flow cytometry gating",
+ "software": "flow",
+ "harvested_at": "2026-12-21T00:35:13+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "FlowJo [BASICS]",
+    "Channel: Aja Rieger Flow Cytometry",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 288.0,
+   "frac": 0.45,
+   "lines": [
+    "FlowJo [BASICS]",
+    "Channel: Aja Rieger Flow Cytometry",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 639.0,
+   "frac": 0.9,
+   "lines": [
+    "FlowJo [BASICS]",
+    "Channel: Aja Rieger Flow Cytometry",
+    "Search query: FlowJo tutorial flow cytometry gating",
+    "Software family: flow"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

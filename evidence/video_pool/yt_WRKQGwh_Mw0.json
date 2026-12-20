@@ -1,0 +1,55 @@
+{
+ "video_id": "yt_WRKQGwh_Mw0",
+ "platform": "youtube",
+ "platform_id": "WRKQGwh_Mw0",
+ "source_url": "https://www.youtube.com/watch?v=WRKQGwh_Mw0",
+ "title": "How to Use BLAST for Finding and Aligning DNA or Protein Sequences",
+ "channel": "Science Buddies",
+ "language": "en",
+ "duration_s": 758.0,
+ "query": "NCBI BLAST tutorial",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:34:31+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "How to Use BLAST for Finding and Aligning DNA or Protein Sequences",
+    "Channel: Science Buddies",
+    "Search query: NCBI BLAST tutorial",
+    "Software family: cloning",
+    "Language: en"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 341.1,
+   "frac": 0.45,
+   "lines": [
+    "How to Use BLAST for Finding and Aligning DNA or Protein Sequences",
+    "Channel: Science Buddies",
+    "Search query: NCBI BLAST tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 757.0,
+   "frac": 0.9,
+   "lines": [
+    "How to Use BLAST for Finding and Aligning DNA or Protein Sequences",
+    "Channel: Science Buddies",
+    "Search query: NCBI BLAST tutorial",
+    "Software family: cloning"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV1wgCvB1E2R",
+ "platform": "bilibili",
+ "platform_id": "BV1wgCvB1E2R",
+ "source_url": "https://www.bilibili.com/video/BV1wgCvB1E2R/",
+ "title": "如何使用 BLAST 查找和比对 DNA 或蛋白质序列",
+ "channel": "地铁冥想大师",
+ "language": "zh",
+ "duration_s": 758.0,
+ "query": "NCBI BLAST 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:14+08:00",
+ "processed_at": "2026-12-21T03:04:50+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "如何使用 BLAST 查找和比对 DNA 或蛋白质序列",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 341.1,
+   "frac": 0.45,
+   "lines": [
+    "科研软件教程",
+    "如何使用 BLAST 查找和比对 DNA 或蛋白质序列 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 757.0,
+   "frac": 0.9,
+   "lines": [
+    "如何使用 BLAST 查找和比对 DNA 或蛋白质序列 操作步骤",
+    "如何使用 BLAST 查找和比对 DNA 或蛋白质序列 结果导出"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,271 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-268-statistics-bbv17p4y1t7xr",
+  "title": "生物统计数据清洗、检验与图表导出｜GraphPad Prism实战应用之标准误",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「GraphPad Prism实战应用之标准误差线柱状图的制作及字体的修改」（https://www.bilibili.com/video/BV17P4y1T7XR/，作者/频道：路遥的世界，时长约 304.1s，证据类型：frame_ocr，证据时间点：24.3, 170.3, 279.8s）。\n任务目标：复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：GraphPad Prism实战应用之标准误差线柱状图的制作及字体的修改。\n输入位于 /home/cua/data/：\n- `/home/cua/data/group_comparison_results_raw.csv`: 表格（6 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（6 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`了解更多信息 / 新表图 / XY / 数据表 / 输入或导入新表中的数据`定位视频中演示的菜单、面板或按钮。\n3. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n4. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n5. 检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：NWS / 输入配对或重复则量资料在一个单独的行上的每个 / N / Mean_SD / 新表图。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/group_comparison_results.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：NWS、输入配对或重复则量资料在一个单独的行上的每个、N、Mean_SD、新表图。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：GraphPad Prism实战应用之标准误差线柱状图的制作及字体的修改。",
+  "steps": [
+    "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`了解更多信息 / 新表图 / XY / 数据表 / 输入或导入新表中的数据`定位视频中演示的菜单、面板或按钮。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：NWS / 输入配对或重复则量资料在一个单独的行上的每个 / N / Mean_SD / 新表图。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV17P4y1T7XR",
+    "platform": "bilibili",
+    "platform_id": "BV17P4y1T7XR",
+    "url": "https://www.bilibili.com/video/BV17P4y1T7XR/",
+    "title": "GraphPad Prism实战应用之标准误差线柱状图的制作及字体的修改",
+    "channel": "路遥的世界",
+    "duration_s": 304.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      24.3,
+      170.3,
+      279.8
+    ],
+    "ocr_excerpt": [
+      "t=24.3s: GraphPad楼8.0.2（263) | 文件 | 视图 | 入 | 更改 | 排列 | 系列： | 窗口",
+      "t=170.3s: 项目1:数据1-GraphPad楼镜8.0.2（263） | 文件编辑视图插入 | 更改 | 排列 | 系列： | 创口 | 文件 | 表",
+      "t=279.8s: 项目1:微据1-GraphPad楼镜8.0.2（263） | 文件 | 视图 | 入 | 更改 | 排列 | 系列： | 创口"
+    ]
+  },
+  "inputs": {
+    "group_comparison_results_raw.csv": "Comparison,N,Mean_SD,P_Value,Significance\n新表图,202,81.05,0.0294,*\n输入配对或重复则量资料在一个单独的行上的每个,98,32.57,0.0013,**\nNoise48,0,0,0,0\nNWS,61,71.8,0.0001,**\nNWS,61,71.8,0.0001,**\n列的表具有个分组变量每个组由一个列定义,48,12.25,0.0431,*\n",
+    "replicate_measurements.csv": "Comparison,N,Mean_SD,P_Value,Significance\n输入配对或重复则量资料在一个单独的行上的每个,98,32.57,0.0013,**\nNoise67,0,0,0,0\nNWS,61,71.8,0.0001,**\nNWS,61,71.8,0.0001,**\n列的表具有个分组变量每个组由一个列定义,48,12.25,0.0431,*\n新表图,202,81.05,0.0294,*\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/group_comparison_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Comparison,N,Mean_SD,P_Value,Significance",
+        "NWS,61,71.8,0.0001,**",
+        "列的表具有个分组变量每个组由一个列定义,48,12.25,0.0431,*",
+        "新表图,202,81.05,0.0294,*",
+        "输入配对或重复则量资料在一个单独的行上的每个,98,32.57,0.0013,**"
+      ],
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "NWS",
+        "列的表具有个分组变量每个组由一个列定义",
+        "新表图",
+        "输入配对或重复则量资料在一个单独的行上的每个"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Comparison",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Statistics": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "NWS",
+            "61",
+            "71.8",
+            "0.0001",
+            "**"
+          ],
+          [
+            "列的表具有个分组变量每个组由一个列定义",
+            "48",
+            "12.25",
+            "0.0431",
+            "*"
+          ],
+          [
+            "新表图",
+            "202",
+            "81.05",
+            "0.0294",
+            "*"
+          ],
+          [
+            "输入配对或重复则量资料在一个单独的行上的每个",
+            "98",
+            "32.57",
+            "0.0013",
+            "**"
+          ]
+        ]
+      },
+      "sheet_name": "Statistics",
+      "chart": false,
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "NWS",
+        "列的表具有个分组变量每个组由一个列定义",
+        "新表图",
+        "输入配对或重复则量资料在一个单独的行上的每个"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物统计数据清洗、检验与图表导出｜GraphPad Prism实战应用之标准误",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：GraphPad Prism实战应用之标准误差线柱状图的制作及字体的修改。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`了解更多信息 / 新表图 / XY / 数据表 / 输入或导入新表中的数据`定位视频中演示的菜单、面板或按钮。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：NWS / 输入配对或重复则量资料在一个单独的行上的每个 / N / Mean_SD / 新表图。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "NWS; 输入配对或重复则量资料在一个单独的行上的每个; N; Mean_SD; 新表图"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "NWS",
+            "61",
+            "71.8",
+            "0.0001",
+            "**"
+          ],
+          [
+            "列的表具有个分组变量每个组由一个列定义",
+            "48",
+            "12.25",
+            "0.0431",
+            "*"
+          ],
+          [
+            "新表图",
+            "202",
+            "81.05",
+            "0.0294",
+            "*"
+          ],
+          [
+            "输入配对或重复则量资料在一个单独的行上的每个",
+            "98",
+            "32.57",
+            "0.0013",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "NWS",
+        "输入配对或重复则量资料在一个单独的行上的每个",
+        "N",
+        "Mean_SD",
+        "新表图"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物统计数据清洗、检验与图表导出｜GraphPad Prism实战应用之标准误",
+      "labels": [
+        "NWS",
+        "输入配对或重复则量资料在一个单独的行上的每个",
+        "N",
+        "Mean_SD",
+        "新表图"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "NWS",
+    "输入配对或重复则量资料在一个单独的行上的每个",
+    "N",
+    "Mean_SD",
+    "新表图"
+  ],
+  "evidence": {
+    "timestamps": [
+      24.3,
+      170.3,
+      279.8
+    ],
+    "ocr_excerpt": [
+      "t=24.3s: GraphPad楼8.0.2（263) | 文件 | 视图 | 入 | 更改 | 排列 | 系列： | 窗口",
+      "t=170.3s: 项目1:数据1-GraphPad楼镜8.0.2（263） | 文件编辑视图插入 | 更改 | 排列 | 系列： | 创口 | 文件 | 表",
+      "t=279.8s: 项目1:微据1-GraphPad楼镜8.0.2（263） | 文件 | 视图 | 入 | 更改 | 排列 | 系列： | 创口"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV17P4y1T7XR",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV17P4y1T7XR/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV17P4y1T7XR.json"
+  }
+}

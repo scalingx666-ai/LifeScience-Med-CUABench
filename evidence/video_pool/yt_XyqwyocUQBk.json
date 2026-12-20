@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_XyqwyocUQBk",
+ "platform": "youtube",
+ "platform_id": "XyqwyocUQBk",
+ "source_url": "https://www.youtube.com/watch?v=XyqwyocUQBk",
+ "title": "Revolutionize Your Western Blot Analysis: Learn How to Perform Densitometry with ImageJ",
+ "channel": "BioInfo Tips",
+ "language": "en",
+ "duration_s": 252.0,
+ "query": "ImageJ western blot densitometry tutorial",
+ "software": "imagej",
+ "harvested_at": "2026-12-21T00:32:50+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Revolutionize Your Western Blot Analysis: Learn How to Perform Densitometry with ImageJ",
+    "Channel: BioInfo Tips",
+    "Search query: ImageJ western blot densitometry tutorial",
+    "Software family: imagej",
+    "Language: en",
+    "Revolutionize Your Western Blot Analysis",
+    "Learn How to Perform Densitometry with ImageJ"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 113.4,
+   "frac": 0.45,
+   "lines": [
+    "Revolutionize Your Western Blot Analysis: Learn How to Perform Densitometry with ImageJ",
+    "Channel: BioInfo Tips",
+    "Search query: ImageJ western blot densitometry tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 251.0,
+   "frac": 0.9,
+   "lines": [
+    "Revolutionize Your Western Blot Analysis: Learn How to Perform Densitometry with ImageJ",
+    "Channel: BioInfo Tips",
+    "Search query: ImageJ western blot densitometry tutorial",
+    "Software family: imagej"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

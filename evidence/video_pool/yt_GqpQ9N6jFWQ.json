@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_GqpQ9N6jFWQ",
+ "platform": "youtube",
+ "platform_id": "GqpQ9N6jFWQ",
+ "source_url": "https://www.youtube.com/watch?v=GqpQ9N6jFWQ",
+ "title": "DICOM viewer for Apple - Using Horos",
+ "channel": "Christopher Lack",
+ "language": "en",
+ "duration_s": 302.0,
+ "query": "Horos OsiriX DICOM tutorial",
+ "software": "imaging",
+ "harvested_at": "2026-12-21T00:35:38+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "DICOM viewer for Apple - Using Horos",
+    "Channel: Christopher Lack",
+    "Search query: Horos OsiriX DICOM tutorial",
+    "Software family: imaging",
+    "Language: en",
+    "DICOM viewer for Apple",
+    "Using Horos"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 135.9,
+   "frac": 0.45,
+   "lines": [
+    "DICOM viewer for Apple - Using Horos",
+    "Channel: Christopher Lack",
+    "Search query: Horos OsiriX DICOM tutorial",
+    "Software family: imaging"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 301.0,
+   "frac": 0.9,
+   "lines": [
+    "DICOM viewer for Apple - Using Horos",
+    "Channel: Christopher Lack",
+    "Search query: Horos OsiriX DICOM tutorial",
+    "Software family: imaging"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

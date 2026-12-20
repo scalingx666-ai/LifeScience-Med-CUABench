@@ -1,0 +1,268 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-266-statistics-bbv1654y1z7ux",
+  "title": "生物统计数据清洗、检验与图表导出｜R语言保姆级教程/Permanova分析/P",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「R语言保姆级教程/Permanova分析/PCoA NMDS PCA」（https://www.bilibili.com/video/BV1654y1Z7UX/，作者/频道：未知，时长约 860.4s，证据类型：frame_ocr，证据时间点：68.8, 481.8, 791.6s）。\n任务目标：复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：R语言保姆级教程/Permanova分析/PCoA NMDS PCA。\n输入位于 /home/cua/data/：\n- `/home/cua/data/group_comparison_results_raw.csv`: 表格（6 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n- `/home/cua/data/replicate_measurements.csv`: 表格（6 行数据；列：Comparison, N, Mean_SD, P_Value, Significance）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。\n2. 启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`段落 / 样式 / 编罐 / 索性分析不涉及统计检验无法提供给我们 / 个明确的指示值来告诉我们所观察到的图`定位视频中演示的菜单、面板或按钮。\n3. 运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。\n4. 在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。\n5. 检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。\n7. 在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。\n8. 在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。\n9. 导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：EndNote_20 / 文件 / N / Mean_SD。\n10. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/group_comparison_results.csv`（CSV，含表头与 4 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_workbook.ods`（ODS 工作簿，含 Sheet 与可核查数据/公式）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：EndNote_20、文件、N、Mean_SD。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：R语言保姆级教程/Permanova分析/PCoA NMDS PCA。",
+  "steps": [
+    "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+    "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`段落 / 样式 / 编罐 / 索性分析不涉及统计检验无法提供给我们 / 个明确的指示值来告诉我们所观察到的图`定位视频中演示的菜单、面板或按钮。",
+    "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+    "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+    "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+    "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+    "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+    "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：EndNote_20 / 文件 / N / Mean_SD。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "GraphPad Prism / SPSS / RStudio / JASP + LibreOffice",
+  "category": "statistics",
+  "difficulty": "medium",
+  "source_video": {
+    "video_id": "bili_BV1654y1Z7UX",
+    "platform": "bilibili",
+    "platform_id": "BV1654y1Z7UX",
+    "url": "https://www.bilibili.com/video/BV1654y1Z7UX/",
+    "title": "R语言保姆级教程/Permanova分析/PCoA NMDS PCA",
+    "channel": "",
+    "duration_s": 860.4,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      68.8,
+      481.8,
+      791.6
+    ],
+    "ocr_excerpt": [
+      "t=68.8s: 自动保存 | 新建Micr.... | 授索（AIt+Q） | 石尚轩 | 文件 | 开始 | 插入 | 绘图",
+      "t=481.8s: RStudio | File | Edit | Code | View | Plots | Session | Build",
+      "t=791.6s: RStudio | File | Edit | Code | View | Plots | Session | Build"
+    ]
+  },
+  "inputs": {
+    "group_comparison_results_raw.csv": "Comparison,N,Mean_SD,P_Value,Significance\n文件,91,70.29,0.0015,**\nNoise13,0,0,0,0\nEndNote_20,161,31.58,0.0077,**\nEndNote_20,161,31.58,0.0077,**\n剪贴板,70,66.19,0.0001,**\n开始,102,67.62,0.0042,**\n",
+    "replicate_measurements.csv": "Comparison,N,Mean_SD,P_Value,Significance\nEndNote_20,161,31.58,0.0077,**\nEndNote_20,161,31.58,0.0077,**\n剪贴板,70,66.19,0.0001,**\n开始,102,67.62,0.0042,**\n文件,91,70.29,0.0015,**\nNoise93,0,0,0,0\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/group_comparison_results.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Comparison,N,Mean_SD,P_Value,Significance",
+        "EndNote_20,161,31.58,0.0077,**",
+        "剪贴板,70,66.19,0.0001,**",
+        "开始,102,67.62,0.0042,**",
+        "文件,91,70.29,0.0015,**"
+      ],
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "EndNote_20",
+        "剪贴板",
+        "开始",
+        "文件"
+      ],
+      "min_rows": 4,
+      "required_columns": [
+        "Comparison",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_workbook.ods",
+      "kind": "ods",
+      "weight": 1.0,
+      "sheets": {
+        "Statistics": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "EndNote_20",
+            "161",
+            "31.58",
+            "0.0077",
+            "**"
+          ],
+          [
+            "剪贴板",
+            "70",
+            "66.19",
+            "0.0001",
+            "**"
+          ],
+          [
+            "开始",
+            "102",
+            "67.62",
+            "0.0042",
+            "**"
+          ],
+          [
+            "文件",
+            "91",
+            "70.29",
+            "0.0015",
+            "**"
+          ]
+        ]
+      },
+      "sheet_name": "Statistics",
+      "chart": false,
+      "must_contain": [
+        "Comparison",
+        "Mean_SD",
+        "P_Value",
+        "Significance",
+        "EndNote_20",
+        "剪贴板",
+        "开始",
+        "文件"
+      ],
+      "min_sheets": 1
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "生物统计数据清洗、检验与图表导出｜R语言保姆级教程/Permanova分析/P",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的统计建模/检验流程，核对组别、样本量、均值与 P 值后导出结构化结果与报告。 视频主题：R语言保姆级教程/Permanova分析/PCoA NMDS PCA。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/group_comparison_results_raw.csv`，核对表头（Comparison, N, Mean_SD, P_Value, Significance）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Comparison` 升序整理。",
+              "启动 GraphPad Prism / SPSS / RStudio / JASP + LibreOffice；对照视频 OCR 关键界面/字段：`段落 / 样式 / 编罐 / 索性分析不涉及统计检验无法提供给我们 / 个明确的指示值来告诉我们所观察到的图`定位视频中演示的菜单、面板或按钮。",
+              "运行 Analyze > Compare means / t test / ANOVA（或 RStudio/JASP 对应菜单），读取检验统计量与 P 值。",
+              "在结果查看器中将 Mean、SD、N、P_Value 与显著性标记整理成表格。",
+              "检查正态性/方差齐性选项，若视频演示非参数检验则切换到 Mann-Whitney/Kruskal-Wallis。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/group_comparison_results.csv`（CSV，列顺序为 Comparison, N, Mean_SD, P_Value, Significance，至少 4 行数据）。",
+              "在 LibreOffice Calc 中新建 ODS 工作簿 `/home/cua/out/analysis_workbook.ods`，Sheet 名 `Statistics`，放入清洗后的表格并保存。",
+              "在 LibreOffice Writer 中撰写含四节标题、结果表和来源说明的英文报告 `/home/cua/out/analysis_report.odt`，表格数值与 CSV 一致。",
+              "导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图中标注：EndNote_20 / 文件 / N / Mean_SD。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "EndNote_20; 文件; N; Mean_SD"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Comparison",
+            "N",
+            "Mean_SD",
+            "P_Value",
+            "Significance"
+          ],
+          [
+            "EndNote_20",
+            "161",
+            "31.58",
+            "0.0077",
+            "**"
+          ],
+          [
+            "剪贴板",
+            "70",
+            "66.19",
+            "0.0001",
+            "**"
+          ],
+          [
+            "开始",
+            "102",
+            "67.62",
+            "0.0042",
+            "**"
+          ],
+          [
+            "文件",
+            "91",
+            "70.29",
+            "0.0015",
+            "**"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "EndNote_20",
+        "文件",
+        "N",
+        "Mean_SD"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "生物统计数据清洗、检验与图表导出｜R语言保姆级教程/Permanova分析/P",
+      "labels": [
+        "EndNote_20",
+        "文件",
+        "N",
+        "Mean_SD"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "EndNote_20",
+    "文件",
+    "N",
+    "Mean_SD"
+  ],
+  "evidence": {
+    "timestamps": [
+      68.8,
+      481.8,
+      791.6
+    ],
+    "ocr_excerpt": [
+      "t=68.8s: 自动保存 | 新建Micr.... | 授索（AIt+Q） | 石尚轩 | 文件 | 开始 | 插入 | 绘图",
+      "t=481.8s: RStudio | File | Edit | Code | View | Plots | Session | Build",
+      "t=791.6s: RStudio | File | Edit | Code | View | Plots | Session | Build"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1654y1Z7UX",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1654y1Z7UX/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1654y1Z7UX.json"
+  }
+}

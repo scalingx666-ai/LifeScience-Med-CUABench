@@ -1,0 +1,57 @@
+{
+ "video_id": "yt__hubJE59Bwc",
+ "platform": "youtube",
+ "platform_id": "_hubJE59Bwc",
+ "source_url": "https://www.youtube.com/watch?v=_hubJE59Bwc",
+ "title": "CFX Manager™ Software Part 3: Biological and Technical Replicates",
+ "channel": "Bio-Rad Laboratories",
+ "language": "en",
+ "duration_s": 206.0,
+ "query": "Bio-Rad CFX Maestro qPCR tutorial",
+ "software": "qpcr",
+ "harvested_at": "2026-12-21T00:37:01+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "CFX Manager™ Software Part 3: Biological and Technical Replicates",
+    "Channel: Bio-Rad Laboratories",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr",
+    "Language: en",
+    "CFX Manager™ Software Part 3",
+    "Biological and Technical Replicates"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 92.7,
+   "frac": 0.45,
+   "lines": [
+    "CFX Manager™ Software Part 3: Biological and Technical Replicates",
+    "Channel: Bio-Rad Laboratories",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 205.0,
+   "frac": 0.9,
+   "lines": [
+    "CFX Manager™ Software Part 3: Biological and Technical Replicates",
+    "Channel: Bio-Rad Laboratories",
+    "Search query: Bio-Rad CFX Maestro qPCR tutorial",
+    "Software family: qpcr"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

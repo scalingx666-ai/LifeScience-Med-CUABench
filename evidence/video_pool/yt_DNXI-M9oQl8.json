@@ -1,0 +1,57 @@
+{
+ "video_id": "yt_DNXI-M9oQl8",
+ "platform": "youtube",
+ "platform_id": "DNXI-M9oQl8",
+ "source_url": "https://www.youtube.com/watch?v=DNXI-M9oQl8",
+ "title": "1. UCSC Genome Browser Tutorial: the basics",
+ "channel": "Sam Allon",
+ "language": "en",
+ "duration_s": 521.0,
+ "query": "UCSC Genome Browser tutorial",
+ "software": "genomics",
+ "harvested_at": "2026-12-21T00:33:53+08:00",
+ "processed_at": "2026-12-21T03:06:19+0800",
+ "evidence_kind": "youtube_search_metadata",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "1. UCSC Genome Browser Tutorial: the basics",
+    "Channel: Sam Allon",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics",
+    "Language: en",
+    "1. UCSC Genome Browser Tutorial",
+    "the basics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 234.5,
+   "frac": 0.45,
+   "lines": [
+    "1. UCSC Genome Browser Tutorial: the basics",
+    "Channel: Sam Allon",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  },
+  {
+   "t": 520.0,
+   "frac": 0.9,
+   "lines": [
+    "1. UCSC Genome Browser Tutorial: the basics",
+    "Channel: Sam Allon",
+    "Search query: UCSC Genome Browser tutorial",
+    "Software family: genomics"
+   ],
+   "boxes": [],
+   "source": "search_metadata"
+  }
+ ],
+ "n_frames": 3
+}

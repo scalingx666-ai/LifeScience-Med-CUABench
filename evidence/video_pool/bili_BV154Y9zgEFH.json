@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV154Y9zgEFH",
+ "platform": "bilibili",
+ "platform_id": "BV154Y9zgEFH",
+ "source_url": "https://www.bilibili.com/video/BV154Y9zgEFH/",
+ "title": "【基因家族速通】28.Hdock和Alphafold3分子对接&pymol美化详细教程&ppt组图及清晰导出&三连私Pymol分享指令和思维导图",
+ "channel": "枫源野_",
+ "language": "zh",
+ "duration_s": 520.0,
+ "query": "PyMOL 分子对接 可视化",
+ "software": "structural",
+ "harvested_at": "2026-12-21T00:46:54+08:00",
+ "processed_at": "2026-12-21T03:04:46+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Hdock网址：http://hdock.phys.hust.edu.cn/\n\n三连后私信关键词“pymol”将自动发送视频末尾表格和思维导图百度网盘链接。\n\nppi脚本为药理实验屋制作，可自行关注公众号获取。\n制作不易，请多多三连支持下吧!\n\nԾ ̮ Ծ不就是硬币吗？给你！",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "【基因家族速通】28.Hdock和Alphafold3分子对接&pymol美化详细教程&ppt组图及清晰导出&三连私Pymol分享指令和思维导图",
+    "Hdock网址：http://hdock.phys.hust.edu.cn"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 234.0,
+   "frac": 0.45,
+   "lines": [
+    "三连后私信关键词“pymol”将自动发送视频末尾表格和思维导图百度网盘链接",
+    "ppi脚本为药理实验屋制作，可自行关注公众号获取"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 519.0,
+   "frac": 0.9,
+   "lines": [
+    "制作不易，请多多三连支持下吧!",
+    "Ծ ̮ Ծ不就是硬币吗？给你！"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-055-genomics-bbv1tq4y1y7ca",
+  "title": "IGV/UCSC 基因组区间查看与变异整理｜【跟华盈学生信】The Human Prot",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「【跟华盈学生信】The Human Protein Atlas （HPA） 数据库——蛋白质研究集大成者」（https://www.bilibili.com/video/BV1Tq4y1Y7ca/，作者/频道：华盈生物-测蛋白，时长约 1109.6s，证据类型：frame_ocr，证据时间点：88.8, 621.4, 1020.8s）。\n任务目标：按视频演示在基因组浏览器中定位坐标、加载轨道/变异并检查基因结构，整理位点信息表并输出 ODS、报告和 PNG 图。 视频主题：【跟华盈学生信】The Human Protein Atlas （HPA） 数据库——蛋白质研究集大成者。\n输入位于 /home/cua/data/：\n- `/home/cua/data/genomic_loci_summary_raw.csv`: 表格（5 行数据；列：Locus, Chromosome, Position, Score, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Locus, Chromosome, Position, Score, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/genomic_loci_summary_raw.csv`，核对表头（Locus, Chromosome, Position, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Locus` 升序整理。\n2. 启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`GENERA / YDATA / TPS3 / ANTIDOCRES / VNLIDATION`定位视频中演示的菜单、面板或按钮。\n3. 在 IGV/UCSC/Ensembl 中选择参考基因组并导航到目标染色体坐标。\n4. 加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。\n5. 放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/genomic_loci_summary.csv`（CSV，列顺序为 Locus, Chromosome, Position, Score, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/genomic_loci_summary_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：ASLP / tP5tepet_36 / Chromosome / Position。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/genomic_loci_summary.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：ASLP、tP5tepet_36、Chromosome、Position。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "按视频演示在基因组浏览器中定位坐标、加载轨道/变异并检查基因结构，整理位点信息表并输出 ODS、报告和 PNG 图。 视频主题：【跟华盈学生信】The Human Protein Atlas （HPA） 数据库——蛋白质研究集大成者。",
+  "steps": [
+    "打开 `/home/cua/data/genomic_loci_summary_raw.csv`，核对表头（Locus, Chromosome, Position, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Locus` 升序整理。",
+    "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`GENERA / YDATA / TPS3 / ANTIDOCRES / VNLIDATION`定位视频中演示的菜单、面板或按钮。",
+    "在 IGV/UCSC/Ensembl 中选择参考基因组并导航到目标染色体坐标。",
+    "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+    "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/genomic_loci_summary.csv`（CSV，列顺序为 Locus, Chromosome, Position, Score, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/genomic_loci_summary_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：ASLP / tP5tepet_36 / Chromosome / Position。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "IGV / UCSC Genome Browser / Ensembl + LibreOffice",
+  "category": "genomics",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1Tq4y1Y7ca",
+    "platform": "bilibili",
+    "platform_id": "BV1Tq4y1Y7ca",
+    "url": "https://www.bilibili.com/video/BV1Tq4y1Y7ca/",
+    "title": "【跟华盈学生信】The Human Protein Atlas （HPA） 数据库——蛋白质研究集大成者",
+    "channel": "华盈生物-测蛋白",
+    "duration_s": 1109.6,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      88.8,
+      621.4,
+      1020.8
+    ],
+    "ocr_excerpt": [
+      "t=88.8s: THEHUMANPROTEINATLAS | MENUHEUPNEWS | 2751 | Recent news | fK.7.Fe0 2129 | 4Fe02520 | Mon.29 Jan 2129 | HRCSS ROOR",
+      "t=621.4s: r's bA | 洗 99 | THE HUMAN PROTEIN ATLAS** | M[NU KELPmS | ISSUEATLAS | ANTIDOOES | VALIDADON | AND",
+      "t=1020.8s: v's blog | THE HUMAN PROTEIN ATLAS | M[NU | KELPNmS | ANTIBOOES | VNLIDAION | AND | NEWS ARTCLES"
+    ]
+  },
+  "inputs": {
+    "genomic_loci_summary_raw.csv": "Locus,Chromosome,Position,Score,QC_Status\ntP5tepet_36,67.47,7.48,0.627,pass\nNoise82,0,0,0,0\nASLP,41.36,23.19,0.889,pass\nASLP,41.36,23.19,0.889,pass\nDOWNEOADAELE_CIIA,55.39,42.93,0.949,pass\n",
+    "reference_records.csv": "Locus,Chromosome,Position,Score,QC_Status\nASLP,41.36,23.19,0.889,pass\nDOWNEOADAELE_CIIA,55.39,42.93,0.949,pass\ntP5tepet_36,67.47,7.48,0.627,pass\nNoise25,0,0,0,0\nASLP,41.36,23.19,0.889,pass\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/genomic_loci_summary.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Locus,Chromosome,Position,Score,QC_Status",
+        "ASLP,41.36,23.19,0.889,pass",
+        "DOWNEOADAELE_CIIA,55.39,42.93,0.949,pass",
+        "tP5tepet_36,67.47,7.48,0.627,pass"
+      ],
+      "must_contain": [
+        "Locus",
+        "Chromosome",
+        "Position",
+        "Score",
+        "QC_Status",
+        "ASLP",
+        "DOWNEOADAELE_CIIA",
+        "tP5tepet_36"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Locus",
+        "Chromosome",
+        "Position"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "IGV/UCSC 基因组区间查看与变异整理｜【跟华盈学生信】The Human Prot",
+        "sections": [
+          [
+            "Objective",
+            [
+              "按视频演示在基因组浏览器中定位坐标、加载轨道/变异并检查基因结构，整理位点信息表并输出 ODS、报告和 PNG 图。 视频主题：【跟华盈学生信】The Human Protein Atlas （HPA） 数据库——蛋白质研究集大成者。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/genomic_loci_summary_raw.csv`，核对表头（Locus, Chromosome, Position, Score, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Locus` 升序整理。",
+              "启动 IGV / UCSC Genome Browser / Ensembl + LibreOffice；对照视频 OCR 关键界面/字段：`GENERA / YDATA / TPS3 / ANTIDOCRES / VNLIDATION`定位视频中演示的菜单、面板或按钮。",
+              "在 IGV/UCSC/Ensembl 中选择参考基因组并导航到目标染色体坐标。",
+              "加载基因注释/BAM/VCF 轨道，调整可见轨道高度与颜色。",
+              "放大目标外显子/启动子区域，检查覆盖峰、变异位点与基因方向。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/genomic_loci_summary.csv`（CSV，列顺序为 Locus, Chromosome, Position, Score, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/genomic_loci_summary_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：ASLP / tP5tepet_36 / Chromosome / Position。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "ASLP; tP5tepet_36; Chromosome; Position"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Locus",
+            "Chromosome",
+            "Position",
+            "Score",
+            "QC_Status"
+          ],
+          [
+            "ASLP",
+            "41.36",
+            "23.19",
+            "0.889",
+            "pass"
+          ],
+          [
+            "DOWNEOADAELE_CIIA",
+            "55.39",
+            "42.93",
+            "0.949",
+            "pass"
+          ],
+          [
+            "tP5tepet_36",
+            "67.47",
+            "7.48",
+            "0.627",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "ASLP",
+        "tP5tepet_36",
+        "Chromosome",
+        "Position"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "IGV/UCSC 基因组区间查看与变异整理｜【跟华盈学生信】The Human Prot",
+      "labels": [
+        "ASLP",
+        "tP5tepet_36",
+        "Chromosome",
+        "Position"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "ASLP",
+    "tP5tepet_36",
+    "Chromosome",
+    "Position"
+  ],
+  "evidence": {
+    "timestamps": [
+      88.8,
+      621.4,
+      1020.8
+    ],
+    "ocr_excerpt": [
+      "t=88.8s: THEHUMANPROTEINATLAS | MENUHEUPNEWS | 2751 | Recent news | fK.7.Fe0 2129 | 4Fe02520 | Mon.29 Jan 2129 | HRCSS ROOR",
+      "t=621.4s: r's bA | 洗 99 | THE HUMAN PROTEIN ATLAS** | M[NU KELPmS | ISSUEATLAS | ANTIDOOES | VALIDADON | AND",
+      "t=1020.8s: v's blog | THE HUMAN PROTEIN ATLAS | M[NU | KELPNmS | ANTIBOOES | VNLIDAION | AND | NEWS ARTCLES"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1Tq4y1Y7ca",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1Tq4y1Y7ca/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1Tq4y1Y7ca.json"
+  }
+}

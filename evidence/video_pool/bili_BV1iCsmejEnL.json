@@ -1,0 +1,50 @@
+{
+ "video_id": "bili_BV1iCsmejEnL",
+ "platform": "bilibili",
+ "platform_id": "BV1iCsmejEnL",
+ "source_url": "https://www.bilibili.com/video/BV1iCsmejEnL/",
+ "title": "科研工具推荐 | SnapGene_模拟琼脂糖凝胶电泳",
+ "channel": "ADG安联思",
+ "language": "zh",
+ "duration_s": 351.0,
+ "query": "SnapGene 教程",
+ "software": "cloning",
+ "harvested_at": "2026-12-21T00:47:06+08:00",
+ "processed_at": "2026-12-21T03:04:55+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "SnapGene：\n\n分子克隆，DNA序列分析，业界最受欢迎的分子克隆、DNA序列分析工具，用于分子生物学过程的规划、可视化以及文档化。2020年诺贝尔奖化学奖“基因剪刀”团队的选择。\n\n了解更多SnapGene功能及软件采购，欢迎访问中国官网：www.snapgene.cn",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "科研工具推荐 | SnapGene_模拟琼脂糖凝胶电泳",
+    "SnapGene："
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 158.0,
+   "frac": 0.45,
+   "lines": [
+    "分子克隆，DNA序列分析，业界最受欢迎的分子克隆、DNA序列分析工具，用于分子生物学过程的规划、可视化以及文档化",
+    "2020年诺贝尔奖化学奖“基因剪刀”团队的选择"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 350.0,
+   "frac": 0.9,
+   "lines": [
+    "了解更多SnapGene功能及软件采购，欢迎访问中国官网：www.snapgene.cn",
+    "科研工具推荐",
+    "SnapGene_模拟琼脂糖凝胶电泳"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

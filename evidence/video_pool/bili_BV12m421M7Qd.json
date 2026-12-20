@@ -1,0 +1,49 @@
+{
+ "video_id": "bili_BV12m421M7Qd",
+ "platform": "bilibili",
+ "platform_id": "BV12m421M7Qd",
+ "source_url": "https://www.bilibili.com/video/BV12m421M7Qd/",
+ "title": "Autodock GPU 分子对接 安装教程 -2 cuda环境配置",
+ "channel": "kikirikiii",
+ "language": "zh",
+ "duration_s": 689.0,
+ "query": "AutoDock Vina 教程",
+ "software": "docking",
+ "harvested_at": "2026-12-21T00:47:00+08:00",
+ "processed_at": "2026-12-21T03:04:54+0800",
+ "evidence_kind": "bilibili_metadata_description",
+ "description": "Autodock GPU的安装教程，使用GPUdocking 会比cpu docking的速度得到显著的提升",
+ "frames": [
+  {
+   "t": 0.0,
+   "frac": 0.0,
+   "lines": [
+    "Autodock GPU 分子对接 安装教程 -2 cuda环境配置",
+    "Autodock GPU的安装教程，使用GPUdocking 会比cpu docking的速度得到显著的提升"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 310.1,
+   "frac": 0.45,
+   "lines": [
+    "Autodock GPU的安装教程，使用GPUdocking 会比cpu docking的速度得到显著的提升",
+    "科研软件教程"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  },
+  {
+   "t": 688.0,
+   "frac": 0.9,
+   "lines": [
+    "科研软件教程",
+    "Autodock GPU 分子对接 安装教程 -2 cuda环境配置 操作步骤"
+   ],
+   "boxes": [],
+   "source": "metadata_description"
+  }
+ ],
+ "n_frames": 3
+}

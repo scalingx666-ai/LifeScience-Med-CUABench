@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-140-reference-bbv1jn4y1r7eg",
+  "title": "题录去重、字段补全与导出清单｜Zotero+ResearchRabbit",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「Zotero+ResearchRabbit  最强科研文献管理联合」（https://www.bilibili.com/video/BV1JN4y1R7eG/，作者/频道：spartacus117，时长约 205.0s，证据类型：bilibili_metadata_description，证据时间点：0.0, 92.2, 204.0s）。\n任务目标：复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero+ResearchRabbit 最强科研文献管理联合。\n输入位于 /home/cua/data/：\n- `/home/cua/data/citation_screening_raw.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`科研软件教程`定位视频中演示的菜单、面板或按钮。\n3. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n4. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n5. 在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：REFE_R7eG_2 / 科研软件教程 / Journal / Year。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/citation_screening.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：REFE_R7eG_2、科研软件教程、Journal、Year。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero+ResearchRabbit 最强科研文献管理联合。",
+  "steps": [
+    "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`科研软件教程`定位视频中演示的菜单、面板或按钮。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：REFE_R7eG_2 / 科研软件教程 / Journal / Year。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1JN4y1R7eG",
+    "platform": "bilibili",
+    "platform_id": "BV1JN4y1R7eG",
+    "url": "https://www.bilibili.com/video/BV1JN4y1R7eG/",
+    "title": "Zotero+ResearchRabbit  最强科研文献管理联合",
+    "channel": "spartacus117",
+    "duration_s": 205.0,
+    "language": "zh",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_ts": [
+      0.0,
+      92.2,
+      204.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Zotero+ResearchRabbit 最强科研文献管理联合 | 最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程",
+      "t=92.2s: 最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程 | 科研软件教程",
+      "t=204.0s: 科研软件教程 | Zotero+ResearchRabbit 最强科研文献管理联合 操作步骤"
+    ]
+  },
+  "inputs": {
+    "citation_screening_raw.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nNoise68,0,0,0,0\nREFE_R7eG_2,54.23,2015,0.628,review\nREFE_R7eG_2,54.23,2015,0.628,review\nREFE_R7eG_3,61.4,2021,0.771,pass\n科研软件教程,7.43,2016,0.794,pass\n",
+    "reference_records.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nREFE_R7eG_2,54.23,2015,0.628,review\nREFE_R7eG_3,61.4,2021,0.771,pass\n科研软件教程,7.43,2016,0.794,pass\nNoise10,0,0,0,0\nREFE_R7eG_2,54.23,2015,0.628,review\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/citation_screening.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Citation_Key,Journal,Year,Relevance,QC_Status",
+        "REFE_R7eG_2,54.23,2015,0.628,review",
+        "REFE_R7eG_3,61.4,2021,0.771,pass",
+        "科研软件教程,7.43,2016,0.794,pass"
+      ],
+      "must_contain": [
+        "Citation_Key",
+        "Journal",
+        "Year",
+        "Relevance",
+        "QC_Status",
+        "REFE_R7eG_2",
+        "REFE_R7eG_3",
+        "科研软件教程"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Citation_Key",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "题录去重、字段补全与导出清单｜Zotero+ResearchRabbit",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：Zotero+ResearchRabbit 最强科研文献管理联合。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频标题/简介元数据关键词：`科研软件教程`定位视频中演示的菜单、面板或按钮。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：REFE_R7eG_2 / 科研软件教程 / Journal / Year。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "REFE_R7eG_2; 科研软件教程; Journal; Year"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Citation_Key",
+            "Journal",
+            "Year",
+            "Relevance",
+            "QC_Status"
+          ],
+          [
+            "REFE_R7eG_2",
+            "54.23",
+            "2015",
+            "0.628",
+            "review"
+          ],
+          [
+            "REFE_R7eG_3",
+            "61.4",
+            "2021",
+            "0.771",
+            "pass"
+          ],
+          [
+            "科研软件教程",
+            "7.43",
+            "2016",
+            "0.794",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "REFE_R7eG_2",
+        "科研软件教程",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "题录去重、字段补全与导出清单｜Zotero+ResearchRabbit",
+      "labels": [
+        "REFE_R7eG_2",
+        "科研软件教程",
+        "Journal",
+        "Year"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "REFE_R7eG_2",
+    "科研软件教程",
+    "Journal",
+    "Year"
+  ],
+  "evidence": {
+    "timestamps": [
+      0.0,
+      92.2,
+      204.0
+    ],
+    "ocr_excerpt": [
+      "t=0.0s: Zotero+ResearchRabbit 最强科研文献管理联合 | 最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程",
+      "t=92.2s: 最强文献管理，搜寻软件联合，效率翻倍！如何将Zotero 与 ResearchRabbit 联合使用？搬运油管官网教程 | 科研软件教程",
+      "t=204.0s: 科研软件教程 | Zotero+ResearchRabbit 最强科研文献管理联合 操作步骤"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1JN4y1R7eG",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1JN4y1R7eG/",
+    "evidence_kind": "bilibili_metadata_description",
+    "evidence_file": "evidence/video_pool/bili_BV1JN4y1R7eG.json"
+  }
+}

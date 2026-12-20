@@ -1,0 +1,201 @@
+{
+  "schema_version": "video_pool_v1",
+  "task_id": "vp-145-reference-bbv1jp411t7dy",
+  "title": "题录去重、字段补全与导出清单｜zotfile，文献自定义名称！zotero",
+  "description": "你是一名生命科学研究员。本任务取材自 bilibili 真实科研软件教程「zotfile，文献自定义名称！zotero中一个不能没有的重要插件~（zotero小白生存指南6）」（https://www.bilibili.com/video/BV1jP411T7dY/，作者/频道：科研少女王同学，时长约 593.1s，证据类型：frame_ocr，证据时间点：47.4, 332.1, 545.6s）。\n任务目标：复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：zotfile，文献自定义名称！zotero中一个不能没有的重要插件~（zotero小白生存指南6）。\n输入位于 /home/cua/data/：\n- `/home/cua/data/citation_screening_raw.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n- `/home/cua/data/reference_records.csv`: 表格（5 行数据；列：Citation_Key, Journal, Year, Relevance, QC_Status）\n请仅通过图形界面完成以下步骤（严格 GUI-only，不得使用终端/shell/命令行脚本）：\n1. 打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。\n2. 启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`施引文献 / pdl / Wordi2016 / 酸洗 / 酸洗相关`定位视频中演示的菜单、面板或按钮。\n3. 运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。\n4. 按关键词/作者筛选文献，给目标条目添加标签与笔记。\n5. 在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。\n6. 在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。\n7. 在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。\n8. 在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：AaQ / oog / Journal / Year。\n9. 逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。\n交付物（全部保存到 /home/cua/out/）：\n- `/home/cua/out/citation_screening.csv`（CSV，含表头与 3 行数据，列名/字段需与任务步骤一致）\n- `/home/cua/out/analysis_report.odt`（英文 Writer 报告，含 Objective、Methods、Results、Conclusions 四节、表格与关键数值）\n- `/home/cua/out/key_figure.png`（PNG 图，至少 240x160）\n关键结果/标注必须包含：AaQ、oog、Journal、Year。\n说明：输入练习表为按视频工作流构造的合成样本（含 1 行 Noise 占位与重复行），软件界面术语、步骤与证据时间戳来自上述真实视频的画面 OCR、字幕或简介元数据。\n报告中的数值、sample 名和结论必须与导出的表格/图件一致；完成后确认所有文件存在且格式可打开。",
+  "goal": "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：zotfile，文献自定义名称！zotero中一个不能没有的重要插件~（zotero小白生存指南6）。",
+  "steps": [
+    "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+    "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`施引文献 / pdl / Wordi2016 / 酸洗 / 酸洗相关`定位视频中演示的菜单、面板或按钮。",
+    "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+    "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+    "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+    "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+    "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+    "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：AaQ / oog / Journal / Year。",
+    "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+  ],
+  "software": "Zotero / EndNote + LibreOffice Calc/Writer",
+  "category": "reference",
+  "difficulty": "easy",
+  "source_video": {
+    "video_id": "bili_BV1jP411T7dY",
+    "platform": "bilibili",
+    "platform_id": "BV1jP411T7dY",
+    "url": "https://www.bilibili.com/video/BV1jP411T7dY/",
+    "title": "zotfile，文献自定义名称！zotero中一个不能没有的重要插件~（zotero小白生存指南6）",
+    "channel": "科研少女王同学",
+    "duration_s": 593.1,
+    "language": "zh",
+    "evidence_kind": "frame_ocr",
+    "evidence_ts": [
+      47.4,
+      332.1,
+      545.6
+    ],
+    "ocr_excerpt": [
+      "t=47.4s: 演示分类·Zobero | Sililbili | 文件(E编（E）查看工具①帮助H) | 所有域&标签 | 打开工作区 | 标题 | 创期 | 我的文库",
+      "t=332.1s: 演示分类·Zo | bandicam | bandica | 文件(D编辑(D查看工具①帮助(H) | 2022-12-12022-12- | ·所有城&标签 | 关打开工作区 | 标题",
+      "t=545.6s: PDE | 演示分类-Zotero | bandrcam | bandkcam | 2022-5 | 文件(E编辑（E）查看工具①帮动(H) | 2022-12-12022-12-1 B/L2SM-5 | ·所有城改标签"
+    ]
+  },
+  "inputs": {
+    "citation_screening_raw.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nAaQ,81.5,2015,0.687,review\nAaQ,81.5,2015,0.687,review\nMAC实_Qngm2022,88.58,2023,0.935,pass\noog,62.15,2023,0.753,pass\nNoise14,0,0,0,0\n",
+    "reference_records.csv": "Citation_Key,Journal,Year,Relevance,QC_Status\nMAC实_Qngm2022,88.58,2023,0.935,pass\noog,62.15,2023,0.753,pass\nNoise31,0,0,0,0\nAaQ,81.5,2015,0.687,review\nAaQ,81.5,2015,0.687,review\n"
+  },
+  "outputs": [
+    {
+      "path": "/home/cua/out/citation_screening.csv",
+      "kind": "csv",
+      "weight": 1.0,
+      "lines": [
+        "Citation_Key,Journal,Year,Relevance,QC_Status",
+        "AaQ,81.5,2015,0.687,review",
+        "MAC实_Qngm2022,88.58,2023,0.935,pass",
+        "oog,62.15,2023,0.753,pass"
+      ],
+      "must_contain": [
+        "Citation_Key",
+        "Journal",
+        "Year",
+        "Relevance",
+        "QC_Status",
+        "AaQ",
+        "MAC实_Qngm2022",
+        "oog"
+      ],
+      "min_rows": 3,
+      "required_columns": [
+        "Citation_Key",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/analysis_report.odt",
+      "kind": "odt",
+      "weight": 1.0,
+      "odt": {
+        "title": "题录去重、字段补全与导出清单｜zotfile，文献自定义名称！zotero",
+        "sections": [
+          [
+            "Objective",
+            [
+              "复现视频中的文献筛选、PDF/笔记关联与引文插入操作，整理可核查的题录表。 视频主题：zotfile，文献自定义名称！zotero中一个不能没有的重要插件~（zotero小白生存指南6）。"
+            ]
+          ],
+          [
+            "Methods",
+            [
+              "打开 `/home/cua/data/citation_screening_raw.csv`，核对表头（Citation_Key, Journal, Year, Relevance, QC_Status）；删除第一列以 `Noise` 开头的占位行并去除重复行，按 `Citation_Key` 升序整理。",
+              "启动 Zotero / EndNote + LibreOffice Calc/Writer；对照视频 OCR 关键界面/字段：`施引文献 / pdl / Wordi2016 / 酸洗 / 酸洗相关`定位视频中演示的菜单、面板或按钮。",
+              "运行 Duplicate Items/查找重复，合并重复题录并保留完整字段。",
+              "按关键词/作者筛选文献，给目标条目添加标签与笔记。",
+              "在 Writer 中插入引文并选择参考文献样式，检查编号与作者年份。",
+              "在 GUI 中导出清洗后的结果到 `/home/cua/out/citation_screening.csv`（CSV，列顺序为 Citation_Key, Journal, Year, Relevance, QC_Status，至少 3 行数据）。",
+              "在 LibreOffice Writer 中撰写英文报告 `/home/cua/out/analysis_report.odt`，包含 Objective、Methods、Results、Conclusions 四节和结果表格，引用 参考数据文件：`/home/cua/data/citation_screening_raw.csv`。",
+              "在 LibreOffice 或绘图工具中制作并导出 `/home/cua/out/key_figure.png`（PNG，至少 240x160），图内标注关键字段：AaQ / oog / Journal / Year。",
+              "逐项检查交付文件路径、格式、表头、图表与报告内容一致，确认所有文件已保存到 /home/cua/out/。"
+            ]
+          ],
+          [
+            "Results",
+            [
+              "AaQ; oog; Journal; Year"
+            ]
+          ],
+          [
+            "Conclusions",
+            [
+              "All requested GUI workflows and exports are complete."
+            ]
+          ]
+        ],
+        "table": [
+          [
+            "Citation_Key",
+            "Journal",
+            "Year",
+            "Relevance",
+            "QC_Status"
+          ],
+          [
+            "AaQ",
+            "81.5",
+            "2015",
+            "0.687",
+            "review"
+          ],
+          [
+            "MAC实_Qngm2022",
+            "88.58",
+            "2023",
+            "0.935",
+            "pass"
+          ],
+          [
+            "oog",
+            "62.15",
+            "2023",
+            "0.753",
+            "pass"
+          ]
+        ]
+      },
+      "required_sections": [
+        "Objective",
+        "Methods",
+        "Results",
+        "Conclusions"
+      ],
+      "require_table": true,
+      "must_contain": [
+        "AaQ",
+        "oog",
+        "Journal",
+        "Year"
+      ]
+    },
+    {
+      "path": "/home/cua/out/key_figure.png",
+      "kind": "png",
+      "weight": 1.0,
+      "width": 640,
+      "height": 400,
+      "label": "题录去重、字段补全与导出清单｜zotfile，文献自定义名称！zotero",
+      "labels": [
+        "AaQ",
+        "oog",
+        "Journal",
+        "Year"
+      ],
+      "min_width": 240,
+      "min_height": 160
+    }
+  ],
+  "must_contain": [
+    "AaQ",
+    "oog",
+    "Journal",
+    "Year"
+  ],
+  "evidence": {
+    "timestamps": [
+      47.4,
+      332.1,
+      545.6
+    ],
+    "ocr_excerpt": [
+      "t=47.4s: 演示分类·Zobero | Sililbili | 文件(E编（E）查看工具①帮助H) | 所有域&标签 | 打开工作区 | 标题 | 创期 | 我的文库",
+      "t=332.1s: 演示分类·Zo | bandicam | bandica | 文件(D编辑(D查看工具①帮助(H) | 2022-12-12022-12- | ·所有城&标签 | 关打开工作区 | 标题",
+      "t=545.6s: PDE | 演示分类-Zotero | bandrcam | bandkcam | 2022-5 | 文件(E编辑（E）查看工具①帮动(H) | 2022-12-12022-12-1 B/L2SM-5 | ·所有城改标签"
+    ]
+  },
+  "provenance": {
+    "video_id": "bili_BV1jP411T7dY",
+    "platform": "bilibili",
+    "source_url": "https://www.bilibili.com/video/BV1jP411T7dY/",
+    "evidence_kind": "frame_ocr",
+    "evidence_file": "evidence/video_pool/bili_BV1jP411T7dY.json"
+  }
+}
