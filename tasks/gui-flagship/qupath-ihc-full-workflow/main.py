@@ -296,8 +296,10 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
                                           'DAB': dab, 'Area': area})
                     import statistics as _st
                     checks = []
-                    img_set = set(x['Image'] for x in meas_rows)
-                    checks.append(set(VALID_CASES).issubset(img_set))
+                    # Inspect the raw export too: filtered measurements omit QC failures.
+                    exported = {Path(str(r.get(c_img, '')).strip()).stem for r in raw_rows}
+                    checks.append(exported == set(VALID_CASES)
+                                  and {r['Image'] for r in meas_rows} == set(VALID_CASES))
                     for c in VALID_CASES:
                         exp = cases[c]
                         cr = [x for x in meas_rows if x['Image'] == c]

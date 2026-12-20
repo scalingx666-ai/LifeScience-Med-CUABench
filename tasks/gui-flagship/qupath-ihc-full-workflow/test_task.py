@@ -43,6 +43,17 @@ def test_golden_full_pass():
     assert asyncio.run(mod.evaluate(mod.load()[0], s)) == [1.0]
 
 
+def test_excluded_case_in_measurement_export():
+    path = '/home/cua/out/exports/ihc_measurements.csv'
+    export = _golden_files()[path]
+    extra = b'Case05,' + export.splitlines()[1].split(b',', 1)[1]
+
+    def score(data):
+        return asyncio.run(mod.evaluate(mod.load()[0], MockSession({path: data})))[0]
+
+    assert score(export.rstrip() + b'\n' + extra) < score(export)
+
+
 def test_empty_zero():
     assert asyncio.run(mod.evaluate(mod.load()[0], MockSession())) == [0.0]
 

@@ -146,6 +146,22 @@ async def solve_task(task_cfg, session, here: Path, cfg: dict):
     await session.write_file('/tmp/pymol_post.py', _post(cfg))
     await session.run_command('python3 /tmp/pymol_post.py > /tmp/pymol_post.log 2>&1', check=False)
 
+def _pocket_credit(rows, residues):
+    """One independent identity and distance check per expected residue."""
+    expected = {(r['Chain'], r['ResName'], r['ResNum']): r['MinDistance_A'] for r in residues}
+    distances = {}
+    for row in rows:
+        if len(row) != 4:
+            continue
+        key = tuple(value.strip() for value in row[:3])
+        distances.setdefault(key, []).append(row[3])
+    # Count surplus rows and reject ambiguous matches instead of taking the
+    # last value for a duplicated key. Missing rows earn no distance credit.
+    matched = [k for k in expected if len(distances.get(k, ())) == 1]
+    correct = sum(close(distances[k][0], expected[k], rel=0.05, abs_tol=0.15) for k in matched)
+    return (0.24 * len(matched) + 0.10 * correct) / max(len(expected), len(rows), 1)
+
+
 async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
     if await gui_only_violated(session):
         print('GUI-ONLY VIOLATION detected; score=0')
@@ -180,9 +196,12 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
         txt = await _text(f'{OUT_DIR}/summary.csv')
         if txt:
             import csv as _csv
-            rr = {r[0].strip(): r[1].strip() for r in _csv.reader(txt.splitlines()) if len(r) >= 2}
-            if str(e['atoms']) == rr.get('Atoms'): score += 0.08
-            if str(e['residues']) == rr.get('Residues'): score += 0.05
+            metrics = {}
+            for row in _csv.reader(txt.splitlines()):
+                if len(row) >= 2:
+                    metrics.setdefault(row[0].strip(), []).append(row[1].strip())
+            if metrics.get('Atoms') == [str(e['atoms'])]: score += 0.08
+            if metrics.get('Residues') == [str(e['residues'])]: score += 0.05
     else:
         txt = await _text(f'{OUT_DIR}/pocket_residues.csv')
         if txt:
@@ -190,13 +209,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
             rr = [r for r in _csv.reader(txt.splitlines()) if any(x.strip() for x in r)]
             if rr and [h.strip() for h in rr[0]] == ['Chain','ResName','ResNum','MinDistance_A']:
                 score += 0.06
-                got = {(r[0].strip(), r[1].strip(), r[2].strip()): float(r[3]) for r in rr[1:] if len(r) >= 4}
-                exp = {(r['Chain'], r['ResName'], r['ResNum']): r['MinDistance_A'] for r in e['residues']}
-                inter = set(got) & set(exp)
-                score += 0.24 * len(inter) / max(len(exp), 1)
-                if inter:
-                    okd = sum(1 for k in inter if close(got[k], exp[k], rel=0.05, abs_tol=0.15))
-                    score += 0.10 * okd / len(inter)
+                score += _pocket_credit(rr[1:], e['residues'])
     # PNG + PSE 0.25
     pb = await _bytes(f'{OUT_DIR}/{png_name}')
     if pb:
