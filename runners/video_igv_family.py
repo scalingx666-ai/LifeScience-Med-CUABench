@@ -124,7 +124,7 @@ async def solve_task(task_cfg, session, here: Path, cfg: dict):
         end = exp['regions'][0]['end']
         batch = [f'genome {IN_DIR}/chr22.mini.fa', f'load {IN_DIR}/genotypes.vcf',
                  f'goto 22:{lead}-{end}', f'snapshotDirectory {OUT_DIR}',
-                 'snapshot region_review.png', f'saveSession {OUT_DIR}/igv_session.xml', 'exit']
+                 'snapshot region_review.png', f'saveSession {OUT_DIR}/region_session.xml', 'exit']
     elif variant == 'panel':
         lead = exp['lead_pos']; minp = exp['min_pos']
         batch = [f'genome {IN_DIR}/chr22.mini.fa', f'load {IN_DIR}/genotypes.vcf',
@@ -222,9 +222,14 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
             rr = [x for x in _csv.reader(txt.splitlines()) if any(y.strip() for y in x)]
             if rr and [h.strip() for h in rr[0]] == ['rsid','chrom','pos','ref','alt','info_af','info_dp'] and len(rr) > 1:
                 g = rr[1]
-                ok = (g[0].strip() == e['lead_rsid'] and g[1].strip() == e['chrom'] and int(float(g[2])) == e['lead_pos']
-                      and g[3].strip() == e['lead_ref'] and g[4].strip() == e['lead_alt']
-                      and close(float(g[5]), e['lead_info_af'], rel=0.02, abs_tol=0.01) and int(float(g[6])) == e['lead_info_dp'])
+                try:
+                    ok = (len(rr) == 2 and len(g) == 7 and g[0].strip() == e['lead_rsid']
+                          and g[1].strip() == e['chrom'] and float(g[2]) == e['lead_pos']
+                          and g[3].strip() == e['lead_ref'] and g[4].strip() == e['lead_alt']
+                          and close(float(g[5]), e['lead_info_af'], rel=0.02, abs_tol=0.01)
+                          and float(g[6]) == e['lead_info_dp'])
+                except ValueError:
+                    ok = False
                 score += 0.25 if ok else 0.0
         ob = await _bytes(f'{OUT_DIR}/summary.ods')
         if ob:
@@ -261,19 +266,24 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
             except Exception: pass
     elif variant == 'region':
         txt = await _text(f'{OUT_DIR}/region_summary.csv')
-        rows = []
         if txt:
             rr = [x for x in _csv.reader(txt.splitlines()) if any(y.strip() for y in x)]
             if rr and [h.strip() for h in rr[0]] == ['Region','Start','End','N_Variants','N_SNP','N_INDEL','Mean_AF']:
                 score += 0.08
-                for raw in rr[1:]:
-                    rows.append(raw)
+                rows = rr[1:]
                 ok = 0
                 for exp in e['regions']:
-                    match = next((r for r in rows if r[0].strip() == exp['name']), None)
-                    if match and int(float(match[1])) == exp['start'] and int(float(match[2])) == exp['end']                        and int(float(match[3])) == exp['N_Variants'] and int(float(match[4])) == exp['N_SNP']                        and int(float(match[5])) == exp['N_INDEL'] and close(float(match[6]), exp['Mean_AF'], rel=0.05, abs_tol=0.005):
+                    matches = [r for r in rows if r[0].strip() == exp['name']]
+                    if len(matches) != 1 or len(matches[0]) != 7:
+                        continue
+                    try:
+                        *counts, af = map(float, matches[0][1:])
+                    except ValueError:
+                        continue
+                    keys = ('start', 'end', 'N_Variants', 'N_SNP', 'N_INDEL')
+                    if counts == [exp[k] for k in keys] and close(af, exp['Mean_AF'], rel=0.05, abs_tol=0.005):
                         ok += 1
-                score += 0.27 * ok / len(e['regions'])
+                score += 0.27 * ok / max(len(rows), len(e['regions']))
         ob = await _bytes(f'{OUT_DIR}/region_stats.ods')
         if ob:
             try:
@@ -290,7 +300,15 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
             if info and info[0] >= 900 and info[1] >= 500: score += 0.07
             if len(pb) >= 8000: score += 0.04
         r0 = e['regions'][0]
-        score += 0.11 * check_session(await _text(f'{OUT_DIR}/igv_session.xml'), lambda a, b: a <= r0['start'] and b >= r0['start'] and (b - a) <= 12000)
+        # Old Oracle runs saved igv_session.xml. Prefer the documented file even
+        # when it is empty. The region is half-open, IGV's display is inclusive.
+        path = f'{OUT_DIR}/region_session.xml'
+        if not await session.file_exists(path):
+            path = f'{OUT_DIR}/igv_session.xml'
+        score += 0.11 * check_session(
+            await _text(path),
+            lambda a, b: a <= r0['start'] and b >= r0['end'] - 1 and b - a <= 12000,
+        )
         odt = await _bytes(f'{OUT_DIR}/report.odt')
         if odt:
             try:
