@@ -167,8 +167,8 @@ lines = [','.join(cols)] + [','.join(str(r[c]) for c in cols) for r in case_rows
 (OUT/'summary.csv').write_text('\n'.join(lines) + '\n')
 ods_rows = [cols]
 for i, r in enumerate(case_rows):
-    ods_rows.append([r['CaseID'], r['Image'], r['Tissue'], {'v': r['Total_Cells'], 'f': f'=COUNTA(A{i+2}:A{i+2})'},
-                     r['Positive_Cells'], r['Negative_Cells'], {'v': r['Positive_Pct'], 'f': f'=100*E{i+2}/D{i+2}'},
+    ods_rows.append([r['CaseID'], r['Image'], r['Tissue'], {'v': r['Total_Cells'], 'f': f'=[.E{i+2}]+[.F{i+2}]'},
+                     r['Positive_Cells'], r['Negative_Cells'], {'v': r['Positive_Pct'], 'f': f'=ROUND(100*[.E{i+2}]/[.D{i+2}];4)'},
                      r['Mean_DAB_All'], r['Mean_DAB_Positive'], r['Mean_DAB_Negative']])
 # QC sheet
 qc_rows = [['CaseID','Image','QC_Status','QC_Reason']]

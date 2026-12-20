@@ -68,7 +68,8 @@ if variant == 'lead':
     row = [r[2], r[0], pos, r[3], r[4], af, dp]
     (OUT/'lead_variant.csv').write_text('rsid,chrom,pos,ref,alt,info_af,info_dp\n' + ','.join(str(x) for x in row) + '\n')
     sheets = {'Lead': [['rsid','chrom','pos','ref','alt','info_af','info_dp'],
-                       [row[0], row[1], row[2], row[3], row[4], {'v': row[5], 'f': f'=MAX(0,{row[5]})'}, row[6]]]}
+                       [row[0], row[1], row[2], row[3], row[4], {'v': row[5], 'f': '=MAX(0;[Source.A2])'}, row[6]]],
+              'Source': [['INFO_AF'], [af]]}
     (OUT/'summary.ods').write_bytes(build_ods(sheets))
     png = (OUT/'igv_review.png').read_bytes() if (OUT/'igv_review.png').exists() else None
     table = [['rsid','chrom','pos','ref','alt','info_af','info_dp'], [str(x) for x in row]]
@@ -93,8 +94,8 @@ elif variant == 'region':
     (OUT/'region_summary.csv').write_text('\n'.join(lines_out) + '\n')
     ods_rows = [cols]
     for i, r in enumerate(rows):
-        ods_rows.append([r['Region'], r['Start'], r['End'], r['N_Variants'], r['N_SNP'], r['N_INDEL'],
-                         {'v': r['Mean_AF'], 'f': f'=ROUND(AVERAGE(C{i+3}:C{i+3}),4)'}])
+        ods_rows.append([r['Region'], r['Start'], r['End'], r['N_Variants'], r['N_SNP'],
+                         {'v': r['N_INDEL'], 'f': f'=[.D{i+2}]-[.E{i+2}]'}, r['Mean_AF']])
     (OUT/'region_stats.ods').write_bytes(build_ods({'Regions': ods_rows}, chart_sheet='Regions', chart_title='Variants per region'))
     png = (OUT/'region_review.png').read_bytes() if (OUT/'region_review.png').exists() else None
     sections = [
@@ -171,7 +172,7 @@ from video_common import build_ods, build_odt
 from pathlib import Path
 OUT=Path('/home/cua/out')
 exp=__EXP__
-rows=[['Metric','Value'],['Lead_Pos',exp['lead_pos']],['Lead_Region','22:%d-%d'%(exp['lead_pos']-1000,exp['lead_pos']+1000)],['Min_Pos',dict(v=exp['min_pos'],f='=ROUND(B2-%d,0)'%(exp['lead_pos']-exp['min_pos']))],['Min_Region','22:%d-%d'%(exp['min_pos'],exp['min_pos']+2000)]]
+rows=[['Metric','Value'],['Lead_Pos',exp['lead_pos']],['Lead_Region','22:%d-%d'%(exp['lead_pos']-1000,exp['lead_pos']+1000)],['Min_Pos',dict(v=exp['min_pos'],f='=[.B2]-%d'%(exp['lead_pos']-exp['min_pos']))],['Min_Region','22:%d-%d'%(exp['min_pos'],exp['min_pos']+2000)]]
 (OUT/'summary.ods').write_bytes(build_ods({{'Summary':rows}}, chart_sheet='Summary', chart_title='IGV loci summary'))
 png=(OUT/'igv_panel.png').read_bytes() if (OUT/'igv_panel.png').exists() else None
 sections=[('Objective',['Create a two-locus IGV review panel for the lead and first chr22 variants.']),('Methods',['IGV batch navigated to two loci and saved snapshots/sessions; GIMP assembled a labeled two-panel XCF and PNG; LibreOffice summarized the loci.']),('Results',[f"Lead locus 22:{exp['lead_pos']-1000}-{exp['lead_pos']+1000}; first variant locus 22:{exp['min_pos']}-{exp['min_pos']+2000}."]),('Conclusions',['The two-locus IGV panel and summary were generated following the video-derived IGV workflow.'])]

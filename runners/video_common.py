@@ -34,6 +34,7 @@ def build_ods(sheets, chart_sheet=None, chart_title="Chart"):
         tables.append(f'<table:table table:name="{esc(name)}">' + "".join(trs) + "</table:table>")
     ns = ('xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" '
           'xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" '
+          'xmlns:of="urn:oasis:names:tc:opendocument:xmlns:of:1.2" '
           'xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"')
     content = f'<?xml version="1.0" encoding="UTF-8"?><office:document-content {ns}><office:body><office:spreadsheet>{"".join(tables)}</office:spreadsheet></office:body></office:document-content>'
     manifest_entries = ['<manifest:file-entry manifest:full-path="/" manifest:media-type="application/vnd.oasis.opendocument.spreadsheet"/>',

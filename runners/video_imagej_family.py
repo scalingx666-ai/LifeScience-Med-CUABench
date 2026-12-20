@@ -179,6 +179,14 @@ def col(row, *names):
     return None
 
 summary = []
+source = [['Field', 'Measurement']]
+formulas = []
+
+def measured(field, values, aggregate, digits):
+    first = len(source) + 1
+    source.extend([field, value] for value in values)
+    cells = f'[Measurements.B{first}:.B{len(source)}]'
+    formulas.append(f'=ROUND({aggregate}({cells});{digits})')
 for f in valid:
     field = f['Field']
     scale = float(f.get('PixelSize_um') or 0.5)
@@ -189,11 +197,13 @@ for f in valid:
         n = len(rows)
         mean_area = st.mean([r['Area'] for r in rows]) if rows else 0.0
         mean_circ = st.mean([r['Circ.'] for r in rows]) if rows and 'Circ.' in rows[0] else 0.0
+        measured(field, [r['Circ.'] for r in rows], 'AVERAGE', 4)
         summary.append({'Field': field, 'N_Objects': n, 'Mean_Area': round(mean_area, 4), 'Mean_Circ': round(mean_circ, 4)})
     elif variant == 'confluence':
         _, rows = read_ij(IJ/f'{field}_results.csv')
         n = len(rows)
         total_area = sum(r['Area'] for r in rows)
+        measured(field, [r['Area'] for r in rows], 'COUNT', 0)
         frac = total_area / (w * h * scale * scale) if w and h else 0.0
         summary.append({'Field': field, 'Area_Fraction': round(frac, 5), 'N_Objects': n})
     elif variant == 'scale':
@@ -202,6 +212,8 @@ for f in valid:
         mean_area = st.mean([r['Area'] for r in rows]) if rows else 0.0
         area_mm2 = (w * scale / 1000.0) * (h * scale / 1000.0)
         density = n / area_mm2 if area_mm2 else 0.0
+        source.append([field, area_mm2])
+        formulas.append(f'=ROUND([.B{len(summary)+2}]/[Measurements.B{len(source)}];3)')
         summary.append({'Field': field, 'N_Objects': n, 'Mean_Area_um2': round(mean_area, 4), 'Density_per_mm2': round(density, 3)})
     elif variant == 'intensity':
         _, rows = read_ij(IJ/f'{field}_results.csv')
@@ -209,12 +221,14 @@ for f in valid:
         pct = col(r, '%Area', 'Area fraction', 'Area_Fraction')
         frac = (pct / 100.0) if pct is not None else 0.0
         mean_i = col(r, 'Mean', 'Mean gray value') or 0.0
+        measured(field, [mean_i], 'AVERAGE', 4)
         summary.append({'Field': field, 'Area_Fraction': round(frac, 5), 'Mean_Intensity': round(mean_i, 4)})
     elif variant == 'roi_intensity':
         _, rows = read_ij(IJ/f'{field}_results.csv')
         frs = [x for x in rois if x['Field'] == field]
         for i, r in enumerate(rows):
             rid = frs[i]['ROI_ID'] if i < len(frs) else f'ROI{i+1}'
+            measured(rid, [col(r, 'Area') or 0.0], 'SUM', 4)
             summary.append({'ROI_ID': rid, 'Field': field,
                             'Mean_Intensity': round(col(r, 'Mean') or 0.0, 4),
                             'Area_um2': round(col(r, 'Area') or 0.0, 4)})
@@ -229,6 +243,7 @@ for f in valid:
         n = len(ratios)
         mean_r = st.mean(ratios) if ratios else 0.0
         sd_r = st.stdev(ratios) if len(ratios) > 1 else 0.0
+        measured(field, ratios, 'STDEV', 5)
         summary.append({'Field': field, 'N_Cells': n, 'Mean_Ratio': round(mean_r, 5), 'SD_Ratio': round(sd_r, 5)})
 
 cols = spec['cols']
@@ -237,18 +252,18 @@ for row in summary:
     lines.append(','.join(str(row[c]) for c in cols))
 (OUT/'summary.csv').write_text(chr(10).join(lines) + chr(10))
 
-# ODS Summary sheet with formulas on last numeric column
+# Retain the measurements that feed the calculated column.
 ods_rows = [cols]
 for i, row in enumerate(summary):
     r = []
     for j, c in enumerate(cols):
         v = row[c]
         if j == len(cols) - 1 and isinstance(v, (int, float)):
-            r.append({'v': v, 'f': f'=ROUND(B{i+2},4)'})
+            r.append({'v': v, 'f': formulas[i]})
         else:
             r.append(v)
     ods_rows.append(r)
-(OUT/'summary.ods').write_bytes(build_ods({'Summary': ods_rows}, chart_sheet=('Summary' if CFG.get('chart') else None),
+(OUT/'summary.ods').write_bytes(build_ods({'Summary': ods_rows, 'Measurements': source}, chart_sheet=('Summary' if CFG.get('chart') else None),
                                           chart_title=CFG.get('chart_title', 'Summary chart')))
 
 # overlay PNG from first valid image
