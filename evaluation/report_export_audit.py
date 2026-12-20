@@ -35,8 +35,10 @@ def revision(report):
     return report['commit']
 
 
-def audit_table(before, after):
-    lines = ['| Task | Missed invalid | Rejected controls | Errors | Unscorable |',
+def audit_table(before, after, pairs=None):
+    """Per-task table. The missed-invalid column uses the matched subset when pairs are given."""
+    comparable = {'missed', 'detected'}
+    lines = ['| Task | Missed invalid (matched) | Rejected controls | Errors | Unscorable |',
              '|---|---|---|---|---|']
     for name in sorted(before['tasks']) + ['All']:
         def metrics(report):
@@ -46,6 +48,14 @@ def audit_table(before, after):
                     rate(s['errors'], s['total']), str(s['unscorable']))
 
         cells = [a if a == b else f'{a} → {b}' for a, b in zip(metrics(before), metrics(after))]
+        if pairs is not None:
+            def missed(index):
+                rows = [p for p in pairs
+                        if (name == 'All' or p[0]['task'] == name)
+                        and p[0]['outcome'] in comparable and p[1]['outcome'] in comparable]
+                return rate(sum(p[index]['outcome'] == 'missed' for p in rows), len(rows))
+            old, new = missed(0), missed(1)
+            cells[0] = old if old == new else f'{old} → {new}'
         lines.append('| ' + ' | '.join([name] + cells) + ' |')
     return lines
 
@@ -117,7 +127,8 @@ def main():
         'export scored at least as high as its matched control. Any reduction counts as detection; '
         'it does not guarantee adequate penalties. A control is rejected below its rubric minimum. '
         'Exceptions are reported separately. Mutations of rejected or failed controls are unscorable. '
-        'Unchanged counts are printed once. See export_pairs.csv for individual outcomes.',
+        'Unchanged counts are printed once. See export_pairs.csv for individual outcomes. '
+        'The Missed invalid column uses the matched, scorable subset for both versions.',
         '',
         f"On the matched, scorable subset, misses changed from {rate(old['invalid_missed'], len(common))} "
         f"to {rate(new['invalid_missed'], len(common))}. The suite includes known regression cases "
@@ -128,7 +139,7 @@ def main():
         + (f"Among detected mutations after the change, the minimum score reduction was {min(drops):.3f} "
            f"and the median was {statistics.median(drops):.3f}." if drops else ''),
         '',
-        *audit_table(before, after),
+        *audit_table(before, after, pairs),
         '',
         *timing(runs),
         '',

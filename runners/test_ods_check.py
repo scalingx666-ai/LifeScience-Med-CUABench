@@ -70,3 +70,18 @@ def test_cache_status(expr, value, status):
     assert cell['cache_check'] == status
     if status == 'invalid':
         assert cell['v'] is None and cell['f'] is None
+
+
+@pytest.mark.parametrize('expr', ['=MIN([.A1:.A2])', '=MAX([.A1:.A2])'])
+def test_empty_range_aggregate_matches_zero_cache(expr):
+    data = build_ods({'A': [[None, None, {'v': 0, 'f': expr}]]})
+    cell = parse_ods(data)[0]['A'][0][2]
+    assert cell['cache_check'] == 'matched'
+    assert cell['v'] == 0
+
+
+def test_empty_range_average_stays_unsupported():
+    data = build_ods({'A': [[None, None, {'v': 0, 'f': '=AVERAGE([.A1:.A2])'}]]})
+    cell = parse_ods(data)[0]['A'][0][2]
+    assert cell['cache_check'] == 'unsupported'
+    assert cell['v'] == 0 and cell['f']

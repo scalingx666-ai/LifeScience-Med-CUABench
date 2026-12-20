@@ -2,22 +2,22 @@
 
 Before: 96da9adf684a6920c1a60041d20e19b8750b1e70. After: merge of a6f56dad83b819a2e95dddf1aacc6a212a61be3f and a771dd001d8025c9ad3988ad2a4bdb2bc39bd550.
 
-These are synthetic component checks, not full task pass rates. A miss means that an invalid export scored at least as high as its matched control. Any reduction counts as detection; it does not guarantee adequate penalties. A control is rejected below its rubric minimum. Exceptions are reported separately. Mutations of rejected or failed controls are unscorable. Unchanged counts are printed once. See export_pairs.csv for individual outcomes.
+These are synthetic component checks, not full task pass rates. A miss means that an invalid export scored at least as high as its matched control. Any reduction counts as detection; it does not guarantee adequate penalties. A control is rejected below its rubric minimum. Exceptions are reported separately. Mutations of rejected or failed controls are unscorable. Unchanged counts are printed once. See export_pairs.csv for individual outcomes. The Missed invalid column uses the matched, scorable subset for both versions.
 
 On the matched, scorable subset, misses changed from 30/140 (21.4%) to 0/140 (0.0%). The suite includes known regression cases and is not a random sample of agent submissions.
 
 Of 31 controls scored by both versions, 0 lost credit and 1 gained credit. Among detected mutations after the change, the minimum score reduction was 0.005 and the median was 0.060.
 
-| Task | Missed invalid | Rejected controls | Errors | Unscorable |
+| Task | Missed invalid (matched) | Rejected controls | Errors | Unscorable |
 |---|---|---|---|---|
 | imagej-fluor-batch-report | 1/4 (25.0%) → 0/4 (0.0%) | 0/1 (0.0%) | 0/5 (0.0%) | 0 |
 | qupath-ihc-full-workflow | 1/6 (16.7%) → 0/6 (0.0%) | 0/1 (0.0%) | 0/7 (0.0%) | 0 |
 | video-fiji-batch-threshold | 2/9 (22.2%) → 0/9 (0.0%) | 0/2 (0.0%) | 0/11 (0.0%) | 0 |
 | video-gimp-fluorescence-panel | 0/3 (0.0%) | 0/1 (0.0%) | 0/4 (0.0%) | 0 |
 | video-igv-chr22-review | 0/3 (0.0%) | 0/1 (0.0%) | 0/4 (0.0%) | 0 |
-| video-igv-lead-locus | 1/7 (14.3%) → 0/8 (0.0%) | 0/2 (0.0%) | 1/10 (10.0%) → 0/10 (0.0%) | 0 |
+| video-igv-lead-locus | 1/7 (14.3%) → 0/7 (0.0%) | 0/2 (0.0%) | 1/10 (10.0%) → 0/10 (0.0%) | 0 |
 | video-igv-multi-locus-panel | 0/6 (0.0%) | 0/2 (0.0%) | 0/8 (0.0%) | 0 |
-| video-igv-region-summary | 3/9 (33.3%) → 0/15 (0.0%) | 1/3 (33.3%) → 0/3 (0.0%) | 1/18 (5.6%) → 0/18 (0.0%) | 5 → 0 |
+| video-igv-region-summary | 3/9 (33.3%) → 0/9 (0.0%) | 1/3 (33.3%) → 0/3 (0.0%) | 1/18 (5.6%) → 0/18 (0.0%) | 5 → 0 |
 | video-imagej-cell-count | 2/9 (22.2%) → 0/9 (0.0%) | 0/2 (0.0%) | 0/11 (0.0%) | 0 |
 | video-imagej-channel-ratio | 2/9 (22.2%) → 0/9 (0.0%) | 0/2 (0.0%) | 0/11 (0.0%) | 0 |
 | video-imagej-colony-confluence | 2/9 (22.2%) → 0/9 (0.0%) | 0/2 (0.0%) | 0/11 (0.0%) | 0 |
@@ -25,12 +25,12 @@ Of 31 controls scored by both versions, 0 lost credit and 1 gained credit. Among
 | video-imagej-roi-intensity | 2/9 (22.2%) → 0/9 (0.0%) | 0/2 (0.0%) | 0/11 (0.0%) | 0 |
 | video-imagej-scale-density | 2/9 (22.2%) → 0/9 (0.0%) | 0/2 (0.0%) | 0/11 (0.0%) | 0 |
 | video-pymol-clean-1eve | 1/5 (20.0%) → 0/5 (0.0%) | 0/1 (0.0%) | 0/6 (0.0%) | 0 |
-| video-pymol-pocket-1eve | 3/8 (37.5%) → 0/9 (0.0%) | 0/1 (0.0%) | 1/10 (10.0%) → 0/10 (0.0%) | 0 |
-| video-pymol-pocket-1p5e | 3/8 (37.5%) → 0/9 (0.0%) | 0/1 (0.0%) | 1/10 (10.0%) → 0/10 (0.0%) | 0 |
+| video-pymol-pocket-1eve | 3/8 (37.5%) → 0/8 (0.0%) | 0/1 (0.0%) | 1/10 (10.0%) → 0/10 (0.0%) | 0 |
+| video-pymol-pocket-1p5e | 3/8 (37.5%) → 0/8 (0.0%) | 0/1 (0.0%) | 1/10 (10.0%) → 0/10 (0.0%) | 0 |
 | video-qupath-qc-exclusion | 1/6 (16.7%) → 0/6 (0.0%) | 0/1 (0.0%) | 0/7 (0.0%) | 0 |
 | video-qupath-single-case | 1/6 (16.7%) → 0/6 (0.0%) | 0/1 (0.0%) | 0/7 (0.0%) | 0 |
 | video-qupath-two-case | 1/6 (16.7%) → 0/6 (0.0%) | 0/1 (0.0%) | 0/7 (0.0%) | 0 |
-| All | 30/140 (21.4%) → 0/149 (0.0%) | 1/31 (3.2%) → 0/31 (0.0%) | 4/180 (2.2%) → 0/180 (0.0%) | 5 → 0 |
+| All | 30/140 (21.4%) → 0/140 (0.0%) | 1/31 (3.2%) → 0/31 (0.0%) | 4/180 (2.2%) → 0/180 (0.0%) | 5 → 0 |
 
 ## Published run diagnostics
 

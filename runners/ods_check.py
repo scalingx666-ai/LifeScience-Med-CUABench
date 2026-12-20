@@ -41,6 +41,9 @@ def _call(name, args):
         values = [x for a in args for x in (a if isinstance(a, list) else [a]) if x is not None]
         if name != 'COUNTA':
             values = [_number(x) for x in values if type(x) in (int, float)]
+        if not values and name in ('MIN', 'MAX'):
+            # Calc evaluates MIN/MAX over an empty range to 0.
+            return 0.0
         return _AGG[name](values)
     if name in ('AVERAGEIF', 'SUMIF', 'COUNTIF', 'AVERAGEIFS', 'COUNTIFS'):
         if name == 'AVERAGEIFS':

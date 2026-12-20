@@ -60,7 +60,7 @@ readme = f"""# LifeScience-Med CUABench 1.0 (Initial Release)
 ![Oracle](https://img.shields.io/badge/Oracle-20%2F20%20reward%3D1.0-brightgreen)
 ![Strict GUI-only](https://img.shields.io/badge/strict-GUI--only%20image%201.6-blue)
 ![Tasks](https://img.shields.io/badge/tasks-20-6f42c1)
-![Offline tests](https://img.shields.io/badge/offline%20tests-68%20passing-success)
+![Offline tests](https://img.shields.io/badge/offline%20tests-125%20passing-success)
 ![Paper](https://img.shields.io/badge/paper-LaTeX%20%2B%20PDF-orange)
 
 **LifeScience-Med CUABench 1.0** is an initial-release benchmark of **20 strict GUI-only native
@@ -94,7 +94,7 @@ artifact plausibility from genuine GUI capability.
 - **Privileged native-state checkers**: ImageJ Results CSV/ROI zip, IGV session XML/snapshot,
   QuPath project/measurement CSV/GeoJSON, PyMOL PDB/PSE/PNG, GIMP XCF layers, ODS formulas/charts,
   ODT tables/figures; no LLM-as-sole-judge.
-- **Real-sandbox Oracle 20/20 reward = 1.0** on {c('lifesci-gui:1.6')}; 68 offline tests passing.
+- **Real-sandbox Oracle 20/20 reward = 1.0** on {c('lifesci-gui:1.6')}; 125 offline tests passing.
 - {answer_para}
 
 ## Results

@@ -273,7 +273,13 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                         if img not in valid:
                             in_scope = False
                         elif cls in ('Positive','Negative'):
-                            got.setdefault(img, []).append((cls, float(str(r.get(cd,'')).replace(',',''))))
+                            try:
+                                dab = float(str(r.get(cd,'')).replace(',',''))
+                            except (TypeError, ValueError):
+                                # One malformed value drops its row, not every
+                                # other export component in the submission.
+                                continue
+                            got.setdefault(img, []).append((cls, dab))
                     # A failed case belongs in the project and QC sheet only.
                     # Keep partial credit for correct measurements of valid cases.
                     if in_scope:

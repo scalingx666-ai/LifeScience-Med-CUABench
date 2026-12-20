@@ -54,6 +54,15 @@ def test_excluded_measurements_lose_only_export_credit():
     assert qc({'exports/measurements.csv': text + 'Case05.tif,Positive,0.42\n'}) == 0.134
 
 
+def test_malformed_measurement_cell_does_not_zero_other_credit():
+    text = ('Image,Classification,Nucleus: DAB OD mean\n' +
+            'Case01.tif,Positive,0.43911\n' * 107 + 'Case01,Negative,0.0451\n' * 84)
+    good = qc({'exports/measurements.csv': text})
+    bad = qc({'exports/measurements.csv': text.replace('0.43911', 'NA', 1)})
+    assert bad > 0.15
+    assert bad <= good
+
+
 def test_qc_sheet_is_separate_from_cases():
     header = ('CaseID Image Tissue Total_Cells Positive_Cells Negative_Cells Positive_Pct '
               'Mean_DAB_All Mean_DAB_Positive Mean_DAB_Negative').split()
@@ -84,6 +93,21 @@ def test_duplicate_field_loses_credit_regardless_of_order():
     duplicate = 'Field01,99,99,0.5\n'
     assert score(data) == 0.15
     assert score(duplicate + data) == score(data + duplicate) < score(data)
+
+
+def test_duplicate_field_in_summary_ods_loses_credit():
+    here = ROOT / 'video-imagej-cell-count'
+    rows = json.loads((here / 'reference/expected.json').read_text())['rows']
+    cols = ['Field', 'N_Objects', 'Mean_Area', 'Mean_Circ']
+    data = [cols] + [[r[c] for c in cols] for r in rows]
+
+    def score(table):
+        files = Files({'summary.ods': build_ods({'Summary': table})})
+        return asyncio.run(imagej.evaluate_task(None, files, here, {'variant': 'count'}))[0]
+
+    full = score(data)
+    assert full > 0
+    assert score([cols, data[1]] + data[1:]) == score(data + [data[1]]) < full
 
 
 def test_conflicting_atom_counts():

@@ -4,7 +4,7 @@
 
 - **Tasks:** 20 (18 new video-derived + 2 flagship), 9 Bilibili tutorials, 20 segments, 60 evidence keyframes.
 - **Strict GUI-only:** image `lifesci-gui:1.6` removes terminals, terminal shortcuts and run dialogs; a per-task terminal-process watcher zeroes violating runs.
-- **Oracle:** 20/20 reward=1.0; 68 offline tests passing.
+- **Oracle:** 20/20 reward=1.0; 125 offline tests passing.
 - **Agent benchmark:** 20/20 evaluated, mean reward 0.0865, median 0.0000, full pass 0/20, 5 non-zero tasks (max 0.591); 0 tasks pending.
 - **Paper:** `docs/video_paper/main.tex` + `docs/video_paper/main.pdf`
 - **Videos:** `evaluation/videos/video_bio_benchmark_overview_h264.mp4`; timelapses `evaluation/videos/timelapse_*_h264.mp4`

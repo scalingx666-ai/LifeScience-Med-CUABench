@@ -8,6 +8,8 @@ from pathlib import Path
 import pytest
 
 from evaluation.report_export_audit import paired, timing
+from evaluation.report_export_audit import audit_table
+from evaluation.audit_exports import summary
 
 HERE = Path(__file__).resolve().parent
 
@@ -48,3 +50,19 @@ def test_timing_uses_elapsed_not_budget():
     assert '| 30.00 | 0.123 |' in lines[-1]
     with pytest.raises(ValueError):
         timing([row, row])
+
+
+def test_audit_table_reports_matched_subset_denominator():
+    def rec(case, outcome, score=0.0):
+        return dict(task='t', component='c', case=case, minimum=.1,
+                    score=score, outcome=outcome, error=None)
+
+    def report(records):
+        return dict(tasks={'t': summary(records)}, overall=summary(records), records=records)
+
+    before = report([rec('control', 'accepted', .2), rec('x', 'missed'), rec('y', 'error')])
+    after = report([rec('control', 'accepted', .2), rec('x', 'detected'), rec('y', 'detected')])
+    pairs = paired(before['records'], after['records'])
+    row = audit_table(before, after, pairs)[2]
+    # 'y' was unscorable before, so it is excluded from both matched columns.
+    assert '1/1 (100.0%) → 0/1 (0.0%)' in row

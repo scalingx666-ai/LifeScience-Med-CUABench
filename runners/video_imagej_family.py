@@ -527,13 +527,17 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                 keyname = 'ROI_ID' if cfg['variant'] == 'roi_intensity' else 'Field'
                 got = {}
                 formula_cells = 0
+                data_rows = 0
                 for r in rows[1:]:
                     if not r:
                         continue
+                    data_rows += 1
                     d = {hdr[i]: (r[i].get('v') if i < len(r) else None) for i in range(len(hdr))}
                     if any(isinstance(c, dict) and c.get('f') for c in r):
                         formula_cells += 1
-                    got[str(d.get(keyname, '')).strip()] = d
+                    key = str(d.get(keyname, '')).strip()
+                    # A duplicated field or ROI is ambiguous regardless of row order.
+                    got[key] = None if key in got else d
                     sheet_rows.append(d)
                 checks = []
                 for key, exp in exp_by_key.items():
@@ -548,7 +552,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
                         except Exception:
                             ok = False
                     checks.append(ok)
-                ods_score += 0.55 * (sum(1 for x in checks if x) / max(len(checks), 1))
+                ods_score += 0.55 * (sum(1 for x in checks if x) / max(len(checks), data_rows, 1))
                 ods_score += 0.15 * (1.0 if formula_cells >= max(1, len(rows) - 1) else 0.0)
                 if cfg.get('chart'):
                     ods_score += 0.0
