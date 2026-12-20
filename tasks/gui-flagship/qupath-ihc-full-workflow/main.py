@@ -568,7 +568,7 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
         checks = []
         r5 = None
         for row in vals:
-            if row and (str(row[0]).strip() == 'P05' or str(row[1]).strip() == 'Case05'):
+            if len(row) >= 2 and (str(row[0]).strip() == 'P05' or str(row[1]).strip() == 'Case05'):
                 r5 = [str(x).strip() if isinstance(x, str) else x for x in row]
                 break
         checks.append(r5 is not None and len(r5) >= 4 and str(r5[2]).lower() == 'fail' and 'empty' in str(r5[3]).lower())
@@ -580,7 +580,7 @@ async def evaluate(task_cfg: cb.Task, session: cb.DesktopSession) -> list[float]
                 if 'excluded' in str(row[0]).lower() and _cell_num(row[1]) == 1:
                     has_e = True
         checks += [has_v, has_e]
-        n_rows = sum(1 for row in vals[1:] if row and (str(row[0]).startswith('P0') or str(row[1]).startswith('Case0')))
+        n_rows = sum(1 for row in vals[1:] if len(row) >= 2 and (str(row[0]).startswith('P0') or str(row[1]).startswith('Case0')))
         checks.append(n_rows >= 5)
         qc_score = sum(1 for x in checks if x) / len(checks)
     score += 0.03 * qc_score
