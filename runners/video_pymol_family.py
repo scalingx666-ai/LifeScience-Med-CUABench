@@ -247,7 +247,7 @@ async def evaluate_task(task_cfg, session, here: Path, cfg: dict):
     odt = await _bytes(f'{OUT_DIR}/report.odt')
     if odt:
         try:
-            info = parse_odt(odt)
+            info = parse_odt(odt, expected_png=pb)
             low = (info.get('text') or '').lower()
             score += 0.06 * sum(1 for h in ('objective','methods','results','conclusions') if h in low) / 4.0
             if info.get('tables'):
